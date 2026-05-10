@@ -120,17 +120,37 @@ export default function Dashboard() {
             <div className="absolute -top-24 left-1/4 h-[20rem] w-[20rem] rounded-full bg-violet/30 blur-3xl animate-drift" />
             <div className="absolute -bottom-24 right-1/4 h-[20rem] w-[20rem] rounded-full bg-cyan/30 blur-3xl animate-drift [animation-delay:-7s]" />
           </div>
-          <div className="relative">
-            <span className="inline-flex items-center gap-2 rounded-full glass px-4 py-1.5 text-xs">
-              <Sparkles className="h-3.5 w-3.5 text-violet" /> Coming next
-            </span>
-            <h2 className="mt-5 font-display text-3xl font-semibold tracking-tight md:text-4xl">
-              Your first trip canvas is almost ready
+          <div className="relative z-10 mx-auto max-w-2xl">
+            <motion.div
+              initial={{ scale: 0.9, opacity: 0 }}
+              animate={{ scale: 1, opacity: 1 }}
+              transition={{ duration: 0.5, delay: 0.3 }}
+              className="mb-8 inline-flex items-center gap-2 rounded-full glass px-4 py-1.5 text-xs font-medium text-violet shadow-glow"
+            >
+              <Sparkles className="h-3.5 w-3.5" /> Phase 2: AI Orchestrator
+            </motion.div>
+            
+            <h2 className="font-display text-4xl font-semibold tracking-tight md:text-5xl">
+              Your first trip canvas is <span className="text-gradient">preparing for takeoff</span>
             </h2>
-            <p className="mx-auto mt-3 max-w-lg text-muted-foreground">
-              The multi-city itinerary builder, AI suggestions and budget tools land in the next phase.
-              For now, your account is set — explore the design and tell us what to ship next.
+            
+            <p className="mx-auto mt-6 text-lg text-muted-foreground/90">
+              We're currently building the multi-city itinerary engine, real-time budget forecasting, 
+              and AI-driven packing suggestions.
             </p>
+            
+            <div className="mt-12 grid gap-6 sm:grid-cols-2">
+              {[
+                { title: "Itinerary Engine", desc: "Drag & drop multi-city planning with smart routing.", icon: Compass },
+                { title: "Smart Packing", desc: "Context-aware gear lists based on weather & terrain.", icon: Sparkles },
+              ].map((feature, idx) => (
+                <div key={idx} className="glass-strong rounded-3xl p-6 text-left shadow-float">
+                  <feature.icon className="h-6 w-6 text-cyan mb-3" />
+                  <h3 className="font-display text-lg font-medium">{feature.title}</h3>
+                  <p className="mt-2 text-sm text-muted-foreground">{feature.desc}</p>
+                </div>
+              ))}
+            </div>
           </div>
         </motion.div>
       </section>

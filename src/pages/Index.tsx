@@ -9,14 +9,6 @@ import { useEffect } from "react";
 const Index = () => {
   useEffect(() => {
     document.title = "Traveloop — Personalized Travel Planning Made Easy";
-    const desc = "Plan multi-city trips with AI itineraries, budgets, packing, weather and a beautiful travel journal.";
-    let m = document.querySelector('meta[name="description"]');
-    if (!m) {
-      m = document.createElement("meta");
-      m.setAttribute("name", "description");
-      document.head.appendChild(m);
-    }
-    m.setAttribute("content", desc);
   }, []);
 
   return (
