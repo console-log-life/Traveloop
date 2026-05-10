@@ -1,0 +1,7 @@
+id,hotelName,city,address,stars,pricePerNight,currency,roomsLeft
+7d66eb55-a491-4dff-a7ee-5ba03d456517,The Leela Palace,Delhi,Diplomatic Enclave, Chanakyapuri,5,22000,INR,5
+2c97c189-7044-4f02-b1b5-6b62ef428344,Treebo Grand,Delhi,Connaught Place, New Delhi,3,3500,INR,18
+cc274fcb-06a3-47d5-85ab-826f54fd71c4,Park Hyatt Tokyo,Tokyo,3-7-1-2 Nishi Shinjuku,5,45000,INR,3
+be7b47cb-f0af-464e-bde5-8e15dd0b4dc5,Sakura Hostel,Tokyo,Asakusa District,2,4200,INR,25
+11ec5311-8448-471c-982e-210e9d9bc42a,Hôtel Lutetia,Paris,45 Blvd Raspail, Saint-Germain,5,52000,INR,2
+8f7fd049-1436-4547-9f34-a5611e2391e8,Seminyak Beach Resort,Bali,Jl. Kayu Aya, Seminyak,4,8500,INR,12

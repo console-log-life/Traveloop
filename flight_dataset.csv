@@ -1,0 +1,8 @@
+id,airline,flightNo,fromCity,toCity,departDate,departTime,arrivalTime,duration,price,currency,class,seatsLeft
+be6e4776-7054-49cf-8bc6-c123f8ad412f,Air India,AI-101,Mumbai,Delhi,2025-06-15,06:00,08:15,2h 15m,4200,INR,economy,42
+d0f2c537-a8d3-4b50-9ee8-18de3168fa4b,IndiGo,6E-204,Mumbai,Delhi,2025-06-15,10:30,12:45,2h 15m,3800,INR,economy,28
+97ebd765-026e-4b2e-9d7f-2bb7ad53ef07,Vistara,UK-901,Mumbai,Delhi,2025-06-15,14:00,16:10,2h 10m,7500,INR,business,8
+545a0fa0-b861-407a-ad09-a55914c29aba,Air India,AI-302,Delhi,Tokyo,2025-06-16,23:30,10:45,9h 15m,38000,INR,economy,15
+e483fd49-e3d3-4a56-a239-7ba98d19fce8,ANA,NH-839,Delhi,Tokyo,2025-06-16,01:15,13:30,9h 15m,42000,INR,economy,22
+46549832-318a-49d2-9a40-01134e9d2bfb,Emirates,EK-544,Mumbai,Paris,2025-07-01,03:15,14:20,10h 5m,55000,INR,economy,30
+afa404e0-7f7e-427f-b211-d858b913ba3c,IndiGo,6E-501,Jaipur,Bali,2025-06-20,07:00,16:30,9h 30m,22000,INR,economy,18

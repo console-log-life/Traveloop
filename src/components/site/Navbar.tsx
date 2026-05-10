@@ -1,13 +1,14 @@
 import { Link, NavLink } from "react-router-dom";
 import { motion } from "framer-motion";
-import { Compass, Moon, Sun } from "lucide-react";
+import { Moon, Sun } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useTheme } from "@/components/ThemeProvider";
-import { useAuth } from "@/components/AuthProvider";
+import { useAuth } from "@clerk/clerk-react";
+import logo from "@/assets/logo.png";
 
 export function Navbar() {
   const { theme, toggle } = useTheme();
-  const { session } = useAuth();
+  const { isSignedIn } = useAuth();
 
   return (
     <motion.header
@@ -18,8 +19,8 @@ export function Navbar() {
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between rounded-full glass px-5 py-3 shadow-soft">
         <Link to="/" className="flex items-center gap-2 group">
-          <span className="grid h-9 w-9 place-items-center rounded-full bg-aurora bg-[length:200%_200%] animate-gradient-pan shadow-glow">
-            <Compass className="h-4 w-4 text-white" />
+          <span className="grid h-9 w-9 place-items-center rounded-full bg-transparent overflow-hidden shadow-glow">
+            <img src={logo} alt="Traveloop Logo" className="h-full w-full object-cover scale-150" />
           </span>
           <span className="font-display text-xl font-semibold tracking-tight">Traveloop</span>
         </Link>
@@ -44,7 +45,7 @@ export function Navbar() {
           <Button variant="ghost" size="icon" onClick={toggle} aria-label="Toggle theme" className="rounded-full">
             {theme === "dark" ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
           </Button>
-          {session ? (
+          {isSignedIn ? (
             <Button asChild variant="hero" size="sm">
               <NavLink to="/dashboard">Dashboard</NavLink>
             </Button>

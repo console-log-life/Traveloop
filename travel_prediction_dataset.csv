@@ -1,0 +1,5001 @@
+city,duration_days,season,traveler_type,predicted_amount
+New York,8,shoulder,mid-range,40000
+Paris,1,shoulder,luxury,12000
+Singapore,10,peak,budget,18000
+Dubai,5,off-peak,mid-range,8000
+London,9,shoulder,budget,27000
+Rome,2,off-peak,mid-range,3200
+New York,4,shoulder,budget,12000
+New York,1,shoulder,budget,3000
+Dubai,6,off-peak,budget,5760
+Mumbai,5,shoulder,luxury,30000
+New York,5,peak,mid-range,37500
+Rome,3,shoulder,mid-range,6000
+Dubai,1,shoulder,budget,1200
+Bali,5,peak,mid-range,15000
+New York,9,off-peak,budget,21600
+Dubai,5,peak,budget,9000
+New York,3,shoulder,luxury,45000
+Mumbai,1,off-peak,mid-range,1600
+Paris,5,off-peak,mid-range,16000
+Tokyo,8,off-peak,budget,15360
+Singapore,7,shoulder,budget,8400
+London,6,peak,luxury,135000
+New York,1,shoulder,budget,3000
+Singapore,7,shoulder,budget,8400
+Kyoto,2,peak,mid-range,6000
+Mumbai,10,shoulder,luxury,60000
+Mumbai,10,peak,budget,18000
+Singapore,10,shoulder,luxury,60000
+Bali,10,off-peak,budget,9600
+Kyoto,7,off-peak,luxury,33600
+Tokyo,10,shoulder,luxury,120000
+Paris,3,shoulder,luxury,36000
+Singapore,1,peak,mid-range,3000
+Paris,7,off-peak,luxury,67200
+Paris,4,shoulder,luxury,48000
+London,10,shoulder,budget,30000
+London,1,shoulder,luxury,15000
+Paris,10,shoulder,budget,24000
+Dubai,4,peak,luxury,36000
+Tokyo,9,off-peak,luxury,86400
+Paris,10,off-peak,mid-range,32000
+London,2,peak,budget,9000
+Bali,2,off-peak,luxury,9600
+Kyoto,5,peak,luxury,45000
+Mumbai,1,shoulder,luxury,6000
+Singapore,9,off-peak,mid-range,14400
+New York,3,off-peak,budget,7200
+Dubai,1,peak,luxury,9000
+Dubai,8,shoulder,luxury,48000
+Rome,9,shoulder,luxury,54000
+Mumbai,7,off-peak,budget,6720
+London,4,peak,luxury,90000
+Rome,1,off-peak,mid-range,1600
+Dubai,2,off-peak,mid-range,3200
+New York,2,off-peak,luxury,24000
+Rome,3,shoulder,luxury,18000
+Singapore,10,shoulder,luxury,60000
+Paris,2,off-peak,budget,3840
+Bali,3,off-peak,luxury,14400
+London,8,off-peak,luxury,96000
+Rome,1,peak,mid-range,3000
+London,2,shoulder,mid-range,10000
+Singapore,8,shoulder,luxury,48000
+Rome,10,peak,mid-range,30000
+Singapore,1,shoulder,budget,1200
+Rome,4,shoulder,budget,4800
+Singapore,5,shoulder,budget,6000
+Mumbai,1,shoulder,budget,1200
+Mumbai,4,off-peak,luxury,19200
+Kyoto,1,shoulder,mid-range,2000
+Singapore,6,off-peak,luxury,28800
+Rome,2,off-peak,luxury,9600
+Kyoto,2,peak,luxury,18000
+Kyoto,2,peak,mid-range,6000
+Mumbai,1,shoulder,mid-range,2000
+Paris,1,shoulder,luxury,12000
+Bali,1,off-peak,mid-range,1600
+Kyoto,9,shoulder,mid-range,18000
+Paris,8,off-peak,mid-range,25600
+Bali,4,off-peak,budget,3840
+Bali,9,peak,luxury,81000
+Mumbai,1,shoulder,mid-range,2000
+Rome,6,shoulder,budget,7200
+Bali,4,shoulder,budget,4800
+Tokyo,8,shoulder,mid-range,32000
+Mumbai,6,peak,luxury,54000
+Singapore,1,peak,budget,1800
+New York,1,off-peak,budget,2400
+Kyoto,6,peak,luxury,54000
+Paris,3,peak,luxury,54000
+New York,5,off-peak,mid-range,20000
+Rome,7,off-peak,luxury,33600
+Dubai,10,shoulder,budget,12000
+Tokyo,2,off-peak,mid-range,6400
+New York,4,shoulder,mid-range,20000
+New York,3,shoulder,mid-range,15000
+Paris,7,shoulder,budget,16800
+Paris,5,peak,budget,18000
+Paris,6,shoulder,mid-range,24000
+Paris,4,off-peak,luxury,38400
+London,10,off-peak,budget,24000
+Singapore,10,peak,budget,18000
+Tokyo,4,shoulder,luxury,48000
+Dubai,4,peak,budget,7200
+Paris,3,off-peak,luxury,28800
+Paris,5,off-peak,luxury,48000
+Dubai,4,peak,luxury,36000
+Dubai,7,peak,mid-range,21000
+Kyoto,5,peak,luxury,45000
+Mumbai,9,shoulder,mid-range,18000
+Rome,8,off-peak,budget,7680
+Mumbai,7,off-peak,luxury,33600
+Kyoto,8,peak,budget,14400
+New York,8,off-peak,budget,19200
+Mumbai,1,peak,luxury,9000
+Kyoto,6,peak,mid-range,18000
+Dubai,8,peak,luxury,72000
+London,4,peak,luxury,90000
+Rome,3,off-peak,mid-range,4800
+Singapore,8,peak,budget,14400
+Rome,6,peak,budget,10800
+Kyoto,6,peak,luxury,54000
+Kyoto,3,shoulder,luxury,18000
+Paris,8,off-peak,mid-range,25600
+Kyoto,5,off-peak,mid-range,8000
+Paris,2,off-peak,luxury,19200
+London,1,peak,luxury,22500
+Singapore,1,off-peak,luxury,4800
+Rome,7,shoulder,budget,8400
+Kyoto,9,off-peak,mid-range,14400
+Paris,7,shoulder,luxury,84000
+Singapore,9,shoulder,mid-range,18000
+Bali,3,shoulder,mid-range,6000
+Singapore,10,shoulder,luxury,60000
+Dubai,7,off-peak,mid-range,11200
+Kyoto,10,peak,luxury,90000
+Kyoto,9,off-peak,luxury,43200
+Rome,5,peak,luxury,45000
+Dubai,8,shoulder,budget,9600
+New York,8,off-peak,mid-range,32000
+London,8,peak,mid-range,60000
+Tokyo,10,shoulder,budget,24000
+London,5,peak,luxury,112500
+Rome,6,peak,luxury,54000
+London,5,off-peak,luxury,60000
+Dubai,1,peak,budget,1800
+Dubai,8,peak,luxury,72000
+Paris,1,off-peak,luxury,9600
+Singapore,3,peak,luxury,27000
+Rome,3,off-peak,mid-range,4800
+Bali,5,shoulder,luxury,30000
+Singapore,1,off-peak,budget,960
+New York,2,peak,mid-range,15000
+Kyoto,2,off-peak,budget,1920
+Dubai,10,peak,luxury,90000
+New York,2,shoulder,budget,6000
+Paris,2,peak,mid-range,12000
+Singapore,7,shoulder,budget,8400
+Rome,1,off-peak,budget,960
+Mumbai,1,off-peak,mid-range,1600
+London,2,off-peak,budget,4800
+Mumbai,1,off-peak,luxury,4800
+Tokyo,7,shoulder,budget,16800
+Rome,2,shoulder,luxury,12000
+Dubai,10,off-peak,luxury,48000
+London,9,shoulder,budget,27000
+New York,7,peak,luxury,157500
+Paris,10,peak,mid-range,60000
+London,1,shoulder,budget,3000
+New York,8,off-peak,mid-range,32000
+Bali,7,peak,luxury,63000
+Singapore,5,off-peak,budget,4800
+Rome,2,off-peak,budget,1920
+Mumbai,8,peak,budget,14400
+Kyoto,4,shoulder,budget,4800
+New York,5,off-peak,luxury,60000
+Kyoto,10,peak,budget,18000
+Bali,3,peak,luxury,27000
+Rome,8,peak,budget,14400
+Dubai,2,shoulder,budget,2400
+Tokyo,3,off-peak,luxury,28800
+Dubai,4,off-peak,mid-range,6400
+Dubai,3,off-peak,mid-range,4800
+Tokyo,3,shoulder,budget,7200
+Mumbai,3,peak,budget,5400
+New York,4,shoulder,luxury,60000
+Dubai,5,peak,luxury,45000
+Kyoto,6,shoulder,budget,7200
+Dubai,8,shoulder,luxury,48000
+Bali,4,peak,mid-range,12000
+Paris,10,peak,budget,36000
+Bali,7,off-peak,budget,6720
+Paris,4,peak,mid-range,24000
+Mumbai,8,shoulder,budget,9600
+Singapore,5,peak,mid-range,15000
+Tokyo,7,off-peak,mid-range,22400
+New York,6,shoulder,mid-range,30000
+Tokyo,6,off-peak,mid-range,19200
+Mumbai,6,peak,mid-range,18000
+New York,2,off-peak,luxury,24000
+Rome,1,peak,mid-range,3000
+Mumbai,6,off-peak,budget,5760
+Paris,10,shoulder,luxury,120000
+Tokyo,5,peak,mid-range,30000
+London,5,off-peak,budget,12000
+Mumbai,9,shoulder,mid-range,18000
+Bali,9,off-peak,luxury,43200
+Dubai,9,off-peak,luxury,43200
+New York,6,peak,luxury,135000
+Tokyo,10,shoulder,mid-range,40000
+Bali,3,off-peak,luxury,14400
+Paris,3,off-peak,luxury,28800
+Paris,5,shoulder,mid-range,20000
+Kyoto,9,shoulder,luxury,54000
+New York,1,off-peak,luxury,12000
+New York,6,shoulder,budget,18000
+Singapore,4,off-peak,mid-range,6400
+Paris,6,shoulder,luxury,72000
+New York,9,off-peak,luxury,108000
+Tokyo,10,off-peak,luxury,96000
+Mumbai,4,off-peak,mid-range,6400
+Dubai,7,off-peak,mid-range,11200
+Bali,5,shoulder,mid-range,10000
+Paris,5,peak,budget,18000
+London,7,peak,budget,31500
+Mumbai,3,shoulder,budget,3600
+Paris,5,peak,mid-range,30000
+Mumbai,8,shoulder,luxury,48000
+Kyoto,2,off-peak,mid-range,3200
+Dubai,2,shoulder,luxury,12000
+Dubai,8,peak,budget,14400
+Rome,4,shoulder,luxury,24000
+Dubai,8,peak,mid-range,24000
+Dubai,9,off-peak,mid-range,14400
+London,10,off-peak,mid-range,40000
+Singapore,8,peak,budget,14400
+Paris,2,off-peak,mid-range,6400
+New York,7,shoulder,luxury,105000
+Bali,8,off-peak,budget,7680
+Singapore,5,shoulder,luxury,30000
+Bali,5,peak,budget,9000
+New York,6,shoulder,budget,18000
+Singapore,3,peak,mid-range,9000
+Dubai,9,shoulder,mid-range,18000
+Bali,7,shoulder,luxury,42000
+Tokyo,5,peak,mid-range,30000
+New York,4,peak,luxury,90000
+Paris,2,shoulder,luxury,24000
+Rome,8,shoulder,luxury,48000
+Dubai,1,shoulder,luxury,6000
+Bali,3,peak,budget,5400
+London,6,shoulder,luxury,90000
+London,6,off-peak,mid-range,24000
+New York,1,shoulder,budget,3000
+New York,1,off-peak,mid-range,4000
+Paris,6,off-peak,budget,11520
+Rome,1,off-peak,budget,960
+Mumbai,7,peak,budget,12600
+Singapore,2,off-peak,mid-range,3200
+Dubai,7,off-peak,budget,6720
+Tokyo,5,shoulder,luxury,60000
+Singapore,4,shoulder,budget,4800
+London,3,peak,budget,13500
+New York,10,shoulder,budget,30000
+Rome,8,off-peak,budget,7680
+New York,1,peak,budget,4500
+Paris,6,shoulder,mid-range,24000
+Singapore,1,shoulder,mid-range,2000
+Rome,5,shoulder,budget,6000
+Kyoto,5,shoulder,luxury,30000
+Mumbai,3,shoulder,mid-range,6000
+Rome,5,shoulder,budget,6000
+Tokyo,6,shoulder,mid-range,24000
+London,7,off-peak,budget,16800
+Dubai,2,peak,budget,3600
+Singapore,10,peak,budget,18000
+London,4,peak,luxury,90000
+Tokyo,6,peak,budget,21600
+London,7,off-peak,mid-range,28000
+Paris,9,peak,budget,32400
+Singapore,5,shoulder,luxury,30000
+London,10,peak,budget,45000
+Dubai,8,off-peak,mid-range,12800
+Dubai,2,off-peak,budget,1920
+Bali,9,off-peak,budget,8640
+London,9,peak,mid-range,67500
+New York,2,peak,budget,9000
+Rome,2,peak,luxury,18000
+London,7,off-peak,mid-range,28000
+Paris,2,off-peak,luxury,19200
+New York,3,peak,mid-range,22500
+Mumbai,6,peak,mid-range,18000
+Kyoto,5,off-peak,budget,4800
+Mumbai,4,shoulder,mid-range,8000
+London,10,peak,luxury,225000
+Kyoto,9,shoulder,budget,10800
+Singapore,2,peak,mid-range,6000
+Rome,4,shoulder,budget,4800
+Bali,7,off-peak,budget,6720
+Kyoto,2,shoulder,budget,2400
+London,8,shoulder,luxury,120000
+London,1,peak,budget,4500
+Rome,4,shoulder,budget,4800
+Bali,5,shoulder,luxury,30000
+Dubai,2,off-peak,luxury,9600
+Dubai,4,peak,mid-range,12000
+Tokyo,2,shoulder,mid-range,8000
+New York,8,peak,budget,36000
+Paris,2,peak,luxury,36000
+Singapore,1,peak,budget,1800
+Rome,8,off-peak,mid-range,12800
+Singapore,2,off-peak,luxury,9600
+Mumbai,6,off-peak,budget,5760
+Kyoto,5,peak,budget,9000
+Dubai,3,shoulder,luxury,18000
+Rome,1,peak,luxury,9000
+Bali,5,off-peak,mid-range,8000
+Rome,5,shoulder,luxury,30000
+London,4,shoulder,mid-range,20000
+New York,1,shoulder,mid-range,5000
+Kyoto,7,shoulder,luxury,42000
+Rome,1,shoulder,budget,1200
+Rome,3,shoulder,budget,3600
+Dubai,3,shoulder,budget,3600
+Singapore,10,off-peak,mid-range,16000
+Rome,10,off-peak,mid-range,16000
+New York,3,peak,mid-range,22500
+Singapore,9,shoulder,luxury,54000
+Tokyo,4,shoulder,mid-range,16000
+Bali,2,off-peak,luxury,9600
+New York,4,shoulder,budget,12000
+Tokyo,5,peak,luxury,90000
+London,3,peak,luxury,67500
+Paris,5,shoulder,luxury,60000
+Mumbai,7,off-peak,budget,6720
+Paris,7,off-peak,mid-range,22400
+Mumbai,1,off-peak,mid-range,1600
+Mumbai,6,shoulder,mid-range,12000
+Tokyo,3,shoulder,mid-range,12000
+Singapore,4,shoulder,mid-range,8000
+Rome,9,off-peak,luxury,43200
+Singapore,7,peak,budget,12600
+London,1,shoulder,luxury,15000
+Rome,9,peak,mid-range,27000
+London,3,peak,budget,13500
+Singapore,2,off-peak,mid-range,3200
+Paris,8,peak,budget,28800
+Mumbai,1,peak,luxury,9000
+Bali,8,shoulder,mid-range,16000
+Mumbai,8,off-peak,budget,7680
+Bali,7,off-peak,mid-range,11200
+Dubai,5,shoulder,mid-range,10000
+Singapore,3,shoulder,budget,3600
+Kyoto,9,shoulder,mid-range,18000
+Kyoto,5,shoulder,mid-range,10000
+Dubai,2,shoulder,luxury,12000
+Kyoto,4,off-peak,mid-range,6400
+Dubai,8,peak,budget,14400
+Paris,4,peak,luxury,72000
+Bali,1,shoulder,budget,1200
+Paris,1,off-peak,mid-range,3200
+Mumbai,8,shoulder,budget,9600
+Kyoto,8,off-peak,mid-range,12800
+Dubai,4,off-peak,mid-range,6400
+Dubai,7,off-peak,mid-range,11200
+Dubai,3,off-peak,mid-range,4800
+Rome,5,peak,mid-range,15000
+Dubai,9,off-peak,mid-range,14400
+Paris,9,shoulder,mid-range,36000
+Rome,5,peak,budget,9000
+Kyoto,7,off-peak,luxury,33600
+Singapore,7,off-peak,budget,6720
+Bali,8,peak,luxury,72000
+Paris,8,peak,budget,28800
+London,6,peak,mid-range,45000
+Rome,3,shoulder,mid-range,6000
+London,9,peak,luxury,202500
+Singapore,10,peak,budget,18000
+Kyoto,4,off-peak,mid-range,6400
+Kyoto,9,shoulder,luxury,54000
+London,8,peak,luxury,180000
+New York,3,peak,budget,13500
+Singapore,5,shoulder,mid-range,10000
+Dubai,9,off-peak,budget,8640
+Singapore,9,shoulder,luxury,54000
+Bali,5,off-peak,mid-range,8000
+Dubai,4,shoulder,mid-range,8000
+Tokyo,2,shoulder,mid-range,8000
+Kyoto,5,off-peak,luxury,24000
+Bali,1,peak,luxury,9000
+Rome,5,peak,budget,9000
+Singapore,9,peak,luxury,81000
+Kyoto,8,peak,budget,14400
+Paris,2,off-peak,budget,3840
+Mumbai,4,off-peak,luxury,19200
+Singapore,7,peak,luxury,63000
+Paris,4,off-peak,budget,7680
+Mumbai,3,off-peak,luxury,14400
+New York,4,peak,mid-range,30000
+Paris,8,peak,budget,28800
+Dubai,8,shoulder,budget,9600
+Singapore,10,shoulder,budget,12000
+London,4,peak,budget,18000
+Tokyo,8,peak,mid-range,48000
+New York,8,shoulder,budget,24000
+Mumbai,6,shoulder,luxury,36000
+London,5,peak,luxury,112500
+New York,10,peak,luxury,225000
+New York,10,peak,mid-range,75000
+Mumbai,9,off-peak,luxury,43200
+Tokyo,6,peak,mid-range,36000
+Paris,10,shoulder,budget,24000
+Dubai,1,peak,budget,1800
+Bali,9,shoulder,budget,10800
+Paris,1,off-peak,mid-range,3200
+Singapore,7,shoulder,luxury,42000
+London,3,off-peak,luxury,36000
+New York,8,off-peak,budget,19200
+New York,6,peak,mid-range,45000
+Tokyo,2,off-peak,luxury,19200
+Singapore,10,shoulder,budget,12000
+Singapore,2,shoulder,budget,2400
+London,9,off-peak,mid-range,36000
+Kyoto,1,peak,budget,1800
+Rome,10,shoulder,mid-range,20000
+Bali,9,off-peak,mid-range,14400
+New York,8,peak,budget,36000
+Tokyo,8,shoulder,luxury,96000
+London,5,peak,mid-range,37500
+Kyoto,9,peak,luxury,81000
+Singapore,9,off-peak,mid-range,14400
+Tokyo,1,off-peak,budget,1920
+Rome,6,shoulder,budget,7200
+New York,9,peak,budget,40500
+Singapore,1,peak,mid-range,3000
+Mumbai,1,off-peak,budget,960
+London,7,off-peak,luxury,84000
+Singapore,1,off-peak,mid-range,1600
+Bali,2,peak,budget,3600
+Bali,7,off-peak,mid-range,11200
+Paris,3,peak,mid-range,18000
+Paris,5,off-peak,mid-range,16000
+Dubai,4,shoulder,luxury,24000
+Dubai,6,peak,budget,10800
+Rome,9,peak,budget,16200
+Dubai,7,peak,budget,12600
+Paris,9,shoulder,mid-range,36000
+Dubai,5,peak,luxury,45000
+Kyoto,6,peak,mid-range,18000
+Paris,1,off-peak,luxury,9600
+Tokyo,5,peak,budget,18000
+Rome,7,shoulder,mid-range,14000
+Kyoto,6,off-peak,luxury,28800
+New York,1,shoulder,luxury,15000
+London,5,off-peak,budget,12000
+Kyoto,8,peak,mid-range,24000
+Mumbai,4,peak,budget,7200
+Kyoto,8,peak,budget,14400
+Paris,8,off-peak,mid-range,25600
+Tokyo,6,shoulder,luxury,72000
+Singapore,3,off-peak,luxury,14400
+Tokyo,9,off-peak,budget,17280
+Paris,2,off-peak,luxury,19200
+London,8,off-peak,budget,19200
+New York,6,off-peak,luxury,72000
+Mumbai,10,shoulder,mid-range,20000
+Tokyo,3,peak,budget,10800
+Mumbai,10,off-peak,budget,9600
+Mumbai,6,shoulder,luxury,36000
+London,5,shoulder,luxury,75000
+New York,10,off-peak,budget,24000
+Kyoto,1,shoulder,luxury,6000
+Paris,5,shoulder,budget,12000
+Singapore,2,shoulder,budget,2400
+Tokyo,7,peak,luxury,126000
+Mumbai,5,shoulder,luxury,30000
+Singapore,5,peak,mid-range,15000
+Singapore,2,peak,mid-range,6000
+Bali,2,shoulder,luxury,12000
+Paris,7,peak,budget,25200
+Singapore,1,shoulder,mid-range,2000
+Bali,5,peak,mid-range,15000
+Paris,8,peak,budget,28800
+Tokyo,2,peak,mid-range,12000
+Bali,5,peak,mid-range,15000
+New York,6,peak,mid-range,45000
+New York,3,off-peak,mid-range,12000
+Dubai,10,peak,luxury,90000
+Singapore,7,shoulder,luxury,42000
+London,8,shoulder,budget,24000
+Kyoto,10,peak,luxury,90000
+Mumbai,9,off-peak,budget,8640
+Singapore,3,off-peak,mid-range,4800
+Rome,10,shoulder,mid-range,20000
+Singapore,7,off-peak,mid-range,11200
+Kyoto,8,shoulder,budget,9600
+Rome,7,shoulder,luxury,42000
+Kyoto,5,off-peak,budget,4800
+Rome,10,shoulder,budget,12000
+Rome,8,peak,budget,14400
+London,6,off-peak,mid-range,24000
+Rome,5,off-peak,luxury,24000
+Rome,8,shoulder,luxury,48000
+Singapore,6,off-peak,budget,5760
+Singapore,10,peak,luxury,90000
+London,2,peak,budget,9000
+Bali,1,peak,mid-range,3000
+Kyoto,8,shoulder,mid-range,16000
+Kyoto,2,shoulder,luxury,12000
+Kyoto,2,shoulder,luxury,12000
+Singapore,10,peak,luxury,90000
+Kyoto,9,peak,mid-range,27000
+Kyoto,3,off-peak,budget,2880
+Bali,6,shoulder,mid-range,12000
+Bali,9,off-peak,mid-range,14400
+Tokyo,9,off-peak,luxury,86400
+Kyoto,7,peak,mid-range,21000
+Kyoto,5,shoulder,budget,6000
+London,10,shoulder,budget,30000
+Dubai,8,peak,mid-range,24000
+Paris,1,shoulder,budget,2400
+Dubai,8,shoulder,luxury,48000
+Kyoto,8,shoulder,luxury,48000
+Mumbai,8,off-peak,luxury,38400
+London,7,off-peak,budget,16800
+Singapore,9,shoulder,luxury,54000
+New York,8,off-peak,budget,19200
+Bali,9,shoulder,budget,10800
+London,7,shoulder,luxury,105000
+Dubai,6,shoulder,budget,7200
+Bali,9,peak,mid-range,27000
+Kyoto,3,peak,mid-range,9000
+Dubai,3,peak,luxury,27000
+Dubai,1,shoulder,budget,1200
+New York,6,peak,luxury,135000
+Mumbai,2,peak,budget,3600
+Singapore,8,off-peak,luxury,38400
+Dubai,2,off-peak,mid-range,3200
+Tokyo,1,shoulder,budget,2400
+Bali,7,off-peak,budget,6720
+Dubai,4,shoulder,budget,4800
+New York,1,off-peak,luxury,12000
+New York,5,peak,mid-range,37500
+Dubai,2,off-peak,luxury,9600
+Dubai,9,off-peak,luxury,43200
+Mumbai,8,peak,mid-range,24000
+Mumbai,3,shoulder,mid-range,6000
+Bali,5,shoulder,mid-range,10000
+Bali,8,peak,mid-range,24000
+London,9,off-peak,budget,21600
+London,3,shoulder,luxury,45000
+Dubai,5,shoulder,budget,6000
+Tokyo,2,peak,luxury,36000
+Singapore,8,shoulder,budget,9600
+Tokyo,8,off-peak,luxury,76800
+London,5,shoulder,budget,15000
+Paris,9,peak,budget,32400
+Rome,5,peak,budget,9000
+Bali,4,off-peak,budget,3840
+Dubai,3,shoulder,mid-range,6000
+Rome,2,shoulder,budget,2400
+Kyoto,8,off-peak,mid-range,12800
+Bali,8,peak,luxury,72000
+Bali,8,shoulder,budget,9600
+Singapore,7,off-peak,budget,6720
+Rome,6,peak,mid-range,18000
+Bali,8,peak,mid-range,24000
+Singapore,2,peak,mid-range,6000
+Dubai,2,off-peak,mid-range,3200
+New York,8,shoulder,mid-range,40000
+Tokyo,2,peak,budget,7200
+Mumbai,3,peak,mid-range,9000
+Paris,1,off-peak,budget,1920
+Paris,6,shoulder,mid-range,24000
+New York,3,peak,luxury,67500
+Rome,10,peak,budget,18000
+Rome,6,off-peak,luxury,28800
+Singapore,10,shoulder,budget,12000
+New York,3,peak,mid-range,22500
+Bali,1,peak,budget,1800
+Paris,2,off-peak,mid-range,6400
+Mumbai,8,off-peak,luxury,38400
+Paris,1,off-peak,budget,1920
+Mumbai,5,off-peak,budget,4800
+Singapore,7,peak,luxury,63000
+Singapore,7,off-peak,luxury,33600
+Bali,10,off-peak,budget,9600
+Bali,9,peak,mid-range,27000
+Tokyo,6,shoulder,mid-range,24000
+London,7,peak,mid-range,52500
+London,1,off-peak,mid-range,4000
+Dubai,2,shoulder,luxury,12000
+Tokyo,10,off-peak,budget,19200
+Paris,7,off-peak,budget,13440
+London,2,shoulder,mid-range,10000
+Kyoto,6,off-peak,mid-range,9600
+Tokyo,5,peak,mid-range,30000
+Tokyo,8,peak,mid-range,48000
+New York,6,off-peak,budget,14400
+Rome,2,off-peak,budget,1920
+Rome,8,shoulder,mid-range,16000
+London,5,off-peak,mid-range,20000
+Bali,3,off-peak,mid-range,4800
+Paris,6,off-peak,budget,11520
+Tokyo,9,off-peak,luxury,86400
+Mumbai,9,shoulder,mid-range,18000
+New York,5,peak,budget,22500
+New York,5,off-peak,luxury,60000
+New York,5,peak,luxury,112500
+Tokyo,6,off-peak,mid-range,19200
+Singapore,2,peak,budget,3600
+New York,6,shoulder,budget,18000
+Paris,9,off-peak,mid-range,28800
+Rome,1,peak,luxury,9000
+Rome,5,shoulder,luxury,30000
+Kyoto,7,peak,luxury,63000
+Rome,8,shoulder,luxury,48000
+Paris,7,peak,budget,25200
+Rome,8,off-peak,luxury,38400
+Dubai,3,off-peak,mid-range,4800
+Mumbai,5,shoulder,luxury,30000
+Mumbai,5,shoulder,budget,6000
+Paris,6,shoulder,budget,14400
+Singapore,1,shoulder,mid-range,2000
+Kyoto,1,peak,luxury,9000
+Bali,7,shoulder,luxury,42000
+Dubai,7,off-peak,mid-range,11200
+New York,4,peak,budget,18000
+London,10,peak,mid-range,75000
+London,3,off-peak,luxury,36000
+Tokyo,9,shoulder,mid-range,36000
+Bali,2,off-peak,mid-range,3200
+Bali,2,shoulder,budget,2400
+Kyoto,1,shoulder,luxury,6000
+New York,3,peak,mid-range,22500
+Kyoto,3,off-peak,luxury,14400
+Paris,9,shoulder,budget,21600
+New York,2,peak,luxury,45000
+Paris,1,peak,mid-range,6000
+Kyoto,8,off-peak,luxury,38400
+Kyoto,2,off-peak,mid-range,3200
+Bali,2,shoulder,mid-range,4000
+Paris,9,peak,budget,32400
+Paris,7,shoulder,budget,16800
+Mumbai,9,off-peak,mid-range,14400
+London,10,peak,budget,45000
+Bali,2,shoulder,budget,2400
+London,1,shoulder,luxury,15000
+Paris,4,peak,luxury,72000
+New York,5,shoulder,luxury,75000
+Rome,3,peak,mid-range,9000
+Mumbai,2,peak,mid-range,6000
+Dubai,10,peak,budget,18000
+Tokyo,4,peak,luxury,72000
+New York,4,off-peak,mid-range,16000
+London,9,shoulder,mid-range,45000
+Rome,10,shoulder,budget,12000
+Paris,1,off-peak,mid-range,3200
+Singapore,4,off-peak,luxury,19200
+Tokyo,2,shoulder,budget,4800
+Bali,4,shoulder,mid-range,8000
+London,9,shoulder,luxury,135000
+Rome,4,off-peak,budget,3840
+Tokyo,1,off-peak,mid-range,3200
+Kyoto,3,off-peak,luxury,14400
+Singapore,4,peak,mid-range,12000
+Tokyo,4,peak,mid-range,24000
+Tokyo,2,peak,mid-range,12000
+London,6,shoulder,mid-range,30000
+Tokyo,10,shoulder,luxury,120000
+Rome,2,peak,mid-range,6000
+Paris,1,shoulder,budget,2400
+Paris,8,off-peak,luxury,76800
+Singapore,9,off-peak,luxury,43200
+Mumbai,6,peak,luxury,54000
+Rome,8,off-peak,luxury,38400
+Bali,3,shoulder,luxury,18000
+Tokyo,1,peak,mid-range,6000
+Dubai,6,off-peak,budget,5760
+Singapore,9,peak,mid-range,27000
+Rome,4,shoulder,budget,4800
+Tokyo,7,off-peak,luxury,67200
+Rome,8,shoulder,luxury,48000
+Paris,8,shoulder,budget,19200
+Rome,9,off-peak,luxury,43200
+Bali,9,off-peak,mid-range,14400
+New York,6,off-peak,luxury,72000
+Dubai,1,shoulder,mid-range,2000
+Tokyo,4,shoulder,budget,9600
+Bali,7,off-peak,mid-range,11200
+London,2,peak,mid-range,15000
+Dubai,10,off-peak,luxury,48000
+Tokyo,7,peak,budget,25200
+Rome,5,off-peak,budget,4800
+Singapore,3,shoulder,mid-range,6000
+Dubai,3,off-peak,budget,2880
+New York,2,off-peak,luxury,24000
+Kyoto,8,off-peak,mid-range,12800
+Bali,10,off-peak,mid-range,16000
+Paris,10,shoulder,budget,24000
+Bali,3,peak,budget,5400
+New York,7,shoulder,luxury,105000
+Dubai,6,peak,luxury,54000
+Bali,7,off-peak,mid-range,11200
+Singapore,2,peak,luxury,18000
+Bali,4,off-peak,mid-range,6400
+Tokyo,3,off-peak,luxury,28800
+Tokyo,1,shoulder,mid-range,4000
+Dubai,2,off-peak,budget,1920
+Bali,5,shoulder,budget,6000
+Kyoto,6,shoulder,budget,7200
+Bali,5,off-peak,mid-range,8000
+New York,7,peak,mid-range,52500
+Dubai,3,shoulder,budget,3600
+Tokyo,7,off-peak,budget,13440
+Dubai,3,off-peak,mid-range,4800
+Paris,1,peak,luxury,18000
+Mumbai,7,off-peak,budget,6720
+New York,3,shoulder,luxury,45000
+Tokyo,8,peak,mid-range,48000
+Rome,5,peak,mid-range,15000
+Bali,5,shoulder,budget,6000
+Mumbai,6,shoulder,luxury,36000
+Dubai,7,peak,budget,12600
+New York,5,peak,budget,22500
+Mumbai,1,shoulder,mid-range,2000
+Rome,10,off-peak,luxury,48000
+Kyoto,7,shoulder,mid-range,14000
+Kyoto,5,peak,luxury,45000
+London,3,peak,luxury,67500
+Singapore,6,off-peak,mid-range,9600
+Rome,8,shoulder,mid-range,16000
+Dubai,2,off-peak,luxury,9600
+Kyoto,1,peak,mid-range,3000
+New York,5,peak,mid-range,37500
+Singapore,10,peak,luxury,90000
+Mumbai,9,shoulder,mid-range,18000
+London,2,peak,mid-range,15000
+Dubai,4,off-peak,luxury,19200
+New York,8,shoulder,mid-range,40000
+London,10,peak,budget,45000
+Mumbai,3,peak,luxury,27000
+Tokyo,1,peak,luxury,18000
+Paris,2,off-peak,mid-range,6400
+Singapore,10,peak,budget,18000
+Singapore,8,shoulder,mid-range,16000
+Kyoto,1,peak,luxury,9000
+Tokyo,3,off-peak,luxury,28800
+Paris,10,off-peak,mid-range,32000
+Bali,1,peak,mid-range,3000
+Paris,1,shoulder,mid-range,4000
+Singapore,9,shoulder,budget,10800
+Kyoto,3,shoulder,luxury,18000
+Tokyo,2,peak,budget,7200
+Kyoto,1,peak,budget,1800
+London,3,shoulder,mid-range,15000
+Rome,5,peak,mid-range,15000
+Singapore,10,off-peak,budget,9600
+Tokyo,4,off-peak,luxury,38400
+London,3,off-peak,mid-range,12000
+London,5,shoulder,mid-range,25000
+Dubai,6,peak,luxury,54000
+Paris,7,shoulder,mid-range,28000
+Singapore,4,off-peak,mid-range,6400
+Mumbai,1,off-peak,mid-range,1600
+Mumbai,3,shoulder,luxury,18000
+Bali,10,peak,luxury,90000
+Dubai,7,peak,luxury,63000
+London,4,peak,luxury,90000
+London,6,peak,luxury,135000
+Kyoto,9,off-peak,mid-range,14400
+Dubai,5,peak,mid-range,15000
+Rome,8,peak,budget,14400
+Singapore,10,shoulder,luxury,60000
+Tokyo,2,off-peak,mid-range,6400
+Mumbai,5,peak,luxury,45000
+Tokyo,10,shoulder,mid-range,40000
+Bali,8,shoulder,luxury,48000
+Kyoto,8,off-peak,budget,7680
+London,6,shoulder,luxury,90000
+Mumbai,1,off-peak,luxury,4800
+Paris,9,off-peak,mid-range,28800
+New York,9,off-peak,luxury,108000
+Singapore,9,off-peak,luxury,43200
+Tokyo,5,off-peak,luxury,48000
+Tokyo,7,off-peak,budget,13440
+Dubai,9,off-peak,luxury,43200
+London,1,off-peak,budget,2400
+Bali,6,shoulder,mid-range,12000
+Singapore,7,peak,mid-range,21000
+Dubai,3,off-peak,luxury,14400
+Dubai,4,peak,mid-range,12000
+Paris,10,peak,luxury,180000
+Bali,8,peak,budget,14400
+London,4,off-peak,budget,9600
+Bali,6,off-peak,budget,5760
+Mumbai,3,off-peak,mid-range,4800
+Rome,7,off-peak,budget,6720
+Mumbai,2,shoulder,mid-range,4000
+Mumbai,9,peak,mid-range,27000
+Rome,6,peak,mid-range,18000
+Paris,4,shoulder,luxury,48000
+Bali,9,shoulder,luxury,54000
+Rome,9,off-peak,luxury,43200
+New York,10,off-peak,budget,24000
+New York,8,shoulder,budget,24000
+London,2,shoulder,budget,6000
+Dubai,9,shoulder,mid-range,18000
+New York,6,peak,luxury,135000
+Rome,10,peak,mid-range,30000
+New York,9,peak,budget,40500
+Dubai,5,shoulder,budget,6000
+Mumbai,5,peak,luxury,45000
+Tokyo,5,peak,budget,18000
+New York,3,off-peak,luxury,36000
+London,3,peak,budget,13500
+Rome,3,peak,mid-range,9000
+Paris,5,off-peak,budget,9600
+New York,4,shoulder,luxury,60000
+Dubai,7,shoulder,budget,8400
+Singapore,10,shoulder,mid-range,20000
+Mumbai,9,shoulder,luxury,54000
+New York,6,off-peak,luxury,72000
+Dubai,3,off-peak,mid-range,4800
+Rome,10,shoulder,luxury,60000
+London,8,off-peak,mid-range,32000
+Singapore,6,shoulder,luxury,36000
+Tokyo,9,peak,mid-range,54000
+Dubai,1,shoulder,mid-range,2000
+Dubai,3,shoulder,luxury,18000
+Rome,4,peak,mid-range,12000
+Mumbai,8,peak,budget,14400
+London,8,peak,mid-range,60000
+Tokyo,10,peak,budget,36000
+London,1,shoulder,mid-range,5000
+Tokyo,7,off-peak,mid-range,22400
+Paris,3,peak,mid-range,18000
+London,9,shoulder,mid-range,45000
+Mumbai,9,off-peak,mid-range,14400
+Rome,7,shoulder,mid-range,14000
+Kyoto,7,shoulder,luxury,42000
+Paris,5,peak,budget,18000
+Bali,3,peak,luxury,27000
+London,8,off-peak,mid-range,32000
+Kyoto,10,off-peak,budget,9600
+Kyoto,2,shoulder,luxury,12000
+New York,1,off-peak,budget,2400
+Rome,7,off-peak,mid-range,11200
+Bali,6,off-peak,budget,5760
+Tokyo,2,shoulder,luxury,24000
+New York,4,shoulder,mid-range,20000
+Bali,9,shoulder,budget,10800
+Kyoto,8,peak,mid-range,24000
+Rome,6,off-peak,budget,5760
+Dubai,10,shoulder,luxury,60000
+Dubai,8,peak,budget,14400
+Bali,1,shoulder,luxury,6000
+Paris,2,peak,luxury,36000
+Tokyo,7,off-peak,luxury,67200
+London,3,peak,mid-range,22500
+Mumbai,8,peak,luxury,72000
+Dubai,1,peak,mid-range,3000
+New York,8,off-peak,budget,19200
+Mumbai,8,peak,budget,14400
+Dubai,3,shoulder,mid-range,6000
+New York,3,peak,luxury,67500
+Kyoto,7,peak,mid-range,21000
+Singapore,5,off-peak,mid-range,8000
+Bali,1,shoulder,mid-range,2000
+Tokyo,6,off-peak,mid-range,19200
+Singapore,7,peak,budget,12600
+Tokyo,2,shoulder,mid-range,8000
+New York,7,peak,luxury,157500
+Bali,1,shoulder,luxury,6000
+Bali,6,off-peak,mid-range,9600
+Tokyo,8,off-peak,luxury,76800
+New York,6,peak,luxury,135000
+Kyoto,10,peak,luxury,90000
+Tokyo,6,shoulder,budget,14400
+Mumbai,10,shoulder,mid-range,20000
+Rome,9,peak,mid-range,27000
+Kyoto,1,shoulder,luxury,6000
+Paris,7,peak,luxury,126000
+New York,8,shoulder,mid-range,40000
+Tokyo,2,shoulder,mid-range,8000
+Singapore,3,peak,budget,5400
+Singapore,3,shoulder,mid-range,6000
+Mumbai,4,off-peak,mid-range,6400
+Rome,10,peak,luxury,90000
+Paris,7,shoulder,budget,16800
+Bali,1,shoulder,budget,1200
+Kyoto,2,peak,budget,3600
+London,6,off-peak,mid-range,24000
+Rome,9,peak,budget,16200
+London,4,peak,mid-range,30000
+Singapore,10,off-peak,budget,9600
+London,7,shoulder,mid-range,35000
+Kyoto,3,shoulder,budget,3600
+Tokyo,9,off-peak,mid-range,28800
+London,5,off-peak,luxury,60000
+Mumbai,5,peak,mid-range,15000
+New York,8,off-peak,budget,19200
+Kyoto,8,peak,budget,14400
+Singapore,4,shoulder,budget,4800
+London,4,off-peak,budget,9600
+Rome,2,shoulder,budget,2400
+Rome,8,shoulder,luxury,48000
+Rome,3,peak,budget,5400
+Paris,5,off-peak,mid-range,16000
+Dubai,5,shoulder,mid-range,10000
+Rome,3,shoulder,mid-range,6000
+Mumbai,2,peak,mid-range,6000
+Singapore,4,shoulder,luxury,24000
+Tokyo,5,peak,mid-range,30000
+Dubai,1,off-peak,luxury,4800
+London,6,peak,luxury,135000
+Dubai,7,shoulder,luxury,42000
+London,6,peak,mid-range,45000
+London,2,peak,budget,9000
+London,8,peak,luxury,180000
+Singapore,3,peak,mid-range,9000
+Dubai,6,off-peak,luxury,28800
+New York,10,peak,budget,45000
+Singapore,5,shoulder,mid-range,10000
+London,6,peak,luxury,135000
+Tokyo,10,peak,mid-range,60000
+London,8,shoulder,mid-range,40000
+London,7,shoulder,budget,21000
+Singapore,4,peak,luxury,36000
+New York,7,peak,mid-range,52500
+Kyoto,3,peak,mid-range,9000
+Paris,10,peak,budget,36000
+Tokyo,9,off-peak,budget,17280
+London,4,peak,mid-range,30000
+Kyoto,8,shoulder,budget,9600
+Rome,6,shoulder,budget,7200
+Tokyo,2,off-peak,mid-range,6400
+Tokyo,7,peak,luxury,126000
+Mumbai,8,shoulder,budget,9600
+Mumbai,5,shoulder,mid-range,10000
+New York,9,off-peak,luxury,108000
+Kyoto,7,shoulder,budget,8400
+Kyoto,2,peak,mid-range,6000
+Kyoto,1,off-peak,luxury,4800
+Tokyo,7,off-peak,luxury,67200
+London,3,shoulder,budget,9000
+New York,1,off-peak,mid-range,4000
+Kyoto,2,peak,mid-range,6000
+London,1,shoulder,budget,3000
+Bali,5,off-peak,luxury,24000
+Kyoto,3,shoulder,budget,3600
+Paris,9,peak,mid-range,54000
+Rome,1,shoulder,budget,1200
+New York,7,off-peak,mid-range,28000
+Paris,2,shoulder,budget,4800
+Tokyo,1,shoulder,budget,2400
+Tokyo,3,off-peak,budget,5760
+Singapore,8,peak,budget,14400
+Singapore,3,shoulder,mid-range,6000
+Kyoto,8,shoulder,luxury,48000
+Bali,6,off-peak,mid-range,9600
+Rome,7,peak,luxury,63000
+Paris,2,shoulder,luxury,24000
+Kyoto,8,off-peak,budget,7680
+Tokyo,9,shoulder,budget,21600
+Dubai,8,off-peak,luxury,38400
+New York,6,shoulder,mid-range,30000
+Singapore,7,peak,budget,12600
+Singapore,10,off-peak,budget,9600
+Paris,7,peak,budget,25200
+Dubai,2,peak,mid-range,6000
+Mumbai,8,peak,budget,14400
+Paris,4,peak,mid-range,24000
+Mumbai,3,shoulder,luxury,18000
+Tokyo,9,peak,mid-range,54000
+Rome,9,shoulder,budget,10800
+New York,7,off-peak,luxury,84000
+Kyoto,7,peak,mid-range,21000
+New York,2,off-peak,mid-range,8000
+New York,9,peak,budget,40500
+Mumbai,6,off-peak,mid-range,9600
+New York,2,shoulder,budget,6000
+Kyoto,6,off-peak,mid-range,9600
+New York,8,shoulder,luxury,120000
+Mumbai,2,shoulder,luxury,12000
+Bali,1,peak,luxury,9000
+Tokyo,8,shoulder,mid-range,32000
+Bali,4,shoulder,mid-range,8000
+Bali,1,peak,mid-range,3000
+Dubai,1,shoulder,mid-range,2000
+Mumbai,5,peak,luxury,45000
+Kyoto,6,shoulder,mid-range,12000
+Paris,5,peak,mid-range,30000
+Bali,3,off-peak,mid-range,4800
+London,8,off-peak,luxury,96000
+Paris,9,shoulder,mid-range,36000
+Paris,2,off-peak,luxury,19200
+Tokyo,4,peak,budget,14400
+Singapore,7,off-peak,mid-range,11200
+Mumbai,8,off-peak,luxury,38400
+Tokyo,7,peak,budget,25200
+Rome,2,peak,budget,3600
+London,2,peak,luxury,45000
+New York,8,peak,mid-range,60000
+Tokyo,1,off-peak,mid-range,3200
+Dubai,7,shoulder,luxury,42000
+Tokyo,3,shoulder,budget,7200
+Paris,7,shoulder,budget,16800
+Mumbai,4,off-peak,budget,3840
+Paris,9,peak,mid-range,54000
+Rome,5,off-peak,luxury,24000
+New York,9,shoulder,budget,27000
+Mumbai,4,off-peak,mid-range,6400
+Paris,5,off-peak,luxury,48000
+Rome,4,shoulder,luxury,24000
+Singapore,6,shoulder,luxury,36000
+Singapore,9,off-peak,luxury,43200
+Dubai,8,off-peak,budget,7680
+Kyoto,7,peak,budget,12600
+Paris,3,off-peak,mid-range,9600
+New York,5,shoulder,luxury,75000
+London,4,off-peak,luxury,48000
+Singapore,5,shoulder,mid-range,10000
+Paris,4,shoulder,budget,9600
+Mumbai,3,off-peak,budget,2880
+Paris,1,off-peak,mid-range,3200
+New York,7,shoulder,luxury,105000
+Rome,3,peak,budget,5400
+Mumbai,4,shoulder,budget,4800
+Bali,10,shoulder,luxury,60000
+Bali,3,off-peak,budget,2880
+Singapore,10,shoulder,mid-range,20000
+Mumbai,7,peak,luxury,63000
+Kyoto,3,off-peak,luxury,14400
+Dubai,4,peak,budget,7200
+London,7,shoulder,mid-range,35000
+Paris,6,peak,mid-range,36000
+Bali,2,off-peak,luxury,9600
+Rome,1,peak,mid-range,3000
+Paris,9,off-peak,luxury,86400
+Paris,6,shoulder,budget,14400
+New York,4,peak,mid-range,30000
+New York,1,off-peak,mid-range,4000
+London,3,peak,mid-range,22500
+London,9,off-peak,budget,21600
+Rome,9,off-peak,luxury,43200
+Paris,5,shoulder,luxury,60000
+London,1,shoulder,mid-range,5000
+Singapore,10,off-peak,luxury,48000
+Bali,5,off-peak,luxury,24000
+Dubai,5,off-peak,luxury,24000
+Kyoto,3,off-peak,budget,2880
+Paris,5,off-peak,luxury,48000
+London,3,peak,luxury,67500
+London,7,peak,mid-range,52500
+London,10,shoulder,luxury,150000
+Rome,5,off-peak,luxury,24000
+Tokyo,10,off-peak,luxury,96000
+Mumbai,9,shoulder,budget,10800
+Paris,5,peak,mid-range,30000
+London,10,off-peak,budget,24000
+Bali,1,off-peak,mid-range,1600
+Mumbai,6,peak,budget,10800
+Mumbai,8,shoulder,budget,9600
+Rome,4,peak,budget,7200
+Singapore,5,peak,luxury,45000
+Singapore,1,shoulder,budget,1200
+New York,1,off-peak,luxury,12000
+Rome,1,off-peak,luxury,4800
+Tokyo,4,peak,budget,14400
+Dubai,5,off-peak,luxury,24000
+Kyoto,10,off-peak,luxury,48000
+New York,1,shoulder,mid-range,5000
+Singapore,1,peak,mid-range,3000
+Tokyo,7,off-peak,mid-range,22400
+Bali,9,off-peak,luxury,43200
+Paris,1,peak,mid-range,6000
+Tokyo,7,off-peak,mid-range,22400
+Dubai,5,off-peak,budget,4800
+New York,5,off-peak,budget,12000
+Dubai,8,peak,mid-range,24000
+Singapore,1,shoulder,budget,1200
+Bali,7,shoulder,mid-range,14000
+Singapore,4,shoulder,budget,4800
+Bali,8,off-peak,luxury,38400
+Kyoto,6,peak,luxury,54000
+Tokyo,10,off-peak,budget,19200
+Paris,1,peak,budget,3600
+Mumbai,4,shoulder,luxury,24000
+Singapore,6,shoulder,luxury,36000
+New York,9,shoulder,mid-range,45000
+Kyoto,2,peak,luxury,18000
+Dubai,1,shoulder,mid-range,2000
+London,4,off-peak,budget,9600
+Paris,5,shoulder,mid-range,20000
+Mumbai,2,peak,budget,3600
+Paris,5,peak,luxury,90000
+London,4,peak,mid-range,30000
+Bali,5,off-peak,mid-range,8000
+Kyoto,3,off-peak,mid-range,4800
+Paris,4,peak,budget,14400
+Paris,3,shoulder,luxury,36000
+London,10,off-peak,budget,24000
+Singapore,2,shoulder,mid-range,4000
+Paris,1,peak,mid-range,6000
+Tokyo,5,peak,mid-range,30000
+Dubai,3,off-peak,mid-range,4800
+Mumbai,4,off-peak,mid-range,6400
+Mumbai,9,off-peak,mid-range,14400
+London,7,shoulder,mid-range,35000
+Rome,9,peak,luxury,81000
+Singapore,9,shoulder,budget,10800
+Mumbai,8,peak,luxury,72000
+Singapore,6,shoulder,mid-range,12000
+London,3,off-peak,mid-range,12000
+Singapore,8,shoulder,luxury,48000
+Kyoto,7,off-peak,budget,6720
+Paris,10,peak,budget,36000
+Singapore,9,shoulder,budget,10800
+New York,2,off-peak,mid-range,8000
+Kyoto,6,shoulder,luxury,36000
+Mumbai,5,off-peak,luxury,24000
+Dubai,7,shoulder,luxury,42000
+Dubai,10,off-peak,budget,9600
+London,7,peak,mid-range,52500
+Bali,10,peak,budget,18000
+New York,2,shoulder,budget,6000
+Rome,3,shoulder,luxury,18000
+Bali,10,peak,luxury,90000
+Singapore,9,off-peak,luxury,43200
+New York,3,shoulder,luxury,45000
+New York,10,off-peak,mid-range,40000
+Dubai,2,off-peak,budget,1920
+New York,2,peak,budget,9000
+Mumbai,3,peak,mid-range,9000
+New York,1,shoulder,budget,3000
+Bali,4,peak,budget,7200
+New York,1,peak,mid-range,7500
+London,8,off-peak,luxury,96000
+Mumbai,10,off-peak,budget,9600
+Kyoto,1,off-peak,luxury,4800
+Bali,5,off-peak,mid-range,8000
+Paris,1,shoulder,budget,2400
+London,1,off-peak,luxury,12000
+Kyoto,9,peak,luxury,81000
+Singapore,3,peak,luxury,27000
+Bali,9,shoulder,luxury,54000
+Kyoto,9,shoulder,luxury,54000
+New York,2,peak,budget,9000
+Kyoto,9,shoulder,luxury,54000
+Dubai,5,shoulder,mid-range,10000
+New York,9,peak,budget,40500
+Mumbai,4,peak,budget,7200
+Paris,8,off-peak,mid-range,25600
+Bali,7,peak,luxury,63000
+Tokyo,8,off-peak,mid-range,25600
+Kyoto,9,shoulder,luxury,54000
+New York,9,off-peak,budget,21600
+Kyoto,2,peak,luxury,18000
+Tokyo,7,off-peak,budget,13440
+Tokyo,8,shoulder,budget,19200
+Paris,10,peak,luxury,180000
+Kyoto,1,off-peak,mid-range,1600
+Singapore,8,off-peak,budget,7680
+London,10,off-peak,budget,24000
+London,5,shoulder,luxury,75000
+New York,8,shoulder,budget,24000
+Singapore,1,peak,luxury,9000
+Singapore,10,shoulder,luxury,60000
+London,9,shoulder,budget,27000
+Dubai,1,shoulder,luxury,6000
+Tokyo,2,off-peak,budget,3840
+Bali,4,peak,budget,7200
+Mumbai,3,peak,luxury,27000
+New York,4,off-peak,mid-range,16000
+New York,9,off-peak,luxury,108000
+Kyoto,6,shoulder,luxury,36000
+Dubai,10,shoulder,mid-range,20000
+Bali,10,shoulder,mid-range,20000
+Singapore,3,peak,mid-range,9000
+Bali,8,off-peak,mid-range,12800
+Dubai,1,peak,luxury,9000
+Mumbai,8,peak,luxury,72000
+London,5,peak,budget,22500
+Kyoto,7,off-peak,mid-range,11200
+Kyoto,5,off-peak,budget,4800
+London,9,peak,luxury,202500
+London,1,off-peak,budget,2400
+Dubai,1,shoulder,mid-range,2000
+Paris,8,off-peak,mid-range,25600
+Singapore,8,shoulder,mid-range,16000
+Dubai,9,shoulder,budget,10800
+Mumbai,2,peak,mid-range,6000
+Bali,8,off-peak,luxury,38400
+Paris,7,shoulder,mid-range,28000
+Singapore,9,shoulder,luxury,54000
+Tokyo,2,off-peak,budget,3840
+Tokyo,2,off-peak,mid-range,6400
+Dubai,10,peak,budget,18000
+Mumbai,1,off-peak,mid-range,1600
+Bali,8,off-peak,luxury,38400
+New York,7,shoulder,mid-range,35000
+Kyoto,7,peak,mid-range,21000
+Rome,10,shoulder,mid-range,20000
+London,3,peak,budget,13500
+Paris,3,peak,mid-range,18000
+Mumbai,10,off-peak,luxury,48000
+Dubai,10,off-peak,mid-range,16000
+Bali,1,shoulder,mid-range,2000
+Rome,5,peak,luxury,45000
+Mumbai,7,peak,mid-range,21000
+Bali,1,peak,budget,1800
+Rome,6,shoulder,budget,7200
+Dubai,7,shoulder,luxury,42000
+Kyoto,3,shoulder,budget,3600
+Dubai,2,shoulder,mid-range,4000
+New York,2,shoulder,mid-range,10000
+Tokyo,6,peak,luxury,108000
+London,10,off-peak,budget,24000
+Bali,4,shoulder,mid-range,8000
+Paris,3,off-peak,luxury,28800
+Dubai,9,off-peak,budget,8640
+Paris,4,shoulder,mid-range,16000
+Bali,2,peak,budget,3600
+Dubai,10,shoulder,mid-range,20000
+Paris,1,off-peak,budget,1920
+Kyoto,9,off-peak,luxury,43200
+Dubai,1,off-peak,luxury,4800
+Mumbai,7,peak,budget,12600
+Paris,7,peak,luxury,126000
+New York,10,off-peak,mid-range,40000
+Singapore,9,peak,mid-range,27000
+Tokyo,6,peak,luxury,108000
+Kyoto,3,off-peak,mid-range,4800
+London,5,peak,luxury,112500
+Rome,5,off-peak,mid-range,8000
+Bali,6,off-peak,mid-range,9600
+Kyoto,7,shoulder,luxury,42000
+Paris,2,shoulder,mid-range,8000
+Mumbai,5,off-peak,luxury,24000
+Kyoto,6,shoulder,budget,7200
+Rome,7,off-peak,budget,6720
+Dubai,4,shoulder,luxury,24000
+Rome,2,off-peak,luxury,9600
+Paris,3,shoulder,budget,7200
+Bali,2,shoulder,luxury,12000
+Tokyo,7,off-peak,budget,13440
+Rome,7,off-peak,budget,6720
+Bali,1,peak,mid-range,3000
+Paris,1,peak,mid-range,6000
+Tokyo,3,shoulder,budget,7200
+Kyoto,5,shoulder,budget,6000
+New York,9,off-peak,luxury,108000
+Dubai,3,off-peak,budget,2880
+Tokyo,7,shoulder,budget,16800
+New York,1,peak,budget,4500
+Mumbai,10,shoulder,budget,12000
+London,5,off-peak,budget,12000
+Rome,3,off-peak,luxury,14400
+Mumbai,5,peak,luxury,45000
+Tokyo,6,peak,mid-range,36000
+London,2,shoulder,mid-range,10000
+Kyoto,4,peak,luxury,36000
+Bali,6,off-peak,luxury,28800
+Dubai,4,shoulder,luxury,24000
+Kyoto,8,shoulder,luxury,48000
+London,5,shoulder,luxury,75000
+Tokyo,2,off-peak,budget,3840
+New York,7,peak,mid-range,52500
+Rome,3,peak,mid-range,9000
+Mumbai,9,shoulder,mid-range,18000
+Kyoto,8,off-peak,luxury,38400
+Paris,6,shoulder,luxury,72000
+Dubai,3,off-peak,luxury,14400
+Tokyo,10,shoulder,mid-range,40000
+Tokyo,9,shoulder,luxury,108000
+London,2,off-peak,mid-range,8000
+New York,6,peak,mid-range,45000
+Kyoto,2,peak,luxury,18000
+Singapore,5,shoulder,luxury,30000
+Kyoto,7,shoulder,budget,8400
+Kyoto,4,shoulder,mid-range,8000
+Tokyo,3,peak,budget,10800
+Paris,4,off-peak,luxury,38400
+Mumbai,3,peak,mid-range,9000
+Bali,9,peak,luxury,81000
+London,8,peak,luxury,180000
+Dubai,3,off-peak,budget,2880
+Paris,7,off-peak,mid-range,22400
+Bali,9,shoulder,mid-range,18000
+London,1,shoulder,luxury,15000
+Paris,3,off-peak,budget,5760
+Paris,8,shoulder,budget,19200
+London,4,peak,budget,18000
+Singapore,7,shoulder,mid-range,14000
+Singapore,10,off-peak,mid-range,16000
+Dubai,3,peak,mid-range,9000
+London,5,shoulder,mid-range,25000
+Rome,1,off-peak,budget,960
+Paris,6,peak,luxury,108000
+Paris,6,peak,luxury,108000
+London,2,off-peak,mid-range,8000
+Dubai,6,peak,mid-range,18000
+Tokyo,10,shoulder,luxury,120000
+Kyoto,1,peak,budget,1800
+Paris,7,off-peak,mid-range,22400
+Bali,1,peak,budget,1800
+Bali,10,shoulder,budget,12000
+Bali,4,off-peak,luxury,19200
+New York,6,peak,luxury,135000
+New York,4,shoulder,budget,12000
+Paris,2,off-peak,luxury,19200
+Singapore,5,peak,budget,9000
+Kyoto,2,off-peak,mid-range,3200
+Kyoto,5,off-peak,budget,4800
+Tokyo,10,shoulder,luxury,120000
+London,2,peak,luxury,45000
+New York,4,off-peak,budget,9600
+Paris,2,off-peak,budget,3840
+Singapore,4,peak,luxury,36000
+Rome,1,off-peak,mid-range,1600
+Mumbai,4,peak,budget,7200
+Mumbai,3,off-peak,luxury,14400
+Singapore,9,off-peak,budget,8640
+London,5,shoulder,budget,15000
+Bali,9,off-peak,luxury,43200
+New York,8,off-peak,mid-range,32000
+Kyoto,9,peak,mid-range,27000
+Dubai,8,shoulder,mid-range,16000
+Rome,4,off-peak,mid-range,6400
+Paris,5,peak,mid-range,30000
+Mumbai,4,shoulder,budget,4800
+Bali,4,shoulder,luxury,24000
+Singapore,2,shoulder,budget,2400
+Kyoto,8,off-peak,budget,7680
+Paris,3,shoulder,luxury,36000
+Rome,3,off-peak,mid-range,4800
+Kyoto,3,shoulder,luxury,18000
+Singapore,6,shoulder,budget,7200
+Singapore,7,off-peak,budget,6720
+Kyoto,4,peak,mid-range,12000
+Paris,10,shoulder,budget,24000
+London,6,off-peak,budget,14400
+Paris,2,off-peak,budget,3840
+Kyoto,7,peak,mid-range,21000
+Tokyo,9,shoulder,luxury,108000
+New York,2,peak,mid-range,15000
+New York,9,peak,budget,40500
+Bali,6,off-peak,mid-range,9600
+Singapore,3,off-peak,mid-range,4800
+Singapore,9,shoulder,budget,10800
+Bali,6,shoulder,mid-range,12000
+Paris,8,peak,budget,28800
+New York,9,peak,budget,40500
+Dubai,3,shoulder,mid-range,6000
+Dubai,8,shoulder,mid-range,16000
+Mumbai,5,peak,luxury,45000
+Mumbai,3,peak,budget,5400
+Mumbai,1,shoulder,budget,1200
+Mumbai,9,off-peak,mid-range,14400
+New York,5,peak,mid-range,37500
+Mumbai,4,peak,luxury,36000
+Rome,10,off-peak,luxury,48000
+Bali,7,shoulder,budget,8400
+Rome,9,off-peak,mid-range,14400
+Kyoto,1,off-peak,luxury,4800
+London,1,off-peak,luxury,12000
+Bali,7,peak,budget,12600
+New York,4,shoulder,luxury,60000
+New York,5,shoulder,budget,15000
+New York,1,shoulder,luxury,15000
+Singapore,2,shoulder,luxury,12000
+Mumbai,6,peak,mid-range,18000
+Rome,8,peak,luxury,72000
+Tokyo,2,shoulder,mid-range,8000
+Tokyo,2,peak,mid-range,12000
+New York,1,peak,mid-range,7500
+London,5,off-peak,mid-range,20000
+New York,8,shoulder,luxury,120000
+London,1,peak,luxury,22500
+Paris,6,off-peak,luxury,57600
+Bali,5,peak,luxury,45000
+Bali,7,shoulder,mid-range,14000
+Mumbai,4,off-peak,budget,3840
+New York,5,peak,luxury,112500
+Mumbai,8,peak,mid-range,24000
+Bali,9,shoulder,mid-range,18000
+Mumbai,6,off-peak,mid-range,9600
+Rome,9,off-peak,mid-range,14400
+Bali,9,peak,luxury,81000
+New York,1,off-peak,mid-range,4000
+London,7,off-peak,mid-range,28000
+Paris,8,shoulder,mid-range,32000
+Mumbai,4,off-peak,luxury,19200
+Dubai,5,off-peak,mid-range,8000
+Bali,1,off-peak,budget,960
+Rome,4,shoulder,mid-range,8000
+Tokyo,9,off-peak,mid-range,28800
+Tokyo,5,off-peak,mid-range,16000
+London,6,shoulder,mid-range,30000
+Paris,6,off-peak,budget,11520
+Bali,1,peak,luxury,9000
+New York,9,off-peak,budget,21600
+Tokyo,4,off-peak,luxury,38400
+London,3,off-peak,budget,7200
+Mumbai,9,off-peak,budget,8640
+Kyoto,1,shoulder,mid-range,2000
+Dubai,8,peak,budget,14400
+Rome,4,peak,mid-range,12000
+Mumbai,2,off-peak,mid-range,3200
+London,5,shoulder,budget,15000
+Mumbai,3,shoulder,luxury,18000
+Singapore,2,peak,budget,3600
+Mumbai,10,off-peak,budget,9600
+Dubai,8,shoulder,mid-range,16000
+Rome,4,peak,luxury,36000
+Bali,9,peak,luxury,81000
+Kyoto,7,peak,luxury,63000
+Paris,4,off-peak,luxury,38400
+London,8,peak,luxury,180000
+Dubai,6,shoulder,budget,7200
+Rome,2,off-peak,budget,1920
+Rome,8,off-peak,mid-range,12800
+Dubai,5,peak,mid-range,15000
+Singapore,5,peak,luxury,45000
+Mumbai,9,peak,luxury,81000
+Paris,2,peak,budget,7200
+Bali,5,off-peak,mid-range,8000
+Mumbai,1,shoulder,mid-range,2000
+Dubai,4,off-peak,mid-range,6400
+Dubai,4,off-peak,luxury,19200
+Dubai,4,shoulder,budget,4800
+Bali,10,peak,luxury,90000
+Singapore,8,off-peak,luxury,38400
+Rome,8,peak,budget,14400
+London,5,shoulder,budget,15000
+Mumbai,6,shoulder,luxury,36000
+London,10,off-peak,budget,24000
+Kyoto,7,off-peak,luxury,33600
+London,4,off-peak,budget,9600
+Dubai,3,off-peak,luxury,14400
+Mumbai,10,off-peak,budget,9600
+Paris,1,off-peak,budget,1920
+Paris,6,peak,mid-range,36000
+Paris,8,shoulder,luxury,96000
+Mumbai,5,shoulder,budget,6000
+Paris,10,off-peak,mid-range,32000
+Mumbai,5,off-peak,mid-range,8000
+Mumbai,7,peak,mid-range,21000
+Rome,1,off-peak,luxury,4800
+Mumbai,1,off-peak,mid-range,1600
+Mumbai,3,off-peak,luxury,14400
+Dubai,8,off-peak,budget,7680
+New York,2,shoulder,mid-range,10000
+Rome,6,shoulder,budget,7200
+Rome,8,peak,mid-range,24000
+Bali,8,shoulder,budget,9600
+Dubai,8,peak,mid-range,24000
+Rome,6,off-peak,luxury,28800
+Paris,10,off-peak,budget,19200
+Paris,6,shoulder,mid-range,24000
+London,2,off-peak,luxury,24000
+Mumbai,8,off-peak,luxury,38400
+Bali,9,off-peak,budget,8640
+Dubai,5,peak,mid-range,15000
+New York,9,peak,luxury,202500
+Paris,6,shoulder,budget,14400
+Bali,1,shoulder,mid-range,2000
+Dubai,4,off-peak,luxury,19200
+Paris,3,peak,budget,10800
+Mumbai,5,off-peak,luxury,24000
+Singapore,10,peak,mid-range,30000
+Dubai,3,shoulder,luxury,18000
+Bali,2,shoulder,luxury,12000
+Tokyo,3,off-peak,budget,5760
+London,9,shoulder,budget,27000
+Mumbai,10,shoulder,luxury,60000
+Kyoto,9,off-peak,luxury,43200
+Rome,10,shoulder,luxury,60000
+Kyoto,8,off-peak,mid-range,12800
+New York,10,off-peak,mid-range,40000
+London,1,off-peak,mid-range,4000
+Rome,1,peak,mid-range,3000
+Paris,1,shoulder,luxury,12000
+Tokyo,6,peak,mid-range,36000
+London,6,peak,luxury,135000
+Bali,4,peak,mid-range,12000
+Rome,7,shoulder,luxury,42000
+Bali,7,peak,luxury,63000
+Kyoto,9,peak,budget,16200
+New York,4,shoulder,mid-range,20000
+New York,7,off-peak,mid-range,28000
+London,2,off-peak,budget,4800
+Bali,4,off-peak,mid-range,6400
+New York,4,off-peak,mid-range,16000
+New York,5,shoulder,mid-range,25000
+Rome,5,shoulder,luxury,30000
+Mumbai,6,shoulder,mid-range,12000
+Singapore,9,off-peak,mid-range,14400
+Tokyo,9,off-peak,mid-range,28800
+Dubai,4,peak,mid-range,12000
+Paris,4,off-peak,budget,7680
+Singapore,5,off-peak,luxury,24000
+London,6,peak,budget,27000
+Kyoto,8,off-peak,budget,7680
+London,4,peak,luxury,90000
+Bali,5,off-peak,mid-range,8000
+London,6,off-peak,mid-range,24000
+Mumbai,1,off-peak,luxury,4800
+Dubai,8,shoulder,mid-range,16000
+London,3,off-peak,budget,7200
+Mumbai,4,off-peak,mid-range,6400
+Paris,5,peak,budget,18000
+Bali,10,peak,luxury,90000
+Mumbai,9,off-peak,mid-range,14400
+Paris,7,peak,mid-range,42000
+Mumbai,9,shoulder,budget,10800
+Kyoto,1,peak,budget,1800
+Bali,6,peak,budget,10800
+Dubai,1,off-peak,mid-range,1600
+Singapore,4,peak,mid-range,12000
+Kyoto,10,off-peak,mid-range,16000
+Dubai,6,peak,mid-range,18000
+Singapore,9,shoulder,luxury,54000
+Singapore,4,peak,mid-range,12000
+London,8,peak,budget,36000
+New York,10,off-peak,mid-range,40000
+Tokyo,6,off-peak,budget,11520
+Dubai,4,peak,budget,7200
+Bali,7,shoulder,luxury,42000
+Bali,8,off-peak,luxury,38400
+New York,4,off-peak,luxury,48000
+Mumbai,10,off-peak,budget,9600
+Mumbai,3,peak,luxury,27000
+Mumbai,4,off-peak,luxury,19200
+Singapore,1,peak,luxury,9000
+New York,7,shoulder,budget,21000
+Kyoto,1,peak,budget,1800
+Kyoto,3,peak,budget,5400
+New York,7,shoulder,luxury,105000
+Tokyo,7,off-peak,mid-range,22400
+Paris,7,peak,luxury,126000
+Bali,9,off-peak,luxury,43200
+London,1,shoulder,budget,3000
+London,6,shoulder,luxury,90000
+Paris,2,off-peak,budget,3840
+Paris,2,shoulder,luxury,24000
+Bali,4,off-peak,budget,3840
+Bali,4,off-peak,budget,3840
+New York,1,shoulder,mid-range,5000
+Dubai,2,shoulder,luxury,12000
+Bali,5,off-peak,mid-range,8000
+Mumbai,3,off-peak,budget,2880
+New York,4,peak,budget,18000
+Rome,9,peak,budget,16200
+New York,6,shoulder,luxury,90000
+Kyoto,2,off-peak,mid-range,3200
+Dubai,5,peak,mid-range,15000
+Singapore,2,shoulder,mid-range,4000
+Mumbai,10,off-peak,mid-range,16000
+Mumbai,2,shoulder,luxury,12000
+London,6,shoulder,budget,18000
+London,2,off-peak,mid-range,8000
+Tokyo,7,shoulder,luxury,84000
+Paris,1,off-peak,mid-range,3200
+Mumbai,9,off-peak,luxury,43200
+Paris,5,off-peak,budget,9600
+Rome,6,off-peak,mid-range,9600
+Mumbai,4,shoulder,luxury,24000
+New York,9,peak,budget,40500
+Rome,3,shoulder,luxury,18000
+Singapore,9,shoulder,budget,10800
+Paris,3,off-peak,luxury,28800
+Tokyo,3,shoulder,mid-range,12000
+New York,7,shoulder,mid-range,35000
+Bali,2,shoulder,luxury,12000
+Paris,5,shoulder,budget,12000
+Singapore,3,shoulder,mid-range,6000
+Kyoto,10,off-peak,budget,9600
+Bali,2,off-peak,mid-range,3200
+Rome,3,peak,luxury,27000
+Tokyo,9,off-peak,mid-range,28800
+Dubai,10,off-peak,luxury,48000
+Kyoto,10,shoulder,mid-range,20000
+Mumbai,4,shoulder,luxury,24000
+New York,2,peak,luxury,45000
+Paris,2,peak,luxury,36000
+Rome,6,shoulder,mid-range,12000
+Bali,2,peak,mid-range,6000
+London,3,peak,luxury,67500
+London,2,shoulder,budget,6000
+New York,3,shoulder,budget,9000
+Tokyo,7,peak,budget,25200
+Tokyo,4,off-peak,mid-range,12800
+Tokyo,6,peak,luxury,108000
+Singapore,6,peak,budget,10800
+Dubai,6,off-peak,budget,5760
+Singapore,7,shoulder,mid-range,14000
+New York,7,peak,budget,31500
+New York,3,shoulder,luxury,45000
+Mumbai,10,shoulder,budget,12000
+Paris,2,off-peak,mid-range,6400
+Paris,7,shoulder,budget,16800
+Tokyo,8,shoulder,budget,19200
+Paris,9,off-peak,budget,17280
+Bali,9,peak,luxury,81000
+Paris,4,peak,luxury,72000
+Singapore,7,off-peak,budget,6720
+Paris,7,shoulder,luxury,84000
+New York,3,off-peak,mid-range,12000
+New York,6,off-peak,mid-range,24000
+Kyoto,8,off-peak,luxury,38400
+Bali,8,peak,mid-range,24000
+Mumbai,10,shoulder,budget,12000
+London,5,shoulder,luxury,75000
+Singapore,2,off-peak,mid-range,3200
+Paris,8,off-peak,budget,15360
+Dubai,3,off-peak,mid-range,4800
+Singapore,9,peak,mid-range,27000
+Mumbai,10,shoulder,budget,12000
+Kyoto,1,off-peak,budget,960
+Tokyo,9,shoulder,mid-range,36000
+Mumbai,3,off-peak,budget,2880
+Singapore,9,off-peak,mid-range,14400
+Tokyo,6,shoulder,mid-range,24000
+Tokyo,6,off-peak,budget,11520
+London,3,shoulder,luxury,45000
+New York,1,shoulder,budget,3000
+Bali,3,off-peak,luxury,14400
+Dubai,4,shoulder,mid-range,8000
+Bali,6,shoulder,mid-range,12000
+Bali,2,off-peak,mid-range,3200
+Mumbai,1,shoulder,budget,1200
+London,4,off-peak,luxury,48000
+Singapore,3,peak,mid-range,9000
+Bali,9,off-peak,mid-range,14400
+Kyoto,7,peak,budget,12600
+London,5,peak,mid-range,37500
+New York,2,shoulder,budget,6000
+New York,6,off-peak,budget,14400
+Singapore,9,off-peak,mid-range,14400
+New York,7,peak,luxury,157500
+New York,8,peak,budget,36000
+Bali,3,off-peak,mid-range,4800
+Paris,7,shoulder,mid-range,28000
+London,9,peak,luxury,202500
+Dubai,10,peak,budget,18000
+Singapore,8,shoulder,mid-range,16000
+New York,5,off-peak,luxury,60000
+Dubai,5,shoulder,budget,6000
+Paris,6,shoulder,mid-range,24000
+Bali,7,peak,budget,12600
+London,4,peak,budget,18000
+Singapore,7,peak,mid-range,21000
+Bali,2,peak,mid-range,6000
+Dubai,4,shoulder,luxury,24000
+Mumbai,9,shoulder,luxury,54000
+Mumbai,2,off-peak,budget,1920
+Paris,3,shoulder,budget,7200
+Dubai,3,peak,luxury,27000
+Bali,10,peak,luxury,90000
+Kyoto,8,peak,mid-range,24000
+Rome,9,peak,budget,16200
+Singapore,9,peak,budget,16200
+Dubai,1,peak,luxury,9000
+Dubai,8,peak,luxury,72000
+New York,4,off-peak,budget,9600
+Bali,1,peak,budget,1800
+London,3,off-peak,luxury,36000
+Kyoto,2,peak,mid-range,6000
+Bali,4,peak,budget,7200
+Paris,2,shoulder,mid-range,8000
+Bali,6,off-peak,mid-range,9600
+Mumbai,1,shoulder,luxury,6000
+Tokyo,1,peak,budget,3600
+Mumbai,8,shoulder,budget,9600
+Rome,1,shoulder,luxury,6000
+Rome,6,shoulder,budget,7200
+Singapore,5,shoulder,luxury,30000
+Paris,4,shoulder,mid-range,16000
+New York,10,off-peak,mid-range,40000
+Paris,7,shoulder,budget,16800
+New York,5,shoulder,luxury,75000
+Singapore,9,peak,luxury,81000
+Rome,5,shoulder,mid-range,10000
+London,4,peak,luxury,90000
+Mumbai,2,peak,budget,3600
+New York,4,off-peak,budget,9600
+Paris,8,shoulder,budget,19200
+Singapore,6,off-peak,luxury,28800
+Rome,2,off-peak,budget,1920
+Bali,8,off-peak,budget,7680
+London,8,off-peak,mid-range,32000
+Singapore,3,peak,mid-range,9000
+Rome,8,off-peak,mid-range,12800
+Tokyo,5,off-peak,luxury,48000
+Singapore,2,shoulder,budget,2400
+Bali,1,shoulder,budget,1200
+Mumbai,6,peak,luxury,54000
+London,7,shoulder,mid-range,35000
+Dubai,10,shoulder,mid-range,20000
+Bali,9,shoulder,mid-range,18000
+Kyoto,10,off-peak,luxury,48000
+Singapore,8,shoulder,luxury,48000
+London,7,off-peak,budget,16800
+New York,2,shoulder,luxury,30000
+Mumbai,2,peak,luxury,18000
+Rome,4,shoulder,luxury,24000
+London,1,shoulder,mid-range,5000
+Mumbai,5,peak,budget,9000
+Rome,3,off-peak,budget,2880
+Paris,10,shoulder,luxury,120000
+Singapore,3,peak,mid-range,9000
+New York,10,shoulder,mid-range,50000
+Tokyo,7,shoulder,budget,16800
+Kyoto,4,off-peak,budget,3840
+Dubai,7,shoulder,budget,8400
+Singapore,9,peak,luxury,81000
+Paris,1,peak,budget,3600
+New York,7,off-peak,mid-range,28000
+New York,4,off-peak,budget,9600
+London,9,shoulder,luxury,135000
+New York,6,peak,budget,27000
+Dubai,1,peak,budget,1800
+Dubai,5,shoulder,luxury,30000
+London,4,shoulder,luxury,60000
+Rome,10,peak,mid-range,30000
+London,4,shoulder,mid-range,20000
+London,9,off-peak,mid-range,36000
+Mumbai,3,peak,budget,5400
+Dubai,4,off-peak,luxury,19200
+Kyoto,4,off-peak,luxury,19200
+Dubai,2,shoulder,mid-range,4000
+Rome,2,shoulder,luxury,12000
+Rome,1,off-peak,luxury,4800
+Paris,9,off-peak,luxury,86400
+Bali,5,off-peak,budget,4800
+Bali,9,shoulder,mid-range,18000
+Tokyo,8,shoulder,luxury,96000
+Kyoto,7,shoulder,mid-range,14000
+London,2,off-peak,budget,4800
+Mumbai,3,off-peak,luxury,14400
+Bali,3,shoulder,luxury,18000
+Dubai,4,peak,mid-range,12000
+Tokyo,5,off-peak,mid-range,16000
+London,2,off-peak,mid-range,8000
+Bali,2,off-peak,mid-range,3200
+Rome,3,peak,mid-range,9000
+Paris,2,shoulder,budget,4800
+London,4,off-peak,luxury,48000
+Mumbai,7,off-peak,budget,6720
+Kyoto,8,peak,luxury,72000
+Singapore,3,off-peak,luxury,14400
+Rome,3,peak,mid-range,9000
+Bali,9,peak,mid-range,27000
+Mumbai,6,peak,luxury,54000
+Paris,5,off-peak,mid-range,16000
+London,5,shoulder,mid-range,25000
+Kyoto,3,peak,budget,5400
+Kyoto,9,shoulder,mid-range,18000
+Kyoto,9,off-peak,luxury,43200
+New York,4,shoulder,budget,12000
+Paris,7,peak,luxury,126000
+Tokyo,9,peak,budget,32400
+Kyoto,5,off-peak,mid-range,8000
+Kyoto,5,peak,luxury,45000
+Tokyo,2,shoulder,mid-range,8000
+Singapore,4,peak,mid-range,12000
+Bali,7,shoulder,luxury,42000
+Tokyo,9,shoulder,budget,21600
+London,10,shoulder,luxury,150000
+Rome,4,off-peak,luxury,19200
+Tokyo,9,peak,budget,32400
+Paris,5,shoulder,luxury,60000
+Tokyo,3,peak,mid-range,18000
+Paris,4,shoulder,luxury,48000
+Kyoto,7,peak,mid-range,21000
+Dubai,4,shoulder,budget,4800
+Paris,10,peak,luxury,180000
+New York,2,shoulder,luxury,30000
+Dubai,8,shoulder,mid-range,16000
+Mumbai,10,shoulder,mid-range,20000
+Singapore,10,shoulder,mid-range,20000
+Dubai,4,peak,budget,7200
+Singapore,9,shoulder,luxury,54000
+Rome,6,off-peak,mid-range,9600
+New York,6,peak,budget,27000
+Bali,1,shoulder,mid-range,2000
+Bali,5,off-peak,luxury,24000
+Dubai,9,shoulder,mid-range,18000
+Kyoto,1,shoulder,mid-range,2000
+New York,8,off-peak,budget,19200
+Dubai,9,shoulder,mid-range,18000
+New York,2,off-peak,budget,4800
+Paris,4,off-peak,mid-range,12800
+Mumbai,3,shoulder,mid-range,6000
+Dubai,9,off-peak,budget,8640
+London,4,shoulder,luxury,60000
+London,5,shoulder,luxury,75000
+Paris,8,peak,mid-range,48000
+Tokyo,2,off-peak,budget,3840
+London,9,peak,mid-range,67500
+Bali,3,shoulder,budget,3600
+New York,7,off-peak,mid-range,28000
+Dubai,5,shoulder,budget,6000
+Singapore,8,shoulder,mid-range,16000
+London,9,off-peak,mid-range,36000
+Kyoto,4,shoulder,luxury,24000
+Singapore,4,off-peak,luxury,19200
+Bali,5,off-peak,luxury,24000
+Rome,10,off-peak,budget,9600
+Singapore,10,shoulder,luxury,60000
+London,10,off-peak,luxury,120000
+New York,10,shoulder,mid-range,50000
+Rome,9,peak,budget,16200
+Kyoto,7,peak,budget,12600
+Rome,2,shoulder,mid-range,4000
+Dubai,6,shoulder,mid-range,12000
+New York,10,peak,mid-range,75000
+Mumbai,5,peak,luxury,45000
+Singapore,2,shoulder,mid-range,4000
+London,7,off-peak,luxury,84000
+Rome,3,shoulder,budget,3600
+London,3,off-peak,mid-range,12000
+Paris,1,off-peak,mid-range,3200
+Tokyo,1,shoulder,mid-range,4000
+Rome,4,peak,luxury,36000
+Tokyo,10,peak,luxury,180000
+Singapore,7,off-peak,luxury,33600
+Rome,7,peak,mid-range,21000
+New York,2,shoulder,luxury,30000
+Paris,2,off-peak,mid-range,6400
+Bali,7,off-peak,budget,6720
+Paris,8,peak,budget,28800
+Paris,4,peak,budget,14400
+Bali,2,off-peak,luxury,9600
+Mumbai,2,peak,luxury,18000
+Singapore,2,peak,mid-range,6000
+Singapore,1,off-peak,budget,960
+Bali,6,off-peak,luxury,28800
+Mumbai,6,peak,budget,10800
+Paris,3,peak,luxury,54000
+Tokyo,6,shoulder,budget,14400
+New York,6,off-peak,luxury,72000
+Singapore,8,peak,luxury,72000
+Bali,3,shoulder,mid-range,6000
+Paris,8,peak,luxury,144000
+Rome,9,peak,budget,16200
+Bali,5,peak,mid-range,15000
+Rome,10,off-peak,mid-range,16000
+Rome,3,shoulder,budget,3600
+Mumbai,4,peak,mid-range,12000
+London,9,off-peak,budget,21600
+Dubai,5,peak,luxury,45000
+Dubai,9,shoulder,budget,10800
+Bali,9,peak,luxury,81000
+New York,8,peak,budget,36000
+Mumbai,8,off-peak,mid-range,12800
+London,6,off-peak,luxury,72000
+Bali,10,off-peak,luxury,48000
+Paris,8,peak,budget,28800
+London,4,shoulder,budget,12000
+Paris,5,off-peak,budget,9600
+Bali,6,shoulder,budget,7200
+Singapore,3,peak,budget,5400
+Kyoto,1,off-peak,luxury,4800
+Mumbai,2,shoulder,luxury,12000
+Mumbai,9,off-peak,luxury,43200
+Mumbai,9,shoulder,budget,10800
+Rome,1,shoulder,budget,1200
+London,7,off-peak,budget,16800
+Kyoto,7,shoulder,luxury,42000
+Mumbai,1,off-peak,luxury,4800
+Kyoto,10,peak,budget,18000
+London,6,shoulder,budget,18000
+Rome,6,off-peak,luxury,28800
+Bali,2,shoulder,luxury,12000
+Singapore,10,peak,budget,18000
+Tokyo,3,shoulder,budget,7200
+Bali,2,shoulder,budget,2400
+Kyoto,8,off-peak,luxury,38400
+Tokyo,6,shoulder,mid-range,24000
+New York,10,peak,budget,45000
+Mumbai,6,off-peak,luxury,28800
+Paris,3,shoulder,budget,7200
+Dubai,4,peak,budget,7200
+Kyoto,1,off-peak,mid-range,1600
+Singapore,1,peak,luxury,9000
+Bali,10,peak,mid-range,30000
+London,4,shoulder,budget,12000
+Mumbai,3,shoulder,luxury,18000
+Kyoto,4,peak,mid-range,12000
+Singapore,10,shoulder,budget,12000
+New York,6,shoulder,budget,18000
+London,3,shoulder,luxury,45000
+Dubai,6,shoulder,budget,7200
+Paris,1,off-peak,luxury,9600
+Kyoto,5,peak,budget,9000
+Bali,2,shoulder,budget,2400
+London,3,off-peak,mid-range,12000
+London,4,peak,budget,18000
+Dubai,2,off-peak,budget,1920
+Kyoto,8,peak,budget,14400
+Bali,10,shoulder,budget,12000
+Tokyo,2,off-peak,mid-range,6400
+Dubai,10,peak,budget,18000
+Singapore,6,off-peak,budget,5760
+New York,2,peak,luxury,45000
+Singapore,4,shoulder,mid-range,8000
+Mumbai,5,shoulder,mid-range,10000
+Kyoto,4,peak,mid-range,12000
+London,5,peak,budget,22500
+Paris,5,off-peak,luxury,48000
+Mumbai,2,shoulder,mid-range,4000
+London,2,shoulder,budget,6000
+Mumbai,1,peak,budget,1800
+Tokyo,2,shoulder,budget,4800
+New York,1,peak,luxury,22500
+London,3,off-peak,mid-range,12000
+Singapore,3,peak,luxury,27000
+Tokyo,4,peak,mid-range,24000
+Kyoto,4,peak,mid-range,12000
+Mumbai,9,shoulder,budget,10800
+London,6,shoulder,luxury,90000
+London,10,peak,budget,45000
+Dubai,6,off-peak,luxury,28800
+Paris,10,off-peak,luxury,96000
+Paris,4,peak,budget,14400
+Tokyo,5,peak,luxury,90000
+New York,3,shoulder,budget,9000
+Paris,3,peak,budget,10800
+Singapore,5,peak,budget,9000
+New York,10,off-peak,mid-range,40000
+Rome,1,off-peak,budget,960
+Kyoto,9,shoulder,luxury,54000
+Dubai,8,shoulder,budget,9600
+Bali,4,off-peak,mid-range,6400
+Paris,1,off-peak,budget,1920
+Tokyo,2,peak,luxury,36000
+Dubai,6,shoulder,budget,7200
+New York,7,shoulder,luxury,105000
+Kyoto,3,shoulder,luxury,18000
+Paris,6,off-peak,mid-range,19200
+New York,8,off-peak,luxury,96000
+Tokyo,4,shoulder,luxury,48000
+Dubai,9,off-peak,luxury,43200
+Bali,8,shoulder,mid-range,16000
+London,1,off-peak,mid-range,4000
+Mumbai,3,peak,mid-range,9000
+Dubai,4,off-peak,luxury,19200
+Mumbai,1,off-peak,luxury,4800
+London,4,shoulder,budget,12000
+Mumbai,2,shoulder,budget,2400
+Mumbai,4,shoulder,budget,4800
+Paris,2,peak,luxury,36000
+New York,7,shoulder,mid-range,35000
+New York,10,peak,mid-range,75000
+Tokyo,9,off-peak,luxury,86400
+Singapore,6,off-peak,budget,5760
+Singapore,4,peak,budget,7200
+Bali,6,peak,budget,10800
+London,8,shoulder,mid-range,40000
+New York,4,off-peak,mid-range,16000
+Paris,4,shoulder,budget,9600
+Kyoto,8,shoulder,luxury,48000
+Mumbai,6,peak,budget,10800
+Bali,2,peak,luxury,18000
+Rome,10,off-peak,mid-range,16000
+Bali,9,off-peak,luxury,43200
+New York,6,peak,mid-range,45000
+Singapore,4,shoulder,luxury,24000
+Paris,9,peak,budget,32400
+Tokyo,7,peak,luxury,126000
+Tokyo,1,shoulder,luxury,12000
+Bali,1,peak,mid-range,3000
+Kyoto,9,shoulder,luxury,54000
+Kyoto,6,peak,budget,10800
+Mumbai,4,off-peak,budget,3840
+Dubai,2,off-peak,mid-range,3200
+Dubai,1,off-peak,budget,960
+Tokyo,2,shoulder,mid-range,8000
+Tokyo,3,off-peak,budget,5760
+Tokyo,6,peak,mid-range,36000
+Paris,9,peak,budget,32400
+New York,6,off-peak,budget,14400
+Bali,3,peak,mid-range,9000
+Paris,3,peak,mid-range,18000
+Kyoto,10,off-peak,budget,9600
+Bali,1,off-peak,budget,960
+Kyoto,2,shoulder,budget,2400
+Bali,4,shoulder,luxury,24000
+Singapore,3,off-peak,budget,2880
+New York,3,off-peak,budget,7200
+Rome,8,off-peak,budget,7680
+New York,8,shoulder,mid-range,40000
+Paris,10,peak,budget,36000
+London,9,peak,luxury,202500
+Mumbai,1,peak,budget,1800
+Tokyo,6,peak,mid-range,36000
+Bali,1,peak,budget,1800
+Paris,5,off-peak,mid-range,16000
+Rome,2,shoulder,budget,2400
+Bali,2,peak,luxury,18000
+Dubai,8,peak,luxury,72000
+Tokyo,4,off-peak,budget,7680
+Dubai,2,off-peak,mid-range,3200
+New York,6,peak,luxury,135000
+Bali,8,peak,budget,14400
+Bali,2,peak,budget,3600
+Bali,7,peak,luxury,63000
+Bali,3,peak,luxury,27000
+Bali,5,shoulder,budget,6000
+Mumbai,7,off-peak,budget,6720
+New York,1,shoulder,luxury,15000
+New York,7,off-peak,budget,16800
+Singapore,6,peak,luxury,54000
+London,9,shoulder,luxury,135000
+New York,5,shoulder,budget,15000
+Bali,8,shoulder,mid-range,16000
+New York,10,peak,luxury,225000
+Singapore,8,shoulder,mid-range,16000
+Mumbai,2,off-peak,luxury,9600
+Kyoto,6,peak,mid-range,18000
+Mumbai,1,peak,luxury,9000
+Dubai,8,off-peak,budget,7680
+Paris,7,shoulder,mid-range,28000
+Mumbai,3,shoulder,luxury,18000
+Dubai,4,shoulder,luxury,24000
+Tokyo,9,off-peak,mid-range,28800
+Rome,1,peak,luxury,9000
+London,7,shoulder,budget,21000
+Singapore,8,peak,budget,14400
+Dubai,4,off-peak,luxury,19200
+Mumbai,10,peak,luxury,90000
+Dubai,1,off-peak,budget,960
+Singapore,5,shoulder,luxury,30000
+Dubai,5,shoulder,luxury,30000
+New York,6,shoulder,mid-range,30000
+Dubai,10,shoulder,luxury,60000
+Rome,7,shoulder,luxury,42000
+Mumbai,9,shoulder,mid-range,18000
+Singapore,2,shoulder,luxury,12000
+Kyoto,4,off-peak,luxury,19200
+Singapore,10,shoulder,luxury,60000
+Mumbai,9,peak,luxury,81000
+Mumbai,1,shoulder,mid-range,2000
+Kyoto,1,peak,luxury,9000
+Rome,9,shoulder,luxury,54000
+Rome,2,shoulder,luxury,12000
+Kyoto,10,shoulder,luxury,60000
+New York,3,shoulder,luxury,45000
+Bali,4,off-peak,budget,3840
+Dubai,6,shoulder,budget,7200
+New York,1,peak,luxury,22500
+Kyoto,7,shoulder,budget,8400
+Bali,2,shoulder,luxury,12000
+Rome,3,shoulder,budget,3600
+Mumbai,4,peak,budget,7200
+Singapore,1,off-peak,luxury,4800
+Tokyo,3,shoulder,budget,7200
+Kyoto,10,peak,luxury,90000
+Paris,4,peak,mid-range,24000
+Kyoto,8,shoulder,budget,9600
+Bali,9,peak,budget,16200
+Singapore,6,peak,mid-range,18000
+Singapore,6,shoulder,luxury,36000
+Rome,8,off-peak,luxury,38400
+Bali,2,shoulder,mid-range,4000
+New York,8,off-peak,luxury,96000
+Mumbai,2,shoulder,luxury,12000
+Rome,3,peak,mid-range,9000
+London,1,peak,mid-range,7500
+Tokyo,3,peak,budget,10800
+Dubai,8,peak,mid-range,24000
+New York,4,shoulder,budget,12000
+Rome,10,off-peak,mid-range,16000
+Paris,6,shoulder,mid-range,24000
+Rome,6,peak,mid-range,18000
+Paris,2,off-peak,mid-range,6400
+Mumbai,4,shoulder,mid-range,8000
+Kyoto,6,off-peak,budget,5760
+Bali,4,off-peak,luxury,19200
+Rome,9,peak,budget,16200
+Rome,2,off-peak,luxury,9600
+Dubai,9,peak,luxury,81000
+Paris,8,off-peak,budget,15360
+Dubai,3,off-peak,luxury,14400
+Bali,9,off-peak,luxury,43200
+Singapore,2,off-peak,mid-range,3200
+Singapore,9,shoulder,budget,10800
+Singapore,2,shoulder,mid-range,4000
+Rome,10,shoulder,budget,12000
+Kyoto,10,shoulder,mid-range,20000
+Rome,5,shoulder,mid-range,10000
+Bali,7,off-peak,budget,6720
+Mumbai,1,off-peak,luxury,4800
+Paris,1,off-peak,luxury,9600
+Dubai,1,off-peak,luxury,4800
+Singapore,5,off-peak,mid-range,8000
+New York,6,peak,luxury,135000
+Rome,7,shoulder,budget,8400
+Dubai,9,peak,mid-range,27000
+Kyoto,6,shoulder,mid-range,12000
+London,10,off-peak,budget,24000
+New York,5,peak,luxury,112500
+Mumbai,2,off-peak,luxury,9600
+Rome,7,peak,mid-range,21000
+Tokyo,8,shoulder,mid-range,32000
+Rome,8,shoulder,luxury,48000
+London,8,shoulder,luxury,120000
+Dubai,5,off-peak,mid-range,8000
+New York,1,off-peak,budget,2400
+London,9,shoulder,luxury,135000
+Kyoto,9,shoulder,luxury,54000
+Dubai,1,off-peak,luxury,4800
+Bali,2,peak,budget,3600
+Dubai,9,off-peak,luxury,43200
+Singapore,8,peak,budget,14400
+Mumbai,4,shoulder,mid-range,8000
+Paris,7,off-peak,mid-range,22400
+Rome,10,shoulder,budget,12000
+London,10,peak,mid-range,75000
+Dubai,2,peak,luxury,18000
+Singapore,7,off-peak,budget,6720
+Rome,8,shoulder,budget,9600
+Tokyo,6,peak,luxury,108000
+New York,2,shoulder,budget,6000
+New York,2,off-peak,mid-range,8000
+Bali,7,off-peak,luxury,33600
+Rome,10,off-peak,mid-range,16000
+London,5,off-peak,luxury,60000
+Singapore,1,peak,luxury,9000
+Paris,3,shoulder,mid-range,12000
+London,3,shoulder,luxury,45000
+Kyoto,1,off-peak,luxury,4800
+Rome,9,peak,luxury,81000
+Kyoto,1,shoulder,budget,1200
+Kyoto,7,off-peak,budget,6720
+Dubai,4,shoulder,mid-range,8000
+Tokyo,7,shoulder,mid-range,28000
+New York,10,shoulder,budget,30000
+Tokyo,6,shoulder,mid-range,24000
+Paris,7,peak,mid-range,42000
+Dubai,3,shoulder,budget,3600
+Singapore,9,off-peak,mid-range,14400
+London,1,shoulder,budget,3000
+New York,1,peak,budget,4500
+London,8,off-peak,mid-range,32000
+Rome,7,shoulder,mid-range,14000
+Kyoto,4,peak,mid-range,12000
+Tokyo,9,shoulder,budget,21600
+London,9,shoulder,budget,27000
+Bali,9,shoulder,luxury,54000
+Paris,8,off-peak,mid-range,25600
+New York,2,shoulder,budget,6000
+Bali,4,off-peak,luxury,19200
+Singapore,9,peak,mid-range,27000
+Mumbai,8,off-peak,mid-range,12800
+Kyoto,2,off-peak,budget,1920
+Paris,5,off-peak,budget,9600
+Singapore,1,peak,mid-range,3000
+Paris,7,off-peak,budget,13440
+Bali,7,shoulder,mid-range,14000
+Kyoto,10,peak,budget,18000
+New York,9,shoulder,mid-range,45000
+Mumbai,2,off-peak,budget,1920
+New York,3,peak,budget,13500
+Paris,3,shoulder,luxury,36000
+Paris,4,off-peak,mid-range,12800
+Tokyo,1,off-peak,luxury,9600
+Mumbai,1,off-peak,mid-range,1600
+New York,10,shoulder,luxury,150000
+Kyoto,5,off-peak,budget,4800
+London,4,peak,budget,18000
+Paris,9,peak,mid-range,54000
+London,3,shoulder,mid-range,15000
+New York,3,off-peak,mid-range,12000
+Mumbai,1,shoulder,budget,1200
+Paris,7,shoulder,luxury,84000
+Paris,7,off-peak,budget,13440
+Bali,1,off-peak,budget,960
+Mumbai,6,peak,mid-range,18000
+Rome,1,off-peak,budget,960
+Dubai,7,off-peak,mid-range,11200
+Kyoto,3,off-peak,budget,2880
+Mumbai,5,off-peak,budget,4800
+Paris,3,peak,budget,10800
+Mumbai,3,off-peak,luxury,14400
+Tokyo,6,shoulder,mid-range,24000
+Kyoto,1,peak,luxury,9000
+Rome,10,shoulder,mid-range,20000
+Mumbai,1,off-peak,mid-range,1600
+London,1,off-peak,budget,2400
+Rome,10,shoulder,luxury,60000
+Rome,1,peak,budget,1800
+Paris,8,peak,mid-range,48000
+Paris,3,off-peak,luxury,28800
+Dubai,5,off-peak,luxury,24000
+Bali,3,peak,budget,5400
+Kyoto,5,peak,mid-range,15000
+New York,1,off-peak,luxury,12000
+Singapore,10,off-peak,budget,9600
+Paris,4,shoulder,budget,9600
+Bali,5,shoulder,budget,6000
+Dubai,10,off-peak,budget,9600
+Bali,8,shoulder,budget,9600
+Dubai,1,off-peak,budget,960
+Mumbai,3,off-peak,luxury,14400
+Tokyo,4,peak,mid-range,24000
+Kyoto,6,off-peak,mid-range,9600
+Tokyo,1,shoulder,budget,2400
+Bali,5,shoulder,mid-range,10000
+New York,7,peak,mid-range,52500
+Dubai,2,shoulder,mid-range,4000
+New York,2,peak,mid-range,15000
+Rome,6,shoulder,budget,7200
+Rome,5,shoulder,mid-range,10000
+Bali,3,shoulder,budget,3600
+Bali,10,shoulder,mid-range,20000
+Mumbai,3,shoulder,budget,3600
+Singapore,10,off-peak,budget,9600
+Rome,4,peak,budget,7200
+London,9,peak,budget,40500
+Tokyo,9,peak,budget,32400
+Paris,3,peak,luxury,54000
+Mumbai,3,off-peak,luxury,14400
+Paris,2,shoulder,budget,4800
+New York,1,shoulder,budget,3000
+Mumbai,3,shoulder,luxury,18000
+Singapore,3,off-peak,mid-range,4800
+Kyoto,4,peak,luxury,36000
+Rome,4,peak,luxury,36000
+Bali,8,peak,budget,14400
+Singapore,4,shoulder,mid-range,8000
+Rome,4,peak,luxury,36000
+London,5,off-peak,mid-range,20000
+London,8,off-peak,luxury,96000
+New York,3,off-peak,budget,7200
+Tokyo,3,peak,mid-range,18000
+London,2,shoulder,mid-range,10000
+Tokyo,9,shoulder,luxury,108000
+Mumbai,1,shoulder,mid-range,2000
+Dubai,3,shoulder,luxury,18000
+Dubai,4,off-peak,budget,3840
+Dubai,3,shoulder,mid-range,6000
+Mumbai,9,shoulder,budget,10800
+London,9,off-peak,luxury,108000
+Rome,8,off-peak,mid-range,12800
+Rome,7,off-peak,luxury,33600
+Bali,7,peak,budget,12600
+New York,6,off-peak,mid-range,24000
+Mumbai,8,peak,mid-range,24000
+Paris,7,off-peak,luxury,67200
+New York,10,shoulder,luxury,150000
+Tokyo,7,shoulder,mid-range,28000
+Paris,9,off-peak,mid-range,28800
+Paris,7,peak,mid-range,42000
+Tokyo,5,peak,luxury,90000
+Rome,5,peak,mid-range,15000
+Paris,2,peak,mid-range,12000
+London,7,shoulder,mid-range,35000
+New York,2,off-peak,luxury,24000
+Paris,10,shoulder,luxury,120000
+Tokyo,2,peak,budget,7200
+New York,7,off-peak,budget,16800
+Kyoto,7,shoulder,mid-range,14000
+New York,3,off-peak,luxury,36000
+Kyoto,2,off-peak,mid-range,3200
+Bali,1,shoulder,luxury,6000
+New York,3,off-peak,luxury,36000
+Mumbai,10,shoulder,budget,12000
+New York,1,off-peak,budget,2400
+Bali,8,shoulder,mid-range,16000
+Dubai,4,off-peak,mid-range,6400
+Mumbai,2,peak,budget,3600
+Singapore,3,peak,mid-range,9000
+Dubai,7,off-peak,mid-range,11200
+Rome,3,shoulder,luxury,18000
+Rome,6,off-peak,mid-range,9600
+Rome,4,off-peak,budget,3840
+New York,3,off-peak,mid-range,12000
+Tokyo,9,peak,mid-range,54000
+Singapore,9,shoulder,budget,10800
+Paris,5,peak,budget,18000
+Paris,3,off-peak,mid-range,9600
+Bali,1,peak,budget,1800
+Kyoto,1,shoulder,luxury,6000
+New York,4,shoulder,luxury,60000
+New York,4,off-peak,budget,9600
+Bali,7,off-peak,luxury,33600
+Kyoto,2,off-peak,budget,1920
+Paris,10,off-peak,mid-range,32000
+Kyoto,7,shoulder,budget,8400
+Rome,10,peak,budget,18000
+Tokyo,1,peak,luxury,18000
+Singapore,9,off-peak,luxury,43200
+New York,7,shoulder,mid-range,35000
+Mumbai,7,off-peak,budget,6720
+Mumbai,4,peak,mid-range,12000
+Tokyo,2,shoulder,mid-range,8000
+Dubai,7,peak,luxury,63000
+Paris,10,off-peak,mid-range,32000
+Mumbai,1,off-peak,mid-range,1600
+Bali,9,shoulder,luxury,54000
+Tokyo,10,shoulder,budget,24000
+Bali,10,off-peak,luxury,48000
+Mumbai,10,off-peak,mid-range,16000
+Bali,7,peak,mid-range,21000
+Bali,10,peak,luxury,90000
+Paris,4,off-peak,luxury,38400
+Bali,1,shoulder,luxury,6000
+New York,8,off-peak,mid-range,32000
+Bali,7,off-peak,budget,6720
+Kyoto,10,shoulder,mid-range,20000
+Paris,3,off-peak,mid-range,9600
+Rome,7,shoulder,luxury,42000
+Paris,3,peak,mid-range,18000
+Mumbai,7,off-peak,mid-range,11200
+Tokyo,7,peak,mid-range,42000
+London,10,off-peak,mid-range,40000
+Singapore,7,peak,luxury,63000
+Tokyo,7,shoulder,budget,16800
+New York,4,peak,budget,18000
+Rome,4,shoulder,budget,4800
+New York,2,peak,budget,9000
+Singapore,6,shoulder,budget,7200
+London,3,off-peak,budget,7200
+Mumbai,10,off-peak,mid-range,16000
+Tokyo,6,shoulder,mid-range,24000
+Kyoto,1,shoulder,luxury,6000
+Kyoto,10,peak,budget,18000
+Dubai,2,peak,mid-range,6000
+Kyoto,5,off-peak,luxury,24000
+Tokyo,8,shoulder,budget,19200
+Paris,3,shoulder,mid-range,12000
+Rome,6,peak,mid-range,18000
+Singapore,5,peak,mid-range,15000
+Mumbai,3,shoulder,mid-range,6000
+Kyoto,3,shoulder,budget,3600
+Dubai,7,shoulder,luxury,42000
+Kyoto,8,peak,luxury,72000
+Bali,10,shoulder,budget,12000
+Paris,5,shoulder,mid-range,20000
+New York,3,peak,luxury,67500
+Mumbai,7,peak,luxury,63000
+Mumbai,7,off-peak,budget,6720
+Singapore,2,off-peak,budget,1920
+Kyoto,7,peak,mid-range,21000
+Dubai,8,peak,mid-range,24000
+Bali,5,shoulder,luxury,30000
+London,8,peak,mid-range,60000
+Tokyo,10,shoulder,mid-range,40000
+Singapore,7,peak,mid-range,21000
+Dubai,10,off-peak,mid-range,16000
+Rome,9,peak,luxury,81000
+Kyoto,3,peak,luxury,27000
+Singapore,5,off-peak,luxury,24000
+London,1,off-peak,luxury,12000
+Paris,4,shoulder,luxury,48000
+Mumbai,2,off-peak,mid-range,3200
+Paris,5,off-peak,mid-range,16000
+London,7,shoulder,mid-range,35000
+Kyoto,6,off-peak,mid-range,9600
+London,10,peak,luxury,225000
+Paris,6,off-peak,mid-range,19200
+London,9,peak,budget,40500
+Paris,6,off-peak,budget,11520
+New York,10,off-peak,mid-range,40000
+Kyoto,3,off-peak,budget,2880
+Dubai,4,off-peak,mid-range,6400
+Kyoto,2,off-peak,mid-range,3200
+London,2,shoulder,budget,6000
+Rome,4,shoulder,luxury,24000
+Singapore,3,peak,mid-range,9000
+Bali,8,peak,luxury,72000
+Dubai,8,shoulder,luxury,48000
+Bali,2,shoulder,budget,2400
+Mumbai,5,peak,luxury,45000
+Tokyo,6,peak,mid-range,36000
+New York,5,peak,luxury,112500
+London,8,peak,luxury,180000
+Singapore,5,off-peak,budget,4800
+Dubai,4,shoulder,luxury,24000
+Mumbai,9,off-peak,luxury,43200
+Bali,4,peak,luxury,36000
+Singapore,10,shoulder,budget,12000
+Singapore,10,shoulder,luxury,60000
+New York,2,off-peak,budget,4800
+Mumbai,8,peak,budget,14400
+Bali,1,peak,mid-range,3000
+Bali,2,shoulder,luxury,12000
+Dubai,7,peak,budget,12600
+London,9,peak,luxury,202500
+Paris,9,peak,mid-range,54000
+Mumbai,8,shoulder,budget,9600
+Paris,9,peak,budget,32400
+Tokyo,5,peak,luxury,90000
+Bali,6,off-peak,mid-range,9600
+Rome,1,peak,mid-range,3000
+Bali,1,peak,budget,1800
+Tokyo,8,off-peak,budget,15360
+Tokyo,8,off-peak,budget,15360
+Rome,5,shoulder,budget,6000
+Paris,10,peak,mid-range,60000
+Kyoto,5,off-peak,mid-range,8000
+Rome,10,peak,mid-range,30000
+Mumbai,3,shoulder,mid-range,6000
+Paris,4,shoulder,mid-range,16000
+New York,10,off-peak,luxury,120000
+Mumbai,4,off-peak,mid-range,6400
+Bali,6,peak,luxury,54000
+Tokyo,9,peak,budget,32400
+London,1,shoulder,luxury,15000
+Mumbai,5,shoulder,budget,6000
+New York,5,peak,budget,22500
+New York,4,peak,budget,18000
+Mumbai,6,off-peak,budget,5760
+New York,7,shoulder,budget,21000
+Rome,10,shoulder,luxury,60000
+Mumbai,8,off-peak,budget,7680
+Mumbai,9,peak,mid-range,27000
+Bali,5,peak,luxury,45000
+Bali,3,off-peak,budget,2880
+Kyoto,10,off-peak,mid-range,16000
+Tokyo,7,peak,budget,25200
+Dubai,3,off-peak,budget,2880
+Bali,5,peak,mid-range,15000
+London,10,shoulder,luxury,150000
+London,4,shoulder,mid-range,20000
+London,7,shoulder,luxury,105000
+Rome,4,shoulder,luxury,24000
+Rome,10,shoulder,luxury,60000
+Kyoto,4,peak,luxury,36000
+Dubai,2,off-peak,mid-range,3200
+Dubai,3,peak,budget,5400
+Mumbai,10,off-peak,luxury,48000
+Bali,3,off-peak,mid-range,4800
+Rome,3,peak,luxury,27000
+Mumbai,6,peak,budget,10800
+Rome,2,off-peak,mid-range,3200
+New York,8,peak,budget,36000
+London,7,off-peak,budget,16800
+Kyoto,1,peak,mid-range,3000
+Dubai,9,off-peak,budget,8640
+Kyoto,1,off-peak,mid-range,1600
+Kyoto,2,peak,budget,3600
+Rome,9,shoulder,luxury,54000
+Paris,3,peak,budget,10800
+Mumbai,4,peak,luxury,36000
+Mumbai,6,off-peak,budget,5760
+Mumbai,1,peak,luxury,9000
+Dubai,9,off-peak,budget,8640
+Mumbai,5,shoulder,luxury,30000
+Singapore,6,shoulder,mid-range,12000
+New York,9,off-peak,mid-range,36000
+London,9,off-peak,mid-range,36000
+Dubai,9,off-peak,mid-range,14400
+Singapore,5,shoulder,mid-range,10000
+Singapore,3,shoulder,budget,3600
+Paris,8,shoulder,luxury,96000
+Mumbai,7,off-peak,luxury,33600
+Kyoto,3,shoulder,mid-range,6000
+Tokyo,4,peak,budget,14400
+Paris,8,peak,budget,28800
+New York,10,peak,budget,45000
+Tokyo,9,off-peak,luxury,86400
+London,2,peak,luxury,45000
+Dubai,7,peak,luxury,63000
+New York,10,peak,budget,45000
+Kyoto,8,shoulder,budget,9600
+London,2,peak,luxury,45000
+Paris,7,shoulder,mid-range,28000
+Tokyo,8,shoulder,luxury,96000
+Tokyo,2,off-peak,mid-range,6400
+New York,6,peak,luxury,135000
+London,7,off-peak,mid-range,28000
+Tokyo,8,peak,budget,28800
+London,3,shoulder,luxury,45000
+Singapore,8,peak,mid-range,24000
+New York,2,shoulder,budget,6000
+Singapore,2,peak,luxury,18000
+Paris,10,off-peak,luxury,96000
+Paris,7,peak,budget,25200
+Dubai,8,off-peak,luxury,38400
+Bali,7,off-peak,luxury,33600
+Rome,2,shoulder,mid-range,4000
+Tokyo,4,shoulder,budget,9600
+Tokyo,7,off-peak,mid-range,22400
+Singapore,7,peak,luxury,63000
+London,4,peak,budget,18000
+Dubai,5,peak,luxury,45000
+Rome,8,shoulder,luxury,48000
+Rome,1,off-peak,mid-range,1600
+Singapore,9,shoulder,mid-range,18000
+Kyoto,10,off-peak,budget,9600
+Dubai,10,off-peak,mid-range,16000
+Rome,6,peak,budget,10800
+Bali,1,shoulder,budget,1200
+London,9,off-peak,mid-range,36000
+Bali,3,off-peak,luxury,14400
+Kyoto,10,off-peak,budget,9600
+Kyoto,1,off-peak,budget,960
+Tokyo,9,peak,luxury,162000
+New York,5,off-peak,budget,12000
+Dubai,1,shoulder,luxury,6000
+Rome,10,off-peak,mid-range,16000
+Tokyo,9,shoulder,mid-range,36000
+New York,4,shoulder,luxury,60000
+New York,8,off-peak,mid-range,32000
+Dubai,4,shoulder,luxury,24000
+Mumbai,2,peak,budget,3600
+Mumbai,6,shoulder,mid-range,12000
+London,2,peak,luxury,45000
+Dubai,4,shoulder,luxury,24000
+London,3,shoulder,mid-range,15000
+New York,5,off-peak,budget,12000
+Singapore,1,off-peak,luxury,4800
+Bali,1,peak,budget,1800
+London,7,off-peak,mid-range,28000
+Kyoto,6,off-peak,mid-range,9600
+Tokyo,6,off-peak,mid-range,19200
+Tokyo,10,off-peak,budget,19200
+Rome,3,shoulder,luxury,18000
+Kyoto,1,peak,mid-range,3000
+Dubai,8,shoulder,luxury,48000
+Singapore,8,peak,mid-range,24000
+Kyoto,8,peak,mid-range,24000
+Rome,6,peak,mid-range,18000
+Rome,10,shoulder,budget,12000
+Mumbai,10,shoulder,mid-range,20000
+Singapore,6,peak,mid-range,18000
+Bali,9,shoulder,mid-range,18000
+New York,5,off-peak,luxury,60000
+Bali,6,shoulder,luxury,36000
+Tokyo,4,peak,luxury,72000
+Bali,1,off-peak,budget,960
+Mumbai,7,off-peak,luxury,33600
+London,6,peak,budget,27000
+Dubai,10,peak,budget,18000
+Tokyo,7,shoulder,budget,16800
+Rome,8,peak,budget,14400
+Bali,4,shoulder,mid-range,8000
+Singapore,5,shoulder,luxury,30000
+Bali,9,peak,budget,16200
+London,8,peak,budget,36000
+Bali,9,shoulder,luxury,54000
+Singapore,8,shoulder,luxury,48000
+Bali,7,off-peak,luxury,33600
+Tokyo,7,shoulder,budget,16800
+Singapore,5,off-peak,budget,4800
+Tokyo,2,peak,budget,7200
+Tokyo,6,off-peak,mid-range,19200
+Kyoto,7,shoulder,mid-range,14000
+Rome,5,shoulder,budget,6000
+New York,5,off-peak,budget,12000
+Rome,8,peak,budget,14400
+Dubai,5,shoulder,mid-range,10000
+Paris,3,peak,mid-range,18000
+New York,8,off-peak,luxury,96000
+Tokyo,1,shoulder,budget,2400
+Rome,1,off-peak,mid-range,1600
+Tokyo,4,shoulder,mid-range,16000
+Rome,1,shoulder,mid-range,2000
+Mumbai,4,off-peak,luxury,19200
+Mumbai,8,shoulder,luxury,48000
+Mumbai,3,shoulder,mid-range,6000
+New York,9,off-peak,budget,21600
+Paris,7,peak,luxury,126000
+Paris,7,off-peak,mid-range,22400
+London,3,shoulder,mid-range,15000
+New York,5,peak,mid-range,37500
+Singapore,10,peak,budget,18000
+Bali,6,peak,luxury,54000
+Kyoto,9,shoulder,mid-range,18000
+Dubai,3,peak,mid-range,9000
+Paris,1,off-peak,budget,1920
+Singapore,9,shoulder,budget,10800
+New York,6,off-peak,mid-range,24000
+Tokyo,6,shoulder,budget,14400
+Rome,6,peak,luxury,54000
+Dubai,10,off-peak,budget,9600
+Kyoto,2,peak,mid-range,6000
+Rome,9,shoulder,budget,10800
+Bali,10,off-peak,luxury,48000
+Singapore,2,off-peak,mid-range,3200
+Singapore,4,peak,budget,7200
+Mumbai,9,off-peak,budget,8640
+London,8,peak,mid-range,60000
+Kyoto,3,off-peak,mid-range,4800
+New York,1,off-peak,luxury,12000
+Dubai,7,peak,luxury,63000
+Paris,8,off-peak,budget,15360
+Rome,6,off-peak,luxury,28800
+New York,8,off-peak,luxury,96000
+Paris,6,off-peak,budget,11520
+Rome,6,off-peak,luxury,28800
+New York,5,peak,budget,22500
+Dubai,2,shoulder,budget,2400
+Singapore,9,shoulder,luxury,54000
+Mumbai,7,off-peak,luxury,33600
+Singapore,2,off-peak,mid-range,3200
+Singapore,4,shoulder,luxury,24000
+New York,1,shoulder,luxury,15000
+Tokyo,5,off-peak,budget,9600
+Mumbai,1,peak,mid-range,3000
+Dubai,8,shoulder,budget,9600
+Tokyo,10,peak,mid-range,60000
+Paris,5,shoulder,mid-range,20000
+Bali,6,peak,mid-range,18000
+Mumbai,1,off-peak,budget,960
+Kyoto,8,off-peak,budget,7680
+Tokyo,9,peak,mid-range,54000
+Bali,7,off-peak,mid-range,11200
+Singapore,1,off-peak,budget,960
+Tokyo,2,shoulder,budget,4800
+Paris,7,shoulder,luxury,84000
+Mumbai,7,shoulder,luxury,42000
+Singapore,7,peak,mid-range,21000
+Paris,2,peak,luxury,36000
+Singapore,4,peak,budget,7200
+Rome,4,off-peak,budget,3840
+London,7,peak,mid-range,52500
+Mumbai,4,shoulder,mid-range,8000
+Paris,9,shoulder,budget,21600
+New York,4,shoulder,luxury,60000
+Mumbai,2,off-peak,budget,1920
+Paris,4,peak,mid-range,24000
+Tokyo,9,shoulder,luxury,108000
+London,9,off-peak,budget,21600
+Tokyo,6,peak,budget,21600
+Paris,2,shoulder,budget,4800
+Kyoto,10,off-peak,budget,9600
+Kyoto,6,peak,mid-range,18000
+London,2,peak,mid-range,15000
+Mumbai,4,shoulder,mid-range,8000
+Kyoto,8,peak,luxury,72000
+Singapore,6,shoulder,luxury,36000
+Mumbai,6,shoulder,mid-range,12000
+Singapore,5,shoulder,budget,6000
+Bali,5,peak,luxury,45000
+New York,2,peak,budget,9000
+Singapore,4,shoulder,budget,4800
+New York,9,off-peak,luxury,108000
+Mumbai,9,peak,budget,16200
+Mumbai,2,shoulder,mid-range,4000
+London,2,peak,luxury,45000
+Mumbai,1,shoulder,luxury,6000
+Rome,10,shoulder,budget,12000
+Kyoto,6,off-peak,budget,5760
+Tokyo,3,shoulder,mid-range,12000
+Bali,9,shoulder,mid-range,18000
+Singapore,9,shoulder,luxury,54000
+Mumbai,7,shoulder,luxury,42000
+New York,4,peak,mid-range,30000
+Paris,4,peak,luxury,72000
+Mumbai,1,peak,budget,1800
+Rome,9,off-peak,budget,8640
+London,8,peak,luxury,180000
+New York,2,shoulder,budget,6000
+Rome,4,peak,luxury,36000
+Bali,7,off-peak,mid-range,11200
+Singapore,8,shoulder,mid-range,16000
+Paris,9,peak,mid-range,54000
+Kyoto,8,off-peak,luxury,38400
+Singapore,3,shoulder,budget,3600
+Kyoto,1,shoulder,budget,1200
+Dubai,2,shoulder,mid-range,4000
+Singapore,3,shoulder,budget,3600
+Paris,7,off-peak,luxury,67200
+Bali,2,shoulder,budget,2400
+Singapore,10,shoulder,budget,12000
+Paris,7,off-peak,mid-range,22400
+Tokyo,6,peak,mid-range,36000
+Bali,8,peak,budget,14400
+Kyoto,4,off-peak,luxury,19200
+London,2,off-peak,luxury,24000
+Kyoto,1,off-peak,mid-range,1600
+Dubai,2,peak,luxury,18000
+Paris,10,peak,mid-range,60000
+London,5,peak,budget,22500
+Mumbai,2,off-peak,luxury,9600
+London,8,shoulder,budget,24000
+Kyoto,4,off-peak,budget,3840
+Dubai,7,shoulder,luxury,42000
+Rome,6,peak,luxury,54000
+Kyoto,9,off-peak,luxury,43200
+Singapore,8,shoulder,mid-range,16000
+Tokyo,8,peak,luxury,144000
+New York,9,peak,luxury,202500
+New York,2,off-peak,mid-range,8000
+Kyoto,4,off-peak,mid-range,6400
+Paris,4,peak,budget,14400
+Bali,1,shoulder,luxury,6000
+New York,4,off-peak,mid-range,16000
+Rome,1,peak,luxury,9000
+Paris,5,shoulder,budget,12000
+Bali,8,off-peak,luxury,38400
+Paris,1,shoulder,mid-range,4000
+Dubai,9,off-peak,budget,8640
+Paris,4,peak,luxury,72000
+London,1,shoulder,budget,3000
+Bali,4,peak,budget,7200
+Rome,6,shoulder,mid-range,12000
+London,8,peak,luxury,180000
+Bali,1,off-peak,budget,960
+Mumbai,7,shoulder,luxury,42000
+Singapore,7,off-peak,luxury,33600
+New York,3,off-peak,mid-range,12000
+Rome,3,off-peak,budget,2880
+Rome,2,shoulder,budget,2400
+Dubai,7,shoulder,budget,8400
+Mumbai,2,shoulder,budget,2400
+Paris,6,peak,budget,21600
+Mumbai,3,shoulder,budget,3600
+Dubai,4,peak,budget,7200
+Tokyo,4,shoulder,budget,9600
+London,7,peak,mid-range,52500
+London,4,shoulder,luxury,60000
+Singapore,2,peak,budget,3600
+Bali,4,peak,budget,7200
+Dubai,5,off-peak,budget,4800
+Dubai,1,peak,mid-range,3000
+Rome,5,off-peak,luxury,24000
+Tokyo,3,peak,mid-range,18000
+Bali,5,shoulder,luxury,30000
+Rome,2,shoulder,mid-range,4000
+Singapore,10,off-peak,mid-range,16000
+London,2,shoulder,luxury,30000
+Mumbai,4,off-peak,budget,3840
+Mumbai,10,shoulder,budget,12000
+London,1,shoulder,luxury,15000
+Bali,8,shoulder,luxury,48000
+Bali,8,peak,luxury,72000
+Rome,6,peak,mid-range,18000
+Singapore,6,peak,luxury,54000
+Paris,9,peak,budget,32400
+Paris,5,off-peak,luxury,48000
+Singapore,1,off-peak,mid-range,1600
+London,5,off-peak,budget,12000
+Kyoto,10,shoulder,budget,12000
+Singapore,1,peak,luxury,9000
+Mumbai,5,peak,budget,9000
+Dubai,1,peak,luxury,9000
+Kyoto,2,peak,mid-range,6000
+Bali,5,peak,luxury,45000
+New York,1,shoulder,budget,3000
+Bali,10,off-peak,budget,9600
+New York,3,peak,mid-range,22500
+Singapore,3,off-peak,budget,2880
+London,6,shoulder,mid-range,30000
+Dubai,8,off-peak,budget,7680
+Paris,6,off-peak,budget,11520
+New York,3,shoulder,budget,9000
+London,9,off-peak,luxury,108000
+Singapore,4,shoulder,luxury,24000
+London,4,peak,mid-range,30000
+Kyoto,7,peak,mid-range,21000
+Bali,5,off-peak,budget,4800
+Singapore,10,off-peak,mid-range,16000
+Bali,9,peak,mid-range,27000
+Rome,7,shoulder,budget,8400
+London,1,off-peak,mid-range,4000
+Mumbai,4,shoulder,luxury,24000
+Singapore,8,shoulder,budget,9600
+New York,6,off-peak,mid-range,24000
+Paris,6,peak,mid-range,36000
+New York,7,peak,luxury,157500
+Singapore,2,shoulder,budget,2400
+Dubai,6,off-peak,budget,5760
+Tokyo,3,peak,mid-range,18000
+Dubai,9,off-peak,mid-range,14400
+Kyoto,2,peak,luxury,18000
+Mumbai,8,shoulder,budget,9600
+Paris,4,peak,mid-range,24000
+London,8,peak,luxury,180000
+New York,9,shoulder,luxury,135000
+Singapore,8,off-peak,luxury,38400
+Tokyo,8,peak,mid-range,48000
+Mumbai,2,off-peak,mid-range,3200
+Bali,6,peak,budget,10800
+Dubai,3,shoulder,luxury,18000
+Tokyo,9,off-peak,luxury,86400
+Tokyo,3,peak,mid-range,18000
+Rome,2,peak,budget,3600
+Dubai,8,peak,luxury,72000
+Tokyo,1,shoulder,budget,2400
+New York,9,off-peak,budget,21600
+New York,7,off-peak,luxury,84000
+Mumbai,10,peak,mid-range,30000
+Tokyo,9,peak,budget,32400
+Paris,7,shoulder,budget,16800
+London,8,off-peak,budget,19200
+London,6,off-peak,budget,14400
+London,3,shoulder,luxury,45000
+New York,1,off-peak,luxury,12000
+Paris,6,peak,luxury,108000
+Tokyo,1,shoulder,mid-range,4000
+Bali,4,peak,luxury,36000
+Bali,10,off-peak,budget,9600
+London,9,off-peak,budget,21600
+Mumbai,7,shoulder,luxury,42000
+Rome,9,shoulder,budget,10800
+Rome,5,peak,luxury,45000
+Mumbai,1,peak,mid-range,3000
+London,6,off-peak,budget,14400
+Tokyo,3,shoulder,luxury,36000
+Paris,8,shoulder,luxury,96000
+Paris,9,off-peak,luxury,86400
+London,1,off-peak,mid-range,4000
+Kyoto,6,off-peak,budget,5760
+London,1,shoulder,budget,3000
+Kyoto,7,off-peak,budget,6720
+Mumbai,6,peak,budget,10800
+Rome,1,peak,luxury,9000
+Tokyo,9,off-peak,luxury,86400
+Kyoto,9,shoulder,budget,10800
+Tokyo,9,peak,luxury,162000
+New York,1,peak,luxury,22500
+Bali,1,shoulder,budget,1200
+Singapore,6,off-peak,mid-range,9600
+Rome,8,shoulder,budget,9600
+Tokyo,6,shoulder,mid-range,24000
+Rome,4,off-peak,budget,3840
+Rome,4,shoulder,budget,4800
+Rome,8,peak,budget,14400
+Rome,6,shoulder,mid-range,12000
+Mumbai,10,peak,luxury,90000
+Paris,5,peak,budget,18000
+Kyoto,9,shoulder,budget,10800
+London,1,peak,budget,4500
+Dubai,1,shoulder,luxury,6000
+Tokyo,3,peak,budget,10800
+Dubai,2,peak,budget,3600
+Tokyo,10,shoulder,budget,24000
+Kyoto,4,off-peak,budget,3840
+London,10,shoulder,budget,30000
+Mumbai,10,peak,budget,18000
+Mumbai,8,peak,luxury,72000
+Kyoto,8,peak,luxury,72000
+Paris,5,off-peak,budget,9600
+Kyoto,1,peak,mid-range,3000
+Rome,9,peak,budget,16200
+Kyoto,10,peak,budget,18000
+Paris,1,peak,mid-range,6000
+Singapore,4,peak,luxury,36000
+Mumbai,7,off-peak,budget,6720
+Paris,5,peak,budget,18000
+Paris,1,off-peak,luxury,9600
+Kyoto,10,peak,mid-range,30000
+Bali,9,off-peak,luxury,43200
+Dubai,4,peak,luxury,36000
+Tokyo,10,shoulder,mid-range,40000
+Bali,9,off-peak,budget,8640
+London,7,peak,mid-range,52500
+Dubai,9,off-peak,budget,8640
+Kyoto,10,off-peak,budget,9600
+Mumbai,5,peak,budget,9000
+Dubai,8,off-peak,mid-range,12800
+Mumbai,5,peak,mid-range,15000
+Singapore,5,shoulder,budget,6000
+Mumbai,1,off-peak,mid-range,1600
+Singapore,6,peak,budget,10800
+Paris,8,peak,luxury,144000
+Rome,6,off-peak,mid-range,9600
+Kyoto,8,peak,budget,14400
+Dubai,8,peak,budget,14400
+Singapore,4,off-peak,mid-range,6400
+Tokyo,7,shoulder,luxury,84000
+Bali,4,peak,mid-range,12000
+Rome,3,peak,budget,5400
+Paris,5,peak,mid-range,30000
+Dubai,4,off-peak,mid-range,6400
+Tokyo,2,off-peak,budget,3840
+Singapore,9,shoulder,mid-range,18000
+Paris,1,peak,luxury,18000
+Rome,5,peak,budget,9000
+Dubai,5,shoulder,luxury,30000
+Rome,7,shoulder,budget,8400
+London,4,off-peak,budget,9600
+Paris,9,peak,mid-range,54000
+Singapore,9,off-peak,luxury,43200
+Paris,7,peak,mid-range,42000
+Singapore,8,shoulder,budget,9600
+Kyoto,5,peak,luxury,45000
+Mumbai,7,peak,budget,12600
+Kyoto,4,off-peak,budget,3840
+New York,4,off-peak,budget,9600
+Kyoto,2,shoulder,mid-range,4000
+Kyoto,8,peak,budget,14400
+Kyoto,4,off-peak,luxury,19200
+Dubai,6,shoulder,mid-range,12000
+London,6,shoulder,mid-range,30000
+Kyoto,1,peak,mid-range,3000
+London,8,shoulder,luxury,120000
+London,1,shoulder,luxury,15000
+Rome,10,shoulder,budget,12000
+Tokyo,2,peak,budget,7200
+Kyoto,3,shoulder,luxury,18000
+Dubai,1,peak,mid-range,3000
+Tokyo,3,peak,budget,10800
+Bali,4,shoulder,budget,4800
+Rome,3,off-peak,luxury,14400
+London,9,off-peak,budget,21600
+London,4,peak,mid-range,30000
+Tokyo,10,peak,budget,36000
+Rome,6,off-peak,budget,5760
+Kyoto,8,peak,mid-range,24000
+Singapore,10,peak,mid-range,30000
+Tokyo,5,peak,mid-range,30000
+Rome,4,peak,mid-range,12000
+London,3,peak,budget,13500
+Bali,6,off-peak,budget,5760
+Paris,1,shoulder,budget,2400
+Mumbai,3,peak,budget,5400
+Singapore,8,shoulder,budget,9600
+Dubai,7,shoulder,luxury,42000
+Bali,5,off-peak,mid-range,8000
+Rome,9,off-peak,mid-range,14400
+Singapore,7,shoulder,mid-range,14000
+Singapore,9,off-peak,mid-range,14400
+Kyoto,9,peak,mid-range,27000
+Bali,2,shoulder,luxury,12000
+London,5,off-peak,luxury,60000
+Paris,5,off-peak,luxury,48000
+Bali,8,shoulder,budget,9600
+Kyoto,10,peak,budget,18000
+New York,8,shoulder,mid-range,40000
+Kyoto,2,shoulder,luxury,12000
+New York,1,off-peak,budget,2400
+Dubai,5,shoulder,luxury,30000
+Tokyo,7,shoulder,luxury,84000
+Mumbai,1,shoulder,luxury,6000
+Dubai,3,peak,mid-range,9000
+Singapore,10,peak,budget,18000
+Mumbai,5,off-peak,mid-range,8000
+Mumbai,4,peak,budget,7200
+Tokyo,8,shoulder,mid-range,32000
+Kyoto,2,shoulder,budget,2400
+Kyoto,4,peak,budget,7200
+Dubai,8,off-peak,luxury,38400
+Singapore,4,peak,luxury,36000
+Mumbai,10,off-peak,mid-range,16000
+Singapore,5,shoulder,budget,6000
+London,4,off-peak,mid-range,16000
+Bali,1,peak,budget,1800
+Tokyo,2,peak,budget,7200
+Mumbai,10,peak,luxury,90000
+Mumbai,6,peak,mid-range,18000
+Mumbai,5,peak,luxury,45000
+Dubai,1,shoulder,budget,1200
+Bali,6,peak,luxury,54000
+Singapore,9,off-peak,luxury,43200
+New York,5,off-peak,mid-range,20000
+Tokyo,3,off-peak,luxury,28800
+Bali,7,peak,mid-range,21000
+Bali,4,peak,mid-range,12000
+Kyoto,3,peak,budget,5400
+Singapore,10,shoulder,budget,12000
+Dubai,4,off-peak,luxury,19200
+Rome,2,off-peak,budget,1920
+London,9,shoulder,budget,27000
+London,1,shoulder,budget,3000
+London,8,off-peak,luxury,96000
+New York,10,peak,mid-range,75000
+Kyoto,3,shoulder,mid-range,6000
+Bali,2,off-peak,budget,1920
+Mumbai,4,peak,budget,7200
+New York,2,off-peak,budget,4800
+Rome,8,peak,mid-range,24000
+New York,8,off-peak,mid-range,32000
+Rome,2,peak,budget,3600
+Rome,2,off-peak,budget,1920
+Mumbai,9,peak,mid-range,27000
+London,4,peak,luxury,90000
+Singapore,9,peak,budget,16200
+Tokyo,5,shoulder,budget,12000
+New York,7,off-peak,luxury,84000
+Bali,9,peak,luxury,81000
+Paris,4,off-peak,luxury,38400
+Tokyo,7,peak,budget,25200
+Tokyo,2,peak,budget,7200
+Mumbai,10,peak,budget,18000
+Singapore,3,peak,mid-range,9000
+London,1,off-peak,budget,2400
+New York,7,shoulder,budget,21000
+Tokyo,9,shoulder,mid-range,36000
+Mumbai,3,shoulder,luxury,18000
+London,3,off-peak,budget,7200
+Kyoto,8,off-peak,luxury,38400
+Tokyo,7,shoulder,budget,16800
+Tokyo,9,peak,mid-range,54000
+London,1,shoulder,luxury,15000
+Singapore,10,peak,mid-range,30000
+New York,3,peak,mid-range,22500
+Singapore,8,peak,mid-range,24000
+Tokyo,6,off-peak,budget,11520
+Mumbai,5,off-peak,mid-range,8000
+New York,3,shoulder,luxury,45000
+Kyoto,8,off-peak,mid-range,12800
+Singapore,4,shoulder,budget,4800
+Bali,2,peak,mid-range,6000
+Tokyo,9,shoulder,budget,21600
+Singapore,7,peak,budget,12600
+Dubai,1,off-peak,luxury,4800
+Mumbai,10,peak,budget,18000
+Kyoto,6,off-peak,budget,5760
+Kyoto,7,shoulder,budget,8400
+Paris,10,off-peak,luxury,96000
+London,9,off-peak,luxury,108000
+Kyoto,6,off-peak,mid-range,9600
+Rome,6,off-peak,luxury,28800
+Tokyo,9,off-peak,mid-range,28800
+Tokyo,2,off-peak,mid-range,6400
+New York,4,peak,budget,18000
+New York,7,shoulder,budget,21000
+Kyoto,2,off-peak,luxury,9600
+Dubai,9,off-peak,budget,8640
+Dubai,10,shoulder,mid-range,20000
+Singapore,5,shoulder,mid-range,10000
+London,7,peak,budget,31500
+Dubai,2,shoulder,luxury,12000
+Bali,4,peak,mid-range,12000
+Paris,8,peak,budget,28800
+Kyoto,7,shoulder,mid-range,14000
+London,2,peak,budget,9000
+Bali,8,shoulder,mid-range,16000
+Mumbai,5,shoulder,budget,6000
+Singapore,8,peak,budget,14400
+Singapore,9,off-peak,mid-range,14400
+Mumbai,6,off-peak,mid-range,9600
+Tokyo,3,peak,budget,10800
+Kyoto,3,off-peak,budget,2880
+Dubai,10,shoulder,budget,12000
+New York,4,off-peak,budget,9600
+Paris,10,peak,mid-range,60000
+Tokyo,5,peak,budget,18000
+Bali,9,peak,mid-range,27000
+Mumbai,9,peak,budget,16200
+New York,2,off-peak,mid-range,8000
+Rome,9,peak,luxury,81000
+Kyoto,1,off-peak,budget,960
+Tokyo,6,peak,mid-range,36000
+London,7,off-peak,budget,16800
+Singapore,5,off-peak,budget,4800
+Bali,7,peak,luxury,63000
+New York,10,peak,mid-range,75000
+Paris,10,shoulder,luxury,120000
+Paris,7,off-peak,mid-range,22400
+London,4,peak,budget,18000
+Paris,1,shoulder,mid-range,4000
+Singapore,3,shoulder,budget,3600
+Dubai,1,peak,mid-range,3000
+Kyoto,3,off-peak,budget,2880
+Rome,2,off-peak,mid-range,3200
+Rome,8,off-peak,luxury,38400
+London,9,off-peak,budget,21600
+Rome,9,off-peak,budget,8640
+Bali,7,off-peak,budget,6720
+Singapore,9,shoulder,mid-range,18000
+Rome,8,peak,budget,14400
+Paris,8,shoulder,luxury,96000
+Paris,9,peak,budget,32400
+Singapore,4,peak,mid-range,12000
+Paris,8,peak,budget,28800
+New York,9,shoulder,budget,27000
+New York,6,shoulder,mid-range,30000
+Bali,10,peak,budget,18000
+Mumbai,7,peak,mid-range,21000
+Singapore,4,shoulder,budget,4800
+Bali,3,shoulder,mid-range,6000
+Kyoto,4,shoulder,luxury,24000
+New York,1,off-peak,luxury,12000
+London,2,shoulder,mid-range,10000
+New York,8,peak,mid-range,60000
+Mumbai,4,peak,mid-range,12000
+Paris,3,peak,mid-range,18000
+Tokyo,1,off-peak,luxury,9600
+London,10,peak,budget,45000
+Rome,1,shoulder,luxury,6000
+Bali,9,off-peak,luxury,43200
+Mumbai,9,off-peak,mid-range,14400
+Mumbai,7,peak,luxury,63000
+Bali,9,off-peak,luxury,43200
+Singapore,8,off-peak,mid-range,12800
+Dubai,6,peak,mid-range,18000
+Mumbai,8,shoulder,mid-range,16000
+Dubai,4,peak,budget,7200
+Kyoto,2,shoulder,budget,2400
+New York,2,off-peak,budget,4800
+New York,7,off-peak,luxury,84000
+Singapore,9,peak,mid-range,27000
+Tokyo,1,shoulder,luxury,12000
+Kyoto,6,shoulder,budget,7200
+Bali,3,shoulder,mid-range,6000
+Rome,4,off-peak,budget,3840
+Paris,8,shoulder,luxury,96000
+Mumbai,1,off-peak,luxury,4800
+New York,7,peak,luxury,157500
+Tokyo,4,peak,luxury,72000
+Dubai,7,off-peak,budget,6720
+Paris,2,peak,luxury,36000
+Tokyo,6,shoulder,luxury,72000
+London,1,peak,budget,4500
+Singapore,5,shoulder,luxury,30000
+Rome,7,peak,luxury,63000
+Singapore,1,peak,mid-range,3000
+Paris,2,off-peak,budget,3840
+Rome,10,shoulder,mid-range,20000
+Tokyo,9,off-peak,mid-range,28800
+London,7,peak,luxury,157500
+Bali,8,peak,budget,14400
+Dubai,5,peak,budget,9000
+London,9,shoulder,luxury,135000
+Paris,1,off-peak,mid-range,3200
+Bali,7,shoulder,budget,8400
+London,2,off-peak,budget,4800
+London,4,off-peak,budget,9600
+Dubai,5,peak,luxury,45000
+Tokyo,9,shoulder,luxury,108000
+Paris,6,off-peak,mid-range,19200
+Tokyo,1,off-peak,budget,1920
+Tokyo,7,off-peak,mid-range,22400
+London,10,off-peak,budget,24000
+Singapore,6,shoulder,mid-range,12000
+Singapore,9,shoulder,mid-range,18000
+Rome,5,peak,luxury,45000
+Rome,1,shoulder,luxury,6000
+Dubai,4,peak,budget,7200
+New York,7,shoulder,mid-range,35000
+Singapore,9,off-peak,luxury,43200
+Kyoto,5,off-peak,mid-range,8000
+Paris,2,peak,budget,7200
+Bali,2,shoulder,budget,2400
+Mumbai,3,off-peak,mid-range,4800
+New York,4,off-peak,budget,9600
+London,6,shoulder,budget,18000
+London,4,peak,mid-range,30000
+Rome,10,peak,mid-range,30000
+Kyoto,5,shoulder,budget,6000
+Singapore,6,shoulder,luxury,36000
+Mumbai,6,peak,budget,10800
+London,2,shoulder,luxury,30000
+Kyoto,8,peak,luxury,72000
+London,8,peak,mid-range,60000
+Dubai,7,peak,luxury,63000
+Bali,6,off-peak,luxury,28800
+Kyoto,2,off-peak,mid-range,3200
+London,8,shoulder,mid-range,40000
+Singapore,3,off-peak,mid-range,4800
+Rome,5,off-peak,mid-range,8000
+Mumbai,1,off-peak,budget,960
+Mumbai,2,peak,budget,3600
+Tokyo,10,shoulder,mid-range,40000
+Dubai,8,peak,luxury,72000
+London,2,shoulder,budget,6000
+Tokyo,3,shoulder,mid-range,12000
+Paris,2,shoulder,budget,4800
+Singapore,7,peak,budget,12600
+Tokyo,9,off-peak,budget,17280
+New York,8,peak,budget,36000
+Dubai,9,shoulder,mid-range,18000
+New York,2,peak,budget,9000
+Tokyo,8,peak,luxury,144000
+Tokyo,10,shoulder,mid-range,40000
+Kyoto,7,shoulder,budget,8400
+Mumbai,6,peak,mid-range,18000
+Tokyo,10,off-peak,mid-range,32000
+Paris,10,peak,budget,36000
+Bali,9,off-peak,budget,8640
+Singapore,7,shoulder,mid-range,14000
+Kyoto,4,off-peak,luxury,19200
+Paris,5,shoulder,mid-range,20000
+Dubai,1,off-peak,mid-range,1600
+Kyoto,1,shoulder,luxury,6000
+Rome,6,shoulder,mid-range,12000
+Kyoto,4,off-peak,luxury,19200
+Tokyo,7,peak,mid-range,42000
+London,8,shoulder,mid-range,40000
+New York,4,shoulder,budget,12000
+Tokyo,4,off-peak,budget,7680
+Bali,7,peak,mid-range,21000
+Kyoto,3,off-peak,luxury,14400
+Mumbai,2,off-peak,mid-range,3200
+Bali,9,shoulder,budget,10800
+Paris,3,off-peak,budget,5760
+London,9,peak,luxury,202500
+Mumbai,3,off-peak,luxury,14400
+New York,10,shoulder,luxury,150000
+Mumbai,9,shoulder,mid-range,18000
+Paris,7,peak,budget,25200
+Singapore,4,shoulder,budget,4800
+Paris,3,peak,mid-range,18000
+New York,8,shoulder,luxury,120000
+London,7,off-peak,budget,16800
+London,7,peak,luxury,157500
+New York,10,shoulder,budget,30000
+Kyoto,7,shoulder,luxury,42000
+Paris,10,peak,mid-range,60000
+Bali,9,peak,budget,16200
+Bali,3,off-peak,budget,2880
+Bali,10,peak,mid-range,30000
+London,8,peak,mid-range,60000
+Rome,2,off-peak,luxury,9600
+London,2,peak,luxury,45000
+Tokyo,1,peak,budget,3600
+Paris,5,peak,luxury,90000
+Dubai,4,peak,budget,7200
+Dubai,3,peak,budget,5400
+Tokyo,3,peak,budget,10800
+Singapore,9,off-peak,mid-range,14400
+Singapore,8,shoulder,mid-range,16000
+London,7,shoulder,luxury,105000
+Dubai,10,shoulder,mid-range,20000
+Kyoto,9,off-peak,budget,8640
+London,5,shoulder,luxury,75000
+Dubai,8,peak,budget,14400
+Paris,4,peak,budget,14400
+Paris,9,peak,budget,32400
+Singapore,5,off-peak,mid-range,8000
+London,8,off-peak,budget,19200
+Rome,10,peak,mid-range,30000
+Dubai,8,peak,budget,14400
+London,7,off-peak,budget,16800
+Dubai,8,peak,mid-range,24000
+Dubai,1,off-peak,budget,960
+Tokyo,6,off-peak,luxury,57600
+London,8,off-peak,mid-range,32000
+Bali,3,shoulder,luxury,18000
+Tokyo,7,off-peak,mid-range,22400
+Mumbai,6,off-peak,mid-range,9600
+Bali,6,shoulder,luxury,36000
+Bali,7,shoulder,budget,8400
+Mumbai,4,peak,luxury,36000
+Tokyo,5,peak,luxury,90000
+London,1,shoulder,budget,3000
+Singapore,7,off-peak,luxury,33600
+Singapore,6,peak,budget,10800
+Paris,3,shoulder,mid-range,12000
+Singapore,6,off-peak,budget,5760
+Tokyo,2,peak,mid-range,12000
+Dubai,6,off-peak,budget,5760
+Tokyo,4,shoulder,budget,9600
+Paris,8,off-peak,budget,15360
+Dubai,5,off-peak,budget,4800
+Bali,8,peak,luxury,72000
+Tokyo,10,off-peak,mid-range,32000
+Kyoto,6,peak,luxury,54000
+Tokyo,3,shoulder,mid-range,12000
+London,5,shoulder,luxury,75000
+Mumbai,2,peak,luxury,18000
+Tokyo,1,peak,luxury,18000
+Singapore,2,off-peak,budget,1920
+Paris,3,off-peak,luxury,28800
+Bali,9,shoulder,budget,10800
+Bali,3,shoulder,mid-range,6000
+Bali,6,off-peak,mid-range,9600
+Mumbai,7,peak,mid-range,21000
+Bali,1,off-peak,budget,960
+Rome,10,peak,budget,18000
+Rome,10,off-peak,luxury,48000
+Bali,2,shoulder,luxury,12000
+London,5,shoulder,mid-range,25000
+Kyoto,10,shoulder,budget,12000
+Singapore,6,off-peak,luxury,28800
+Singapore,10,shoulder,mid-range,20000
+London,6,off-peak,luxury,72000
+London,4,shoulder,budget,12000
+Rome,2,off-peak,luxury,9600
+Mumbai,9,shoulder,mid-range,18000
+Kyoto,7,off-peak,mid-range,11200
+New York,6,peak,budget,27000
+Dubai,9,off-peak,mid-range,14400
+Kyoto,1,shoulder,mid-range,2000
+Kyoto,8,shoulder,mid-range,16000
+London,10,peak,budget,45000
+Kyoto,9,shoulder,luxury,54000
+Mumbai,9,peak,mid-range,27000
+Tokyo,9,peak,luxury,162000
+Tokyo,7,peak,luxury,126000
+Mumbai,3,shoulder,budget,3600
+New York,7,shoulder,luxury,105000
+New York,8,off-peak,budget,19200
+Mumbai,1,off-peak,mid-range,1600
+Tokyo,2,shoulder,mid-range,8000
+Rome,6,shoulder,mid-range,12000
+Singapore,5,shoulder,mid-range,10000
+Singapore,4,peak,luxury,36000
+Singapore,8,off-peak,luxury,38400
+Bali,9,off-peak,budget,8640
+New York,7,peak,mid-range,52500
+Mumbai,3,shoulder,budget,3600
+Mumbai,5,off-peak,luxury,24000
+Tokyo,9,off-peak,mid-range,28800
+Kyoto,6,off-peak,budget,5760
+Kyoto,5,peak,mid-range,15000
+Dubai,7,peak,budget,12600
+Dubai,7,shoulder,budget,8400
+Dubai,4,off-peak,luxury,19200
+Singapore,9,shoulder,luxury,54000
+Rome,8,shoulder,mid-range,16000
+Rome,4,off-peak,mid-range,6400
+Paris,10,shoulder,mid-range,40000
+Tokyo,5,off-peak,budget,9600
+Dubai,7,off-peak,budget,6720
+Bali,10,peak,luxury,90000
+London,5,shoulder,luxury,75000
+Dubai,3,shoulder,mid-range,6000
+Singapore,8,shoulder,mid-range,16000
+Paris,9,off-peak,budget,17280
+New York,9,peak,luxury,202500
+Dubai,1,off-peak,luxury,4800
+Bali,8,peak,luxury,72000
+Paris,2,off-peak,budget,3840
+London,1,shoulder,luxury,15000
+Singapore,5,off-peak,luxury,24000
+Mumbai,6,off-peak,budget,5760
+Tokyo,8,shoulder,budget,19200
+Dubai,3,peak,mid-range,9000
+Singapore,4,peak,budget,7200
+Mumbai,5,off-peak,budget,4800
+New York,5,peak,luxury,112500
+Dubai,2,shoulder,mid-range,4000
+Singapore,9,shoulder,budget,10800
+Mumbai,8,shoulder,mid-range,16000
+Tokyo,5,peak,budget,18000
+Rome,3,off-peak,mid-range,4800
+Mumbai,9,shoulder,luxury,54000
+New York,9,shoulder,budget,27000
+Mumbai,4,shoulder,luxury,24000
+Mumbai,1,off-peak,budget,960
+Dubai,5,shoulder,budget,6000
+Bali,2,shoulder,luxury,12000
+New York,6,peak,luxury,135000
+Tokyo,10,shoulder,budget,24000
+Singapore,8,shoulder,budget,9600
+Singapore,3,off-peak,mid-range,4800
+Mumbai,10,shoulder,mid-range,20000
+Mumbai,10,shoulder,luxury,60000
+Paris,9,peak,luxury,162000
+Tokyo,1,shoulder,budget,2400
+New York,10,off-peak,mid-range,40000
+Rome,6,shoulder,budget,7200
+London,10,peak,budget,45000
+Singapore,6,peak,luxury,54000
+Kyoto,4,peak,mid-range,12000
+London,7,off-peak,mid-range,28000
+London,6,shoulder,luxury,90000
+Bali,10,peak,mid-range,30000
+Mumbai,8,peak,luxury,72000
+Tokyo,9,off-peak,budget,17280
+Tokyo,1,shoulder,budget,2400
+Mumbai,3,off-peak,budget,2880
+Paris,9,shoulder,mid-range,36000
+Singapore,8,off-peak,budget,7680
+New York,10,peak,mid-range,75000
+London,5,peak,budget,22500
+Paris,8,peak,luxury,144000
+Tokyo,9,shoulder,budget,21600
+Singapore,2,peak,mid-range,6000
+London,6,off-peak,budget,14400
+Rome,3,peak,budget,5400
+Mumbai,9,off-peak,mid-range,14400
+Rome,10,shoulder,mid-range,20000
+Tokyo,9,peak,budget,32400
+Paris,3,peak,luxury,54000
+New York,3,peak,budget,13500
+New York,2,off-peak,budget,4800
+New York,5,shoulder,mid-range,25000
+Rome,5,shoulder,mid-range,10000
+London,2,off-peak,mid-range,8000
+Paris,10,off-peak,mid-range,32000
+London,7,shoulder,mid-range,35000
+New York,6,off-peak,budget,14400
+London,9,shoulder,luxury,135000
+Singapore,8,off-peak,luxury,38400
+Mumbai,10,peak,mid-range,30000
+Paris,5,shoulder,mid-range,20000
+Kyoto,10,shoulder,luxury,60000
+Bali,9,off-peak,budget,8640
+New York,7,shoulder,budget,21000
+Paris,5,peak,budget,18000
+Singapore,7,off-peak,luxury,33600
+Rome,1,peak,luxury,9000
+London,1,peak,mid-range,7500
+Rome,8,off-peak,mid-range,12800
+Paris,4,shoulder,budget,9600
+Mumbai,10,peak,mid-range,30000
+Dubai,8,shoulder,luxury,48000
+Mumbai,3,shoulder,luxury,18000
+Bali,1,peak,mid-range,3000
+Mumbai,10,peak,budget,18000
+Paris,5,shoulder,luxury,60000
+New York,7,off-peak,mid-range,28000
+Dubai,8,off-peak,luxury,38400
+Rome,4,off-peak,budget,3840
+Singapore,2,off-peak,budget,1920
+Mumbai,8,peak,mid-range,24000
+Singapore,7,peak,luxury,63000
+Paris,2,shoulder,luxury,24000
+Mumbai,8,peak,mid-range,24000
+Kyoto,8,shoulder,luxury,48000
+Dubai,3,shoulder,mid-range,6000
+Mumbai,2,shoulder,budget,2400
+Paris,9,off-peak,luxury,86400
+Singapore,9,shoulder,budget,10800
+New York,5,peak,luxury,112500
+London,7,off-peak,budget,16800
+Paris,8,off-peak,mid-range,25600
+Bali,9,shoulder,mid-range,18000
+Tokyo,2,peak,luxury,36000
+Bali,6,off-peak,luxury,28800
+Paris,6,peak,mid-range,36000
+Kyoto,3,peak,budget,5400
+Tokyo,7,off-peak,budget,13440
+Singapore,5,shoulder,luxury,30000
+London,5,shoulder,mid-range,25000
+Dubai,3,shoulder,mid-range,6000
+London,3,peak,budget,13500
+Kyoto,8,shoulder,mid-range,16000
+Mumbai,7,peak,luxury,63000
+Tokyo,7,peak,mid-range,42000
+London,9,off-peak,budget,21600
+Singapore,6,peak,budget,10800
+Mumbai,10,peak,budget,18000
+Paris,4,shoulder,luxury,48000
+Kyoto,5,shoulder,mid-range,10000
+Rome,6,shoulder,budget,7200
+Dubai,10,peak,luxury,90000
+New York,3,peak,budget,13500
+Bali,7,off-peak,mid-range,11200
+Bali,1,shoulder,budget,1200
+Rome,3,peak,mid-range,9000
+Tokyo,3,off-peak,luxury,28800
+New York,5,peak,luxury,112500
+Tokyo,4,shoulder,mid-range,16000
+Rome,6,peak,budget,10800
+New York,3,off-peak,mid-range,12000
+New York,1,off-peak,luxury,12000
+Paris,1,off-peak,luxury,9600
+Paris,4,off-peak,budget,7680
+Dubai,6,off-peak,budget,5760
+Singapore,2,off-peak,mid-range,3200
+Kyoto,5,peak,luxury,45000
+Rome,5,shoulder,mid-range,10000
+New York,8,shoulder,luxury,120000
+Singapore,4,peak,mid-range,12000
+Paris,2,peak,mid-range,12000
+Rome,1,off-peak,mid-range,1600
+New York,5,off-peak,luxury,60000
+Rome,5,peak,budget,9000
+Mumbai,2,shoulder,luxury,12000
+Singapore,6,off-peak,luxury,28800
+New York,3,off-peak,budget,7200
+Rome,9,off-peak,budget,8640
+Bali,9,peak,budget,16200
+Rome,2,off-peak,budget,1920
+Kyoto,2,peak,budget,3600
+Mumbai,1,off-peak,budget,960
+Tokyo,6,peak,mid-range,36000
+Kyoto,4,off-peak,luxury,19200
+Mumbai,1,off-peak,luxury,4800
+Bali,6,peak,luxury,54000
+Rome,3,peak,luxury,27000
+London,7,peak,mid-range,52500
+Mumbai,10,off-peak,mid-range,16000
+Bali,6,off-peak,mid-range,9600
+Bali,6,peak,budget,10800
+Dubai,5,peak,luxury,45000
+Tokyo,7,off-peak,luxury,67200
+Kyoto,10,off-peak,mid-range,16000
+Singapore,9,shoulder,budget,10800
+London,4,peak,luxury,90000
+Singapore,5,shoulder,budget,6000
+Rome,9,shoulder,mid-range,18000
+Bali,5,shoulder,luxury,30000
+Dubai,9,shoulder,budget,10800
+New York,6,off-peak,luxury,72000
+Tokyo,10,peak,luxury,180000
+Mumbai,9,shoulder,luxury,54000
+Rome,4,off-peak,luxury,19200
+Mumbai,3,peak,budget,5400
+Dubai,5,shoulder,mid-range,10000
+London,9,off-peak,mid-range,36000
+Rome,8,off-peak,luxury,38400
+Rome,4,shoulder,mid-range,8000
+Rome,7,peak,mid-range,21000
+London,6,shoulder,mid-range,30000
+Mumbai,5,shoulder,mid-range,10000
+Tokyo,10,peak,mid-range,60000
+Paris,9,shoulder,budget,21600
+Dubai,10,off-peak,mid-range,16000
+Mumbai,6,peak,mid-range,18000
+Kyoto,5,off-peak,mid-range,8000
+New York,7,shoulder,mid-range,35000
+Tokyo,8,off-peak,budget,15360
+New York,7,peak,mid-range,52500
+Paris,2,shoulder,budget,4800
+New York,8,peak,mid-range,60000
+Singapore,7,off-peak,luxury,33600
+London,3,shoulder,budget,9000
+New York,3,peak,mid-range,22500
+Singapore,6,peak,luxury,54000
+New York,1,shoulder,budget,3000
+Singapore,10,off-peak,mid-range,16000
+Bali,4,shoulder,mid-range,8000
+Singapore,4,off-peak,luxury,19200
+Paris,6,peak,luxury,108000
+Paris,2,shoulder,budget,4800
+New York,1,shoulder,mid-range,5000
+Rome,3,off-peak,budget,2880
+Singapore,1,peak,mid-range,3000
+Mumbai,4,peak,budget,7200
+Singapore,9,off-peak,budget,8640
+Tokyo,3,off-peak,luxury,28800
+Singapore,1,off-peak,mid-range,1600
+Paris,5,off-peak,luxury,48000
+Dubai,8,off-peak,mid-range,12800
+Paris,6,shoulder,budget,14400
+Paris,7,peak,mid-range,42000
+Bali,4,shoulder,mid-range,8000
+London,8,peak,budget,36000
+Tokyo,5,off-peak,luxury,48000
+Singapore,2,off-peak,budget,1920
+Kyoto,2,shoulder,mid-range,4000
+Kyoto,9,peak,mid-range,27000
+Tokyo,7,off-peak,budget,13440
+Bali,10,off-peak,luxury,48000
+Dubai,2,shoulder,budget,2400
+Dubai,10,shoulder,luxury,60000
+Bali,1,shoulder,budget,1200
+Rome,10,peak,luxury,90000
+London,8,peak,mid-range,60000
+Paris,10,shoulder,budget,24000
+Dubai,8,shoulder,luxury,48000
+Mumbai,10,off-peak,luxury,48000
+London,4,off-peak,luxury,48000
+London,1,peak,budget,4500
+New York,9,shoulder,budget,27000
+Dubai,10,shoulder,budget,12000
+Kyoto,7,shoulder,mid-range,14000
+Tokyo,2,shoulder,luxury,24000
+Singapore,8,peak,mid-range,24000
+Dubai,7,peak,luxury,63000
+Mumbai,3,off-peak,mid-range,4800
+Rome,2,shoulder,budget,2400
+London,7,off-peak,mid-range,28000
+Rome,6,off-peak,budget,5760
+Tokyo,8,shoulder,mid-range,32000
+London,3,shoulder,budget,9000
+Mumbai,4,peak,luxury,36000
+Tokyo,6,peak,budget,21600
+Rome,8,shoulder,budget,9600
+Paris,9,off-peak,luxury,86400
+Dubai,8,off-peak,mid-range,12800
+Tokyo,3,off-peak,mid-range,9600
+London,1,off-peak,luxury,12000
+Bali,10,shoulder,budget,12000
+Paris,6,off-peak,luxury,57600
+Paris,8,peak,mid-range,48000
+Mumbai,2,shoulder,mid-range,4000
+Dubai,9,peak,mid-range,27000
+Dubai,9,shoulder,luxury,54000
+Dubai,1,peak,budget,1800
+Singapore,10,shoulder,luxury,60000
+Tokyo,6,peak,budget,21600
+Tokyo,5,peak,luxury,90000
+Singapore,7,off-peak,mid-range,11200
+Paris,8,peak,budget,28800
+Tokyo,9,off-peak,budget,17280
+Kyoto,2,peak,budget,3600
+Kyoto,10,peak,luxury,90000
+Bali,6,off-peak,budget,5760
+Bali,1,off-peak,mid-range,1600
+Tokyo,6,shoulder,luxury,72000
+Mumbai,7,off-peak,luxury,33600
+Bali,1,shoulder,mid-range,2000
+Rome,1,shoulder,budget,1200
+Bali,3,off-peak,mid-range,4800
+Mumbai,6,peak,mid-range,18000
+Tokyo,4,off-peak,luxury,38400
+Singapore,3,peak,budget,5400
+Tokyo,1,peak,mid-range,6000
+Rome,2,shoulder,mid-range,4000
+Paris,3,peak,mid-range,18000
+Kyoto,3,peak,budget,5400
+Bali,6,shoulder,luxury,36000
+Mumbai,2,peak,mid-range,6000
+Rome,8,off-peak,luxury,38400
+Kyoto,5,shoulder,budget,6000
+Dubai,6,peak,budget,10800
+Rome,7,peak,luxury,63000
+Mumbai,3,peak,budget,5400
+Singapore,6,shoulder,luxury,36000
+Tokyo,7,off-peak,mid-range,22400
+Paris,10,peak,mid-range,60000
+Mumbai,3,shoulder,mid-range,6000
+New York,2,peak,mid-range,15000
+London,8,shoulder,luxury,120000
+London,10,shoulder,budget,30000
+London,4,off-peak,luxury,48000
+Bali,7,off-peak,mid-range,11200
+Kyoto,10,off-peak,budget,9600
+Paris,4,peak,budget,14400
+Singapore,3,shoulder,budget,3600
+Mumbai,7,peak,mid-range,21000
+New York,4,shoulder,luxury,60000
+Singapore,9,off-peak,luxury,43200
+London,2,off-peak,luxury,24000
+London,7,off-peak,luxury,84000
+Kyoto,8,peak,mid-range,24000
+New York,9,peak,mid-range,67500
+Kyoto,7,shoulder,luxury,42000
+London,10,off-peak,mid-range,40000
+London,4,off-peak,budget,9600
+Mumbai,7,shoulder,budget,8400
+Tokyo,5,off-peak,mid-range,16000
+Tokyo,3,shoulder,luxury,36000
+Kyoto,6,peak,mid-range,18000
+Mumbai,9,shoulder,luxury,54000
+Kyoto,2,peak,luxury,18000
+Paris,2,shoulder,mid-range,8000
+Mumbai,9,off-peak,luxury,43200
+Tokyo,7,peak,budget,25200
+Dubai,1,off-peak,luxury,4800
+Tokyo,10,shoulder,luxury,120000
+Paris,1,peak,luxury,18000
+Bali,7,peak,luxury,63000
+Rome,4,peak,budget,7200
+New York,6,shoulder,luxury,90000
+London,3,peak,budget,13500
+Rome,5,peak,mid-range,15000
+Dubai,8,off-peak,luxury,38400
+Tokyo,2,shoulder,budget,4800
+Singapore,10,shoulder,luxury,60000
+New York,4,shoulder,mid-range,20000
+Dubai,8,shoulder,mid-range,16000
+Bali,10,off-peak,mid-range,16000
+London,2,peak,luxury,45000
+Tokyo,7,off-peak,budget,13440
+Tokyo,9,peak,mid-range,54000
+Bali,10,peak,luxury,90000
+Bali,10,peak,luxury,90000
+Dubai,7,peak,budget,12600
+Bali,4,peak,budget,7200
+Dubai,4,off-peak,luxury,19200
+New York,2,shoulder,mid-range,10000
+Rome,8,peak,luxury,72000
+Dubai,1,peak,luxury,9000
+London,1,shoulder,budget,3000
+Kyoto,9,peak,mid-range,27000
+New York,3,off-peak,luxury,36000
+Tokyo,7,shoulder,budget,16800
+Kyoto,9,off-peak,budget,8640
+Dubai,5,peak,mid-range,15000
+Paris,5,peak,mid-range,30000
+Rome,6,off-peak,mid-range,9600
+Mumbai,7,shoulder,luxury,42000
+Paris,9,peak,budget,32400
+Kyoto,7,peak,mid-range,21000
+Paris,3,off-peak,budget,5760
+Paris,1,off-peak,luxury,9600
+London,3,shoulder,mid-range,15000
+Rome,10,peak,budget,18000
+New York,1,shoulder,luxury,15000
+Tokyo,10,off-peak,luxury,96000
+New York,7,off-peak,luxury,84000
+London,6,off-peak,budget,14400
+Dubai,5,off-peak,luxury,24000
+Dubai,4,off-peak,mid-range,6400
+Tokyo,7,shoulder,budget,16800
+London,4,shoulder,luxury,60000
+Kyoto,2,peak,mid-range,6000
+Tokyo,2,shoulder,mid-range,8000
+New York,7,shoulder,budget,21000
+Dubai,6,off-peak,budget,5760
+London,3,peak,mid-range,22500
+Bali,8,peak,luxury,72000
+New York,4,off-peak,budget,9600
+Rome,5,shoulder,luxury,30000
+Dubai,8,off-peak,budget,7680
+Tokyo,1,shoulder,luxury,12000
+Rome,9,off-peak,budget,8640
+New York,10,peak,mid-range,75000
+Dubai,6,shoulder,budget,7200
+Kyoto,6,off-peak,budget,5760
+Rome,10,off-peak,budget,9600
+Rome,6,off-peak,budget,5760
+Paris,7,shoulder,budget,16800
+Rome,7,peak,mid-range,21000
+New York,9,shoulder,luxury,135000
+Mumbai,9,off-peak,mid-range,14400
+Rome,1,shoulder,mid-range,2000
+Dubai,9,peak,mid-range,27000
+Dubai,10,peak,mid-range,30000
+Tokyo,7,shoulder,luxury,84000
+Kyoto,1,off-peak,luxury,4800
+Mumbai,5,shoulder,budget,6000
+Mumbai,9,off-peak,budget,8640
+Paris,10,shoulder,luxury,120000
+Mumbai,4,off-peak,luxury,19200
+Dubai,10,peak,mid-range,30000
+Tokyo,8,off-peak,mid-range,25600
+Singapore,8,off-peak,luxury,38400
+Tokyo,8,off-peak,luxury,76800
+Singapore,1,off-peak,budget,960
+Bali,1,off-peak,luxury,4800
+Bali,10,off-peak,luxury,48000
+Singapore,1,peak,luxury,9000
+Bali,3,peak,luxury,27000
+New York,10,off-peak,mid-range,40000
+Tokyo,2,peak,luxury,36000
+London,3,peak,mid-range,22500
+Mumbai,7,shoulder,luxury,42000
+New York,6,shoulder,luxury,90000
+Paris,5,shoulder,mid-range,20000
+New York,9,off-peak,budget,21600
+London,2,peak,mid-range,15000
+Paris,3,shoulder,mid-range,12000
+Bali,9,shoulder,mid-range,18000
+Dubai,3,peak,mid-range,9000
+London,4,shoulder,luxury,60000
+New York,9,peak,budget,40500
+Tokyo,3,peak,budget,10800
+Singapore,8,off-peak,luxury,38400
+Rome,3,shoulder,budget,3600
+Tokyo,4,off-peak,mid-range,12800
+Rome,3,shoulder,luxury,18000
+Rome,9,off-peak,luxury,43200
+Paris,2,shoulder,luxury,24000
+New York,7,peak,luxury,157500
+Rome,9,shoulder,budget,10800
+Dubai,10,peak,budget,18000
+Tokyo,6,peak,budget,21600
+Bali,1,peak,luxury,9000
+Bali,10,shoulder,luxury,60000
+Dubai,4,off-peak,budget,3840
+Singapore,4,shoulder,mid-range,8000
+London,4,peak,budget,18000
+Tokyo,7,peak,budget,25200
+Rome,6,peak,luxury,54000
+New York,10,peak,mid-range,75000
+Kyoto,8,peak,budget,14400
+Singapore,3,shoulder,mid-range,6000
+New York,7,off-peak,luxury,84000
+Singapore,6,off-peak,mid-range,9600
+Tokyo,3,off-peak,budget,5760
+New York,2,off-peak,mid-range,8000
+New York,10,shoulder,mid-range,50000
+Singapore,9,off-peak,budget,8640
+London,2,peak,budget,9000
+Bali,10,peak,budget,18000
+Paris,5,peak,budget,18000
+Paris,4,shoulder,budget,9600
+New York,3,off-peak,luxury,36000
+Rome,6,off-peak,luxury,28800
+New York,1,peak,mid-range,7500
+Paris,7,peak,luxury,126000
+Bali,3,off-peak,budget,2880
+Dubai,5,peak,luxury,45000
+Singapore,8,shoulder,luxury,48000
+London,10,shoulder,luxury,150000
+Kyoto,6,peak,luxury,54000
+London,6,off-peak,budget,14400
+Bali,7,off-peak,mid-range,11200
+Mumbai,10,shoulder,mid-range,20000
+Kyoto,8,off-peak,budget,7680
+Kyoto,1,off-peak,mid-range,1600
+Kyoto,10,peak,mid-range,30000
+Singapore,2,shoulder,mid-range,4000
+Rome,1,peak,budget,1800
+Paris,6,peak,mid-range,36000
+Bali,5,shoulder,luxury,30000
+Mumbai,2,shoulder,luxury,12000
+Paris,5,shoulder,luxury,60000
+Rome,9,peak,mid-range,27000
+Tokyo,7,shoulder,mid-range,28000
+Paris,3,peak,budget,10800
+New York,10,peak,luxury,225000
+Rome,9,shoulder,mid-range,18000
+Bali,10,peak,budget,18000
+Singapore,7,off-peak,luxury,33600
+Dubai,4,peak,luxury,36000
+Singapore,5,shoulder,budget,6000
+Kyoto,9,shoulder,luxury,54000
+Tokyo,4,off-peak,mid-range,12800
+Dubai,1,shoulder,budget,1200
+New York,8,off-peak,mid-range,32000
+New York,6,peak,budget,27000
+Tokyo,3,peak,luxury,54000
+London,5,off-peak,budget,12000
+New York,8,shoulder,budget,24000
+Kyoto,4,off-peak,budget,3840
+Rome,5,shoulder,mid-range,10000
+Rome,4,off-peak,luxury,19200
+Paris,8,peak,mid-range,48000
+Dubai,3,peak,luxury,27000
+Paris,3,peak,budget,10800
+Kyoto,8,off-peak,budget,7680
+London,7,off-peak,luxury,84000
+Dubai,5,off-peak,mid-range,8000
+Dubai,6,peak,budget,10800
+Dubai,10,off-peak,budget,9600
+Rome,6,shoulder,mid-range,12000
+Tokyo,9,off-peak,budget,17280
+Tokyo,4,peak,budget,14400
+Tokyo,10,shoulder,luxury,120000
+Singapore,1,peak,mid-range,3000
+Paris,10,off-peak,mid-range,32000
+Paris,6,off-peak,luxury,57600
+Kyoto,1,peak,budget,1800
+Paris,10,shoulder,luxury,120000
+London,9,peak,budget,40500
+Rome,2,peak,budget,3600
+Tokyo,7,peak,luxury,126000
+Bali,7,peak,budget,12600
+Kyoto,2,off-peak,mid-range,3200
+New York,2,off-peak,mid-range,8000
+London,5,shoulder,mid-range,25000
+Tokyo,9,peak,luxury,162000
+Dubai,9,shoulder,luxury,54000
+London,3,peak,luxury,67500
+Tokyo,2,peak,mid-range,12000
+Tokyo,3,off-peak,mid-range,9600
+Rome,8,shoulder,mid-range,16000
+Paris,1,shoulder,luxury,12000
+London,7,peak,budget,31500
+London,10,peak,budget,45000
+London,2,peak,mid-range,15000
+Kyoto,4,shoulder,budget,4800
+Bali,2,off-peak,luxury,9600
+Tokyo,6,peak,luxury,108000
+Paris,8,shoulder,budget,19200
+Paris,8,off-peak,budget,15360
+Bali,7,peak,luxury,63000
+Tokyo,6,peak,mid-range,36000
+Mumbai,2,off-peak,mid-range,3200
+New York,8,off-peak,budget,19200
+Dubai,5,peak,budget,9000
+Tokyo,1,peak,luxury,18000
+Singapore,9,off-peak,mid-range,14400
+Tokyo,9,off-peak,luxury,86400
+Tokyo,3,peak,mid-range,18000
+Bali,5,off-peak,mid-range,8000
+Mumbai,3,shoulder,luxury,18000
+New York,3,off-peak,mid-range,12000
+Kyoto,7,shoulder,luxury,42000
+New York,8,shoulder,mid-range,40000
+Kyoto,6,peak,mid-range,18000
+Bali,2,off-peak,budget,1920
+New York,7,peak,luxury,157500
+Bali,9,peak,luxury,81000
+Rome,3,shoulder,luxury,18000
+Singapore,3,off-peak,budget,2880
+Bali,3,off-peak,luxury,14400
+Kyoto,6,off-peak,budget,5760
+Rome,7,shoulder,luxury,42000
+Tokyo,8,shoulder,luxury,96000
+Bali,7,off-peak,mid-range,11200
+Mumbai,3,shoulder,mid-range,6000
+London,8,peak,budget,36000
+London,10,shoulder,luxury,150000
+Tokyo,8,peak,budget,28800
+London,4,off-peak,mid-range,16000
+Bali,9,off-peak,luxury,43200
+Singapore,5,shoulder,luxury,30000
+Bali,9,peak,mid-range,27000
+Bali,1,shoulder,mid-range,2000
+Dubai,1,peak,budget,1800
+Singapore,5,peak,mid-range,15000
+London,2,peak,budget,9000
+Bali,7,off-peak,luxury,33600
+Mumbai,9,peak,luxury,81000
+Paris,10,off-peak,mid-range,32000
+Mumbai,2,shoulder,budget,2400
+Rome,5,peak,budget,9000
+Kyoto,1,off-peak,mid-range,1600
+Singapore,5,shoulder,luxury,30000
+Singapore,5,peak,mid-range,15000
+Bali,1,shoulder,luxury,6000
+Kyoto,9,shoulder,mid-range,18000
+New York,6,off-peak,luxury,72000
+Bali,10,off-peak,luxury,48000
+Mumbai,9,peak,budget,16200
+Tokyo,1,off-peak,luxury,9600
+Dubai,1,peak,luxury,9000
+Mumbai,6,shoulder,luxury,36000
+New York,4,off-peak,budget,9600
+Singapore,8,shoulder,mid-range,16000
+Mumbai,6,peak,mid-range,18000
+Rome,2,off-peak,mid-range,3200
+Kyoto,4,peak,luxury,36000
+New York,9,peak,mid-range,67500
+Paris,2,off-peak,luxury,19200
+Mumbai,7,off-peak,luxury,33600
+Mumbai,7,peak,mid-range,21000
+Bali,4,shoulder,budget,4800
+Tokyo,1,off-peak,mid-range,3200
+Kyoto,4,off-peak,luxury,19200
+Singapore,1,peak,luxury,9000
+Paris,2,off-peak,mid-range,6400
+Tokyo,3,off-peak,mid-range,9600
+Tokyo,2,shoulder,mid-range,8000
+Paris,6,peak,mid-range,36000
+Kyoto,10,shoulder,budget,12000
+Rome,4,shoulder,budget,4800
+New York,2,off-peak,budget,4800
+New York,10,off-peak,budget,24000
+Kyoto,6,peak,budget,10800
+Rome,9,shoulder,mid-range,18000
+New York,9,peak,luxury,202500
+Paris,9,off-peak,budget,17280
+Tokyo,3,shoulder,budget,7200
+Tokyo,4,off-peak,budget,7680
+Dubai,6,off-peak,luxury,28800
+Dubai,8,peak,mid-range,24000
+Dubai,2,peak,luxury,18000
+Singapore,6,peak,mid-range,18000
+Mumbai,8,off-peak,mid-range,12800
+Kyoto,7,peak,luxury,63000
+Dubai,1,shoulder,mid-range,2000
+Singapore,2,peak,mid-range,6000
+Singapore,6,off-peak,mid-range,9600
+Paris,9,off-peak,luxury,86400
+Mumbai,6,off-peak,luxury,28800
+Tokyo,10,peak,mid-range,60000
+London,9,peak,budget,40500
+Singapore,8,shoulder,luxury,48000
+London,2,shoulder,luxury,30000
+Rome,8,peak,luxury,72000
+Singapore,3,shoulder,budget,3600
+Dubai,8,shoulder,luxury,48000
+Bali,2,off-peak,luxury,9600
+London,6,shoulder,budget,18000
+Tokyo,6,peak,mid-range,36000
+Tokyo,5,off-peak,luxury,48000
+Paris,2,shoulder,luxury,24000
+Paris,2,shoulder,mid-range,8000
+Bali,6,off-peak,budget,5760
+Tokyo,2,peak,mid-range,12000
+Kyoto,2,peak,luxury,18000
+New York,4,off-peak,budget,9600
+London,8,peak,luxury,180000
+Tokyo,8,peak,mid-range,48000
+Mumbai,4,shoulder,mid-range,8000
+Tokyo,10,shoulder,mid-range,40000
+New York,3,off-peak,budget,7200
+Paris,9,shoulder,luxury,108000
+Bali,7,peak,luxury,63000
+Paris,3,shoulder,luxury,36000
+Mumbai,8,shoulder,mid-range,16000
+Rome,3,off-peak,mid-range,4800
+Mumbai,3,peak,mid-range,9000
+Mumbai,2,shoulder,budget,2400
+Mumbai,4,shoulder,budget,4800
+London,6,shoulder,luxury,90000
+Bali,4,shoulder,budget,4800
+Rome,3,peak,budget,5400
+New York,10,off-peak,luxury,120000
+Rome,5,peak,mid-range,15000
+Singapore,7,shoulder,mid-range,14000
+Dubai,1,off-peak,luxury,4800
+Bali,8,peak,luxury,72000
+Dubai,1,shoulder,budget,1200
+New York,7,peak,budget,31500
+Rome,7,peak,luxury,63000
+New York,8,peak,budget,36000
+Dubai,5,shoulder,luxury,30000
+Mumbai,4,off-peak,budget,3840
+Tokyo,10,shoulder,budget,24000
+Tokyo,10,shoulder,luxury,120000
+Bali,7,off-peak,luxury,33600
+Singapore,4,off-peak,budget,3840
+Mumbai,8,off-peak,mid-range,12800
+Mumbai,1,peak,mid-range,3000
+Bali,7,off-peak,budget,6720
+Mumbai,10,off-peak,luxury,48000
+New York,3,shoulder,budget,9000
+Paris,4,off-peak,budget,7680
+Paris,5,off-peak,budget,9600
+Rome,10,shoulder,budget,12000
+Rome,4,off-peak,budget,3840
+New York,7,off-peak,luxury,84000
+London,7,peak,budget,31500
+Rome,6,peak,budget,10800
+Kyoto,10,peak,budget,18000
+Rome,4,off-peak,budget,3840
+New York,4,off-peak,luxury,48000
+Singapore,4,peak,budget,7200
+London,8,off-peak,budget,19200
+Bali,5,shoulder,budget,6000
+Bali,8,shoulder,mid-range,16000
+Kyoto,7,shoulder,budget,8400
+Paris,1,shoulder,budget,2400
+Paris,8,shoulder,luxury,96000
+Kyoto,4,off-peak,luxury,19200
+Dubai,10,shoulder,mid-range,20000
+Bali,8,shoulder,budget,9600
+Mumbai,8,peak,mid-range,24000
+Bali,1,peak,luxury,9000
+Tokyo,8,shoulder,budget,19200
+Tokyo,2,shoulder,budget,4800
+New York,8,off-peak,budget,19200
+Paris,2,peak,mid-range,12000
+New York,7,off-peak,luxury,84000
+Kyoto,1,off-peak,luxury,4800
+Mumbai,9,peak,mid-range,27000
+Mumbai,2,off-peak,luxury,9600
+Bali,3,shoulder,budget,3600
+London,2,off-peak,budget,4800
+Tokyo,2,shoulder,mid-range,8000
+Singapore,10,shoulder,luxury,60000
+Paris,6,peak,mid-range,36000
+Mumbai,9,off-peak,luxury,43200
+Rome,3,off-peak,luxury,14400
+Paris,4,shoulder,luxury,48000
+Dubai,8,off-peak,luxury,38400
+Tokyo,7,off-peak,mid-range,22400
+Singapore,7,shoulder,luxury,42000
+Mumbai,10,shoulder,mid-range,20000
+Kyoto,7,shoulder,budget,8400
+Singapore,3,shoulder,budget,3600
+Paris,10,shoulder,mid-range,40000
+Kyoto,9,peak,budget,16200
+Kyoto,6,shoulder,budget,7200
+London,3,shoulder,luxury,45000
+London,1,shoulder,budget,3000
+Mumbai,9,off-peak,mid-range,14400
+New York,9,off-peak,luxury,108000
+Mumbai,4,shoulder,budget,4800
+Dubai,5,shoulder,budget,6000
+Tokyo,5,off-peak,luxury,48000
+Tokyo,2,peak,budget,7200
+Kyoto,4,peak,luxury,36000
+Tokyo,3,peak,budget,10800
+Singapore,8,off-peak,luxury,38400
+Dubai,8,peak,budget,14400
+Singapore,2,off-peak,mid-range,3200
+Rome,3,off-peak,budget,2880
+Tokyo,6,shoulder,budget,14400
+Tokyo,3,off-peak,mid-range,9600
+Mumbai,10,peak,budget,18000
+London,5,peak,budget,22500
+Dubai,1,off-peak,budget,960
+London,5,peak,budget,22500
+Kyoto,10,peak,mid-range,30000
+Paris,4,shoulder,budget,9600
+Bali,2,shoulder,mid-range,4000
+New York,9,shoulder,luxury,135000
+Paris,5,off-peak,mid-range,16000
+Singapore,4,shoulder,budget,4800
+Kyoto,10,shoulder,budget,12000
+New York,1,off-peak,luxury,12000
+Kyoto,6,shoulder,budget,7200
+New York,5,shoulder,budget,15000
+Singapore,4,peak,luxury,36000
+Kyoto,6,off-peak,luxury,28800
+London,4,off-peak,luxury,48000
+Bali,2,peak,luxury,18000
+Mumbai,7,shoulder,budget,8400
+Tokyo,6,off-peak,budget,11520
+New York,3,peak,mid-range,22500
+Bali,1,off-peak,budget,960
+Mumbai,2,shoulder,luxury,12000
+New York,9,off-peak,mid-range,36000
+Tokyo,5,peak,budget,18000
+Bali,4,off-peak,budget,3840
+London,8,off-peak,mid-range,32000
+Paris,9,off-peak,budget,17280
+Mumbai,8,off-peak,budget,7680
+Bali,9,peak,mid-range,27000
+Tokyo,4,shoulder,luxury,48000
+Kyoto,2,off-peak,luxury,9600
+Bali,6,off-peak,mid-range,9600
+Mumbai,8,off-peak,luxury,38400
+Singapore,9,off-peak,budget,8640
+Mumbai,5,peak,luxury,45000
+Singapore,3,shoulder,mid-range,6000
+Kyoto,2,peak,mid-range,6000
+Rome,3,peak,luxury,27000
+Bali,10,shoulder,mid-range,20000
+London,5,off-peak,mid-range,20000
+Tokyo,4,peak,mid-range,24000
+Kyoto,7,shoulder,mid-range,14000
+Mumbai,2,peak,luxury,18000
+Kyoto,6,peak,luxury,54000
+New York,5,off-peak,mid-range,20000
+New York,10,shoulder,luxury,150000
+Paris,3,off-peak,budget,5760
+Bali,3,off-peak,budget,2880
+New York,5,off-peak,budget,12000
+Kyoto,9,peak,mid-range,27000
+Rome,4,shoulder,luxury,24000
+Mumbai,8,peak,budget,14400
+Mumbai,4,shoulder,luxury,24000
+Kyoto,9,shoulder,budget,10800
+Singapore,7,peak,budget,12600
+Kyoto,4,shoulder,budget,4800
+Dubai,7,peak,luxury,63000
+Tokyo,5,off-peak,budget,9600
+London,3,peak,mid-range,22500
+London,10,peak,budget,45000
+Paris,7,peak,budget,25200
+Rome,9,shoulder,budget,10800
+Singapore,5,shoulder,luxury,30000
+Mumbai,1,peak,luxury,9000
+Paris,2,off-peak,budget,3840
+Singapore,2,off-peak,budget,1920
+Singapore,9,shoulder,budget,10800
+New York,4,peak,luxury,90000
+Mumbai,9,shoulder,budget,10800
+New York,9,shoulder,budget,27000
+Tokyo,1,peak,budget,3600
+Rome,6,off-peak,budget,5760
+Rome,7,off-peak,budget,6720
+Singapore,2,off-peak,budget,1920
+Rome,7,off-peak,luxury,33600
+Mumbai,2,shoulder,mid-range,4000
+Dubai,7,off-peak,mid-range,11200
+Mumbai,2,peak,budget,3600
+New York,4,off-peak,budget,9600
+Paris,5,shoulder,luxury,60000
+Bali,7,peak,luxury,63000
+Kyoto,1,peak,budget,1800
+Dubai,7,off-peak,budget,6720
+London,2,shoulder,budget,6000
+New York,10,shoulder,budget,30000
+Bali,10,shoulder,luxury,60000
+London,3,off-peak,luxury,36000
+Dubai,6,peak,mid-range,18000
+Singapore,3,off-peak,luxury,14400
+London,1,shoulder,mid-range,5000
+Kyoto,8,shoulder,luxury,48000
+Bali,5,shoulder,luxury,30000
+Dubai,4,shoulder,budget,4800
+Singapore,10,shoulder,luxury,60000
+Mumbai,6,shoulder,mid-range,12000
+Dubai,10,off-peak,mid-range,16000
+Singapore,2,peak,luxury,18000
+Mumbai,8,off-peak,luxury,38400
+London,5,shoulder,luxury,75000
+Kyoto,4,peak,budget,7200
+New York,8,off-peak,budget,19200
+Bali,7,shoulder,luxury,42000
+New York,4,off-peak,luxury,48000
+Kyoto,9,shoulder,budget,10800
+Mumbai,2,off-peak,mid-range,3200
+New York,1,shoulder,mid-range,5000
+New York,4,off-peak,mid-range,16000
+Dubai,9,peak,luxury,81000
+Mumbai,10,shoulder,luxury,60000
+Paris,1,peak,mid-range,6000
+Singapore,5,shoulder,mid-range,10000
+Tokyo,9,shoulder,mid-range,36000
+London,10,peak,luxury,225000
+Bali,1,shoulder,luxury,6000
+Singapore,1,peak,luxury,9000
+Kyoto,5,shoulder,luxury,30000
+Bali,6,shoulder,budget,7200
+Dubai,7,shoulder,luxury,42000
+Singapore,3,off-peak,mid-range,4800
+Singapore,4,shoulder,mid-range,8000
+New York,4,peak,budget,18000
+Kyoto,4,off-peak,luxury,19200
+Kyoto,3,off-peak,luxury,14400
+Bali,6,off-peak,mid-range,9600
+Paris,7,shoulder,luxury,84000
+Mumbai,4,shoulder,luxury,24000
+Paris,4,off-peak,luxury,38400
+Rome,4,shoulder,luxury,24000
+Tokyo,5,peak,mid-range,30000
+Dubai,3,peak,luxury,27000
+Paris,9,shoulder,luxury,108000
+Tokyo,1,peak,mid-range,6000
+Tokyo,2,off-peak,luxury,19200
+Kyoto,6,shoulder,budget,7200
+Dubai,4,shoulder,budget,4800
+Tokyo,6,off-peak,mid-range,19200
+London,3,peak,mid-range,22500
+Bali,5,shoulder,luxury,30000
+Kyoto,5,peak,luxury,45000
+Kyoto,5,peak,luxury,45000
+Kyoto,9,off-peak,mid-range,14400
+Rome,10,off-peak,luxury,48000
+Mumbai,5,peak,budget,9000
+Kyoto,10,off-peak,luxury,48000
+Rome,5,shoulder,luxury,30000
+Mumbai,5,off-peak,mid-range,8000
+Singapore,8,shoulder,luxury,48000
+New York,2,peak,luxury,45000
+London,4,peak,budget,18000
+Kyoto,8,shoulder,budget,9600
+Paris,8,peak,mid-range,48000
+Kyoto,10,peak,luxury,90000
+Kyoto,8,off-peak,budget,7680
+Kyoto,6,shoulder,mid-range,12000
+London,8,shoulder,mid-range,40000
+Mumbai,7,off-peak,luxury,33600
+Dubai,8,shoulder,mid-range,16000
+Mumbai,3,off-peak,budget,2880
+Paris,7,shoulder,budget,16800
+Rome,5,shoulder,luxury,30000
+Paris,10,shoulder,luxury,120000
+Rome,4,peak,luxury,36000
+Rome,5,peak,budget,9000
+Bali,7,peak,mid-range,21000
+Kyoto,2,peak,budget,3600
+Bali,9,off-peak,budget,8640
+New York,4,shoulder,budget,12000
+Kyoto,4,shoulder,mid-range,8000
+Paris,7,off-peak,budget,13440
+Tokyo,2,peak,luxury,36000
+Tokyo,4,off-peak,luxury,38400
+London,3,shoulder,mid-range,15000
+London,9,shoulder,mid-range,45000
+Rome,1,off-peak,mid-range,1600
+London,8,peak,mid-range,60000
+Dubai,1,off-peak,budget,960
+Mumbai,10,shoulder,budget,12000
+Paris,4,peak,mid-range,24000
+Tokyo,8,shoulder,luxury,96000
+Mumbai,2,shoulder,mid-range,4000
+Bali,2,peak,budget,3600
+London,8,peak,budget,36000
+Dubai,5,shoulder,luxury,30000
+Tokyo,6,off-peak,luxury,57600
+Kyoto,9,shoulder,mid-range,18000
+Kyoto,7,off-peak,luxury,33600
+Paris,5,peak,mid-range,30000
+Singapore,8,shoulder,budget,9600
+Mumbai,2,peak,budget,3600
+London,4,peak,budget,18000
+Bali,9,shoulder,budget,10800
+Bali,4,shoulder,luxury,24000
+New York,8,shoulder,mid-range,40000
+London,5,off-peak,mid-range,20000
+Dubai,2,shoulder,budget,2400
+Rome,7,off-peak,budget,6720
+Kyoto,10,off-peak,budget,9600
+Rome,1,shoulder,luxury,6000
+Tokyo,7,peak,mid-range,42000
+Rome,5,shoulder,mid-range,10000
+Mumbai,5,shoulder,mid-range,10000
+Mumbai,8,peak,luxury,72000
+Kyoto,8,peak,luxury,72000
+Bali,5,peak,mid-range,15000
+Tokyo,9,off-peak,mid-range,28800
+Dubai,6,peak,mid-range,18000
+New York,8,peak,budget,36000
+New York,4,shoulder,mid-range,20000
+New York,6,shoulder,luxury,90000
+Dubai,1,peak,luxury,9000
+Rome,6,peak,budget,10800
+Paris,9,off-peak,budget,17280
+New York,9,peak,luxury,202500
+New York,4,off-peak,luxury,48000
+Mumbai,8,off-peak,budget,7680
+New York,2,shoulder,mid-range,10000
+New York,4,shoulder,luxury,60000
+New York,9,peak,mid-range,67500
+Paris,5,off-peak,mid-range,16000
+Paris,10,shoulder,luxury,120000
+Paris,4,peak,luxury,72000
+Rome,10,off-peak,luxury,48000
+Kyoto,3,off-peak,mid-range,4800
+Kyoto,5,off-peak,budget,4800
+Paris,3,off-peak,luxury,28800
+Bali,10,shoulder,luxury,60000
+Bali,7,peak,luxury,63000
+London,10,off-peak,luxury,120000
+Dubai,10,peak,budget,18000
+Rome,1,peak,budget,1800
+Kyoto,8,shoulder,luxury,48000
+Tokyo,6,peak,luxury,108000
+London,3,peak,mid-range,22500
+Paris,7,off-peak,mid-range,22400
+Rome,1,peak,luxury,9000
+Rome,8,shoulder,luxury,48000
+Bali,7,off-peak,budget,6720
+Dubai,5,off-peak,budget,4800
+London,10,peak,mid-range,75000
+Bali,7,off-peak,luxury,33600
+London,1,off-peak,luxury,12000
+Rome,9,peak,luxury,81000
+Tokyo,6,peak,budget,21600
+Bali,1,off-peak,luxury,4800
+New York,7,off-peak,luxury,84000
+London,8,shoulder,luxury,120000
+Tokyo,3,shoulder,luxury,36000
+Singapore,9,peak,mid-range,27000
+Mumbai,3,shoulder,budget,3600
+Rome,7,shoulder,mid-range,14000
+New York,2,shoulder,mid-range,10000
+New York,10,shoulder,luxury,150000
+Paris,7,off-peak,budget,13440
+New York,4,off-peak,budget,9600
+London,2,peak,luxury,45000
+Dubai,5,peak,budget,9000
+Bali,2,peak,luxury,18000
+Rome,7,shoulder,budget,8400
+Singapore,7,peak,luxury,63000
+Mumbai,4,shoulder,budget,4800
+Singapore,4,peak,mid-range,12000
+Rome,4,shoulder,luxury,24000
+Kyoto,10,off-peak,luxury,48000
+Singapore,2,off-peak,budget,1920
+Rome,9,off-peak,budget,8640
+Rome,10,peak,luxury,90000
+Singapore,1,peak,luxury,9000
+New York,7,peak,luxury,157500
+New York,4,shoulder,budget,12000
+Singapore,1,shoulder,luxury,6000
+Bali,9,off-peak,luxury,43200
+Mumbai,6,shoulder,budget,7200
+Paris,1,off-peak,mid-range,3200
+Dubai,4,peak,luxury,36000
+Singapore,7,off-peak,budget,6720
+Kyoto,9,peak,luxury,81000
+Mumbai,6,shoulder,budget,7200
+Bali,4,shoulder,mid-range,8000
+Mumbai,4,off-peak,mid-range,6400
+New York,9,shoulder,mid-range,45000
+Tokyo,1,shoulder,luxury,12000
+Dubai,10,peak,budget,18000
+Paris,9,peak,mid-range,54000
+Bali,5,off-peak,mid-range,8000
+Dubai,10,off-peak,mid-range,16000
+Mumbai,7,peak,mid-range,21000
+Dubai,9,peak,luxury,81000
+Paris,6,peak,luxury,108000
+Bali,10,off-peak,budget,9600
+Singapore,4,peak,budget,7200
+Mumbai,10,shoulder,mid-range,20000
+New York,5,peak,budget,22500
+Mumbai,5,peak,mid-range,15000
+New York,1,shoulder,luxury,15000
+Tokyo,5,off-peak,budget,9600
+Bali,3,shoulder,mid-range,6000
+Paris,4,peak,luxury,72000
+Dubai,5,shoulder,luxury,30000
+Bali,8,peak,mid-range,24000
+Tokyo,8,shoulder,budget,19200
+Bali,10,peak,budget,18000
+Tokyo,2,peak,luxury,36000
+Kyoto,4,off-peak,budget,3840
+Paris,2,shoulder,mid-range,8000
+Rome,6,peak,luxury,54000
+New York,1,off-peak,budget,2400
+London,2,shoulder,mid-range,10000
+Bali,10,peak,luxury,90000
+Bali,5,peak,luxury,45000
+Kyoto,1,shoulder,luxury,6000
+Kyoto,10,off-peak,mid-range,16000
+Paris,3,off-peak,luxury,28800
+Rome,9,shoulder,mid-range,18000
+Rome,9,off-peak,budget,8640
+Tokyo,4,off-peak,mid-range,12800
+Rome,3,peak,budget,5400
+Mumbai,7,peak,luxury,63000
+Singapore,3,off-peak,mid-range,4800
+Rome,9,peak,mid-range,27000
+Kyoto,7,peak,budget,12600
+Bali,8,peak,budget,14400
+New York,6,off-peak,mid-range,24000
+Kyoto,1,off-peak,luxury,4800
+Bali,10,peak,luxury,90000
+Tokyo,8,off-peak,budget,15360
+Bali,10,peak,mid-range,30000
+Tokyo,2,shoulder,budget,4800
+Bali,8,off-peak,luxury,38400
+Singapore,7,peak,luxury,63000
+New York,10,off-peak,budget,24000
+Rome,4,peak,mid-range,12000
+Rome,10,off-peak,budget,9600
+Rome,6,off-peak,luxury,28800
+Dubai,9,peak,luxury,81000
+Bali,4,peak,budget,7200
+New York,6,peak,budget,27000
+New York,1,peak,budget,4500
+Bali,8,peak,mid-range,24000
+Singapore,4,peak,luxury,36000
+Dubai,7,peak,mid-range,21000
+Rome,7,off-peak,budget,6720
+Rome,3,off-peak,luxury,14400
+Mumbai,1,shoulder,luxury,6000
+Kyoto,4,shoulder,luxury,24000
+Rome,9,shoulder,budget,10800
+Mumbai,3,peak,mid-range,9000
+Mumbai,9,shoulder,luxury,54000
+Paris,4,off-peak,mid-range,12800
+Dubai,9,shoulder,mid-range,18000
+Kyoto,7,shoulder,luxury,42000
+Mumbai,8,peak,budget,14400
+Mumbai,6,off-peak,mid-range,9600
+Rome,4,off-peak,mid-range,6400
+Rome,8,peak,mid-range,24000
+Tokyo,10,peak,mid-range,60000
+Dubai,10,off-peak,mid-range,16000
+Mumbai,6,shoulder,budget,7200
+Paris,3,shoulder,budget,7200
+Mumbai,3,peak,mid-range,9000
+Bali,3,peak,luxury,27000
+Tokyo,5,off-peak,luxury,48000
+Rome,4,shoulder,budget,4800
+Paris,7,shoulder,budget,16800
+Paris,8,shoulder,luxury,96000
+Rome,4,peak,mid-range,12000
+Mumbai,1,shoulder,budget,1200
+Tokyo,2,peak,budget,7200
+London,10,peak,budget,45000
+Kyoto,4,peak,mid-range,12000
+Tokyo,7,off-peak,luxury,67200
+Bali,7,shoulder,mid-range,14000
+Kyoto,6,peak,luxury,54000
+Tokyo,3,peak,luxury,54000
+Mumbai,1,shoulder,luxury,6000
+Dubai,5,peak,budget,9000
+Mumbai,9,peak,budget,16200
+Singapore,6,shoulder,luxury,36000
+Paris,8,off-peak,luxury,76800
+Singapore,8,shoulder,mid-range,16000
+Bali,7,peak,mid-range,21000
+Bali,2,peak,luxury,18000
+New York,10,shoulder,luxury,150000
+Bali,5,off-peak,mid-range,8000
+Bali,1,peak,luxury,9000
+Singapore,6,shoulder,budget,7200
+Tokyo,8,off-peak,mid-range,25600
+Tokyo,4,peak,mid-range,24000
+Paris,2,shoulder,budget,4800
+Bali,2,peak,luxury,18000
+Dubai,8,off-peak,luxury,38400
+Singapore,2,off-peak,budget,1920
+Mumbai,2,off-peak,budget,1920
+Paris,4,shoulder,mid-range,16000
+Singapore,5,peak,luxury,45000
+Tokyo,3,peak,mid-range,18000
+Kyoto,2,peak,luxury,18000
+Dubai,7,peak,budget,12600
+Dubai,7,peak,budget,12600
+Paris,4,peak,budget,14400
+London,6,off-peak,luxury,72000
+Bali,2,peak,budget,3600
+Mumbai,2,peak,luxury,18000
+New York,2,peak,mid-range,15000
+London,9,shoulder,budget,27000
+Bali,8,peak,luxury,72000
+New York,2,shoulder,luxury,30000
+Tokyo,10,off-peak,luxury,96000
+Paris,6,shoulder,mid-range,24000
+Dubai,7,peak,luxury,63000
+Rome,9,shoulder,mid-range,18000
+Kyoto,1,off-peak,luxury,4800
+Dubai,3,shoulder,mid-range,6000
+Singapore,2,peak,mid-range,6000
+New York,10,off-peak,luxury,120000
+Dubai,10,off-peak,mid-range,16000
+Tokyo,10,off-peak,mid-range,32000
+Bali,5,off-peak,luxury,24000
+Singapore,4,shoulder,mid-range,8000
+Paris,3,shoulder,budget,7200
+Tokyo,1,off-peak,budget,1920
+Kyoto,5,shoulder,mid-range,10000
+London,4,off-peak,budget,9600
+Paris,1,shoulder,luxury,12000
+Paris,3,off-peak,budget,5760
+Tokyo,6,shoulder,mid-range,24000
+Tokyo,8,peak,budget,28800
+Mumbai,7,peak,mid-range,21000
+Rome,7,peak,budget,12600
+London,10,off-peak,luxury,120000
+Dubai,4,shoulder,luxury,24000
+Dubai,2,shoulder,luxury,12000
+Rome,4,off-peak,luxury,19200
+New York,7,peak,mid-range,52500
+Dubai,2,peak,luxury,18000
+Mumbai,5,peak,budget,9000
+London,6,peak,luxury,135000
+Paris,3,peak,mid-range,18000
+Dubai,3,off-peak,luxury,14400
+Dubai,1,shoulder,mid-range,2000
+Rome,2,off-peak,mid-range,3200
+Mumbai,6,off-peak,luxury,28800
+Kyoto,6,peak,mid-range,18000
+Singapore,3,peak,luxury,27000
+London,8,peak,mid-range,60000
+Dubai,3,off-peak,mid-range,4800
+New York,4,shoulder,luxury,60000
+Kyoto,6,shoulder,luxury,36000
+Paris,4,off-peak,budget,7680
+Dubai,7,off-peak,luxury,33600
+Paris,4,shoulder,luxury,48000
+Tokyo,10,shoulder,budget,24000
+Tokyo,1,off-peak,budget,1920
+Mumbai,8,peak,mid-range,24000
+London,1,peak,budget,4500
+Kyoto,6,peak,mid-range,18000
+Kyoto,8,shoulder,luxury,48000
+Tokyo,8,off-peak,budget,15360
+Paris,10,off-peak,luxury,96000
+Dubai,2,off-peak,budget,1920
+Paris,1,off-peak,luxury,9600
+Mumbai,2,shoulder,luxury,12000
+London,3,shoulder,mid-range,15000
+Tokyo,2,off-peak,luxury,19200
+Bali,4,off-peak,budget,3840
+Mumbai,2,off-peak,mid-range,3200
+Mumbai,8,peak,budget,14400
+Rome,6,shoulder,budget,7200
+Tokyo,6,off-peak,luxury,57600
+Tokyo,5,off-peak,luxury,48000
+Dubai,9,off-peak,luxury,43200
+Rome,10,shoulder,mid-range,20000
+Paris,8,off-peak,mid-range,25600
+Rome,3,peak,budget,5400
+Mumbai,10,shoulder,mid-range,20000
+Kyoto,1,shoulder,budget,1200
+Mumbai,9,off-peak,luxury,43200
+Mumbai,4,peak,budget,7200
+Dubai,4,peak,budget,7200
+Paris,4,peak,mid-range,24000
+New York,6,shoulder,budget,18000
+Tokyo,10,peak,budget,36000
+New York,7,peak,budget,31500
+Rome,1,off-peak,mid-range,1600
+Bali,3,off-peak,luxury,14400
+New York,6,peak,luxury,135000
+Dubai,5,peak,mid-range,15000
+Kyoto,10,off-peak,luxury,48000
+Tokyo,1,shoulder,budget,2400
+Singapore,7,off-peak,mid-range,11200
+Singapore,10,shoulder,luxury,60000
+Mumbai,4,peak,budget,7200
+Paris,3,peak,luxury,54000
+Rome,8,off-peak,luxury,38400
+Mumbai,8,peak,budget,14400
+Kyoto,1,shoulder,luxury,6000
+Bali,2,off-peak,mid-range,3200
+Paris,9,off-peak,luxury,86400
+Dubai,2,off-peak,luxury,9600
+Singapore,5,off-peak,mid-range,8000
+Singapore,5,off-peak,mid-range,8000
+Paris,7,off-peak,budget,13440
+Paris,8,off-peak,mid-range,25600
+Paris,9,off-peak,luxury,86400
+Rome,4,off-peak,luxury,19200
+Singapore,7,peak,mid-range,21000
+Mumbai,2,shoulder,luxury,12000
+New York,10,peak,mid-range,75000
+Kyoto,1,peak,budget,1800
+Mumbai,2,peak,budget,3600
+Dubai,10,peak,mid-range,30000
+London,10,off-peak,mid-range,40000
+Tokyo,4,shoulder,mid-range,16000
+Tokyo,8,off-peak,budget,15360
+New York,3,shoulder,luxury,45000
+Bali,6,peak,luxury,54000
+Kyoto,3,shoulder,budget,3600
+Kyoto,6,peak,luxury,54000
+Mumbai,8,off-peak,luxury,38400
+New York,5,peak,budget,22500
+Bali,1,off-peak,luxury,4800
+New York,3,peak,budget,13500
+Kyoto,8,peak,luxury,72000
+Tokyo,9,peak,budget,32400
+Paris,7,peak,budget,25200
+Kyoto,8,peak,mid-range,24000
+New York,4,off-peak,mid-range,16000
+New York,1,peak,luxury,22500
+Tokyo,9,peak,budget,32400
+Kyoto,6,off-peak,mid-range,9600
+Mumbai,6,shoulder,budget,7200
+New York,1,off-peak,luxury,12000
+Paris,10,shoulder,mid-range,40000
+Singapore,8,off-peak,mid-range,12800
+Paris,8,peak,budget,28800
+Singapore,5,peak,luxury,45000
+Rome,8,shoulder,mid-range,16000
+Rome,6,shoulder,mid-range,12000
+Singapore,1,peak,budget,1800
+New York,1,off-peak,budget,2400
+New York,8,off-peak,mid-range,32000
+Bali,5,peak,luxury,45000
+Dubai,1,off-peak,luxury,4800
+London,2,shoulder,budget,6000
+New York,8,peak,mid-range,60000
+Dubai,5,shoulder,luxury,30000
+Singapore,6,off-peak,luxury,28800
+Singapore,4,shoulder,mid-range,8000
+Mumbai,3,off-peak,budget,2880
+Rome,4,peak,budget,7200
+Singapore,9,off-peak,luxury,43200
+Dubai,1,shoulder,budget,1200
+Mumbai,10,peak,luxury,90000
+Dubai,4,shoulder,luxury,24000
+Dubai,6,peak,budget,10800
+Rome,6,peak,luxury,54000
+Bali,4,off-peak,budget,3840
+Singapore,1,off-peak,mid-range,1600
+Mumbai,6,shoulder,mid-range,12000
+Kyoto,3,shoulder,budget,3600
+New York,4,peak,budget,18000
+Kyoto,9,shoulder,mid-range,18000
+Mumbai,6,shoulder,mid-range,12000
+London,1,peak,luxury,22500
+Mumbai,7,shoulder,mid-range,14000
+New York,6,off-peak,budget,14400
+Mumbai,9,shoulder,budget,10800
+Kyoto,6,peak,luxury,54000
+Kyoto,2,shoulder,budget,2400
+Singapore,8,shoulder,luxury,48000
+Paris,5,peak,mid-range,30000
+Kyoto,2,shoulder,budget,2400
+New York,1,peak,luxury,22500
+Dubai,2,off-peak,budget,1920
+Rome,2,shoulder,budget,2400
+Kyoto,4,off-peak,budget,3840
+Mumbai,9,shoulder,budget,10800
+Bali,9,off-peak,luxury,43200
+Rome,1,shoulder,mid-range,2000
+Bali,3,off-peak,luxury,14400
+Paris,8,peak,mid-range,48000
+Rome,5,off-peak,budget,4800
+Mumbai,5,peak,luxury,45000
+Kyoto,6,off-peak,budget,5760
+London,9,shoulder,luxury,135000
+Kyoto,6,peak,mid-range,18000
+Paris,4,peak,mid-range,24000
+Tokyo,4,off-peak,mid-range,12800
+New York,4,off-peak,luxury,48000
+Bali,9,off-peak,budget,8640
+Bali,6,shoulder,mid-range,12000
+Mumbai,9,peak,mid-range,27000
+New York,4,peak,budget,18000
+New York,10,peak,luxury,225000
+Dubai,1,peak,mid-range,3000
+Paris,7,peak,luxury,126000
+Paris,10,shoulder,luxury,120000
+Mumbai,8,shoulder,budget,9600
+Mumbai,2,peak,mid-range,6000
+Singapore,4,shoulder,budget,4800
+Rome,6,off-peak,mid-range,9600
+Dubai,4,off-peak,mid-range,6400
+Dubai,1,shoulder,budget,1200
+London,9,shoulder,mid-range,45000
+Paris,4,peak,budget,14400
+Kyoto,3,peak,mid-range,9000
+Mumbai,6,shoulder,mid-range,12000
+London,7,peak,budget,31500
+Paris,5,off-peak,luxury,48000
+Paris,1,peak,budget,3600
+London,1,off-peak,budget,2400
+Mumbai,9,peak,luxury,81000
+Mumbai,2,off-peak,mid-range,3200
+Paris,9,off-peak,budget,17280
+Kyoto,8,shoulder,mid-range,16000
+London,2,peak,budget,9000
+Dubai,8,peak,mid-range,24000
+Paris,5,shoulder,luxury,60000
+Kyoto,3,off-peak,luxury,14400
+London,4,peak,budget,18000
+Bali,2,peak,luxury,18000
+Tokyo,5,peak,mid-range,30000
+New York,1,off-peak,budget,2400
+Bali,6,off-peak,mid-range,9600
+Paris,2,off-peak,luxury,19200
+Kyoto,10,off-peak,luxury,48000
+Tokyo,3,off-peak,budget,5760
+Rome,5,shoulder,luxury,30000
+Tokyo,5,peak,budget,18000
+Singapore,3,peak,budget,5400
+Kyoto,10,peak,luxury,90000
+New York,4,peak,budget,18000
+London,4,off-peak,luxury,48000
+Dubai,4,off-peak,budget,3840
+Paris,8,off-peak,mid-range,25600
+Mumbai,5,peak,luxury,45000
+Bali,9,peak,budget,16200
+Singapore,8,off-peak,budget,7680
+London,8,shoulder,luxury,120000
+Mumbai,8,shoulder,luxury,48000
+London,6,peak,budget,27000
+New York,8,peak,mid-range,60000
+Paris,10,off-peak,mid-range,32000
+Tokyo,9,peak,luxury,162000
+London,3,off-peak,budget,7200
+Dubai,5,peak,luxury,45000
+Kyoto,5,shoulder,budget,6000
+London,8,shoulder,mid-range,40000
+Singapore,9,peak,mid-range,27000
+Paris,1,off-peak,budget,1920
+Mumbai,3,off-peak,mid-range,4800
+Tokyo,9,peak,budget,32400
+Bali,6,peak,budget,10800
+Paris,8,off-peak,mid-range,25600
+New York,1,off-peak,budget,2400
+Tokyo,6,off-peak,budget,11520
+Kyoto,6,off-peak,mid-range,9600
+Kyoto,8,shoulder,budget,9600
+Rome,8,shoulder,luxury,48000
+Paris,6,off-peak,mid-range,19200
+Tokyo,1,off-peak,luxury,9600
+Singapore,1,peak,mid-range,3000
+Rome,8,shoulder,budget,9600
+Kyoto,2,peak,luxury,18000
+Bali,5,shoulder,budget,6000
+Singapore,2,shoulder,luxury,12000
+Mumbai,9,shoulder,budget,10800
+Rome,2,off-peak,budget,1920
+Kyoto,4,shoulder,budget,4800
+Rome,3,shoulder,budget,3600
+Tokyo,6,peak,mid-range,36000
+New York,9,shoulder,luxury,135000
+Singapore,10,off-peak,budget,9600
+New York,10,peak,budget,45000
+Dubai,3,shoulder,budget,3600
+Kyoto,9,peak,mid-range,27000
+Paris,7,off-peak,budget,13440
+Dubai,4,off-peak,mid-range,6400
+Paris,5,shoulder,luxury,60000
+Singapore,6,shoulder,mid-range,12000
+London,8,peak,luxury,180000
+Dubai,4,peak,budget,7200
+Dubai,9,off-peak,mid-range,14400
+Singapore,9,peak,budget,16200
+New York,6,peak,mid-range,45000
+New York,7,shoulder,luxury,105000
+Mumbai,4,peak,budget,7200
+London,3,off-peak,mid-range,12000
+Dubai,8,peak,mid-range,24000
+Dubai,5,shoulder,mid-range,10000
+New York,8,shoulder,luxury,120000
+Kyoto,6,peak,mid-range,18000
+London,7,shoulder,mid-range,35000
+Dubai,8,off-peak,luxury,38400
+Paris,6,off-peak,luxury,57600
+Singapore,5,peak,luxury,45000
+London,3,off-peak,mid-range,12000
+Paris,2,peak,mid-range,12000
+New York,9,off-peak,mid-range,36000
+Singapore,4,off-peak,budget,3840
+New York,4,off-peak,mid-range,16000
+Kyoto,7,shoulder,budget,8400
+Bali,7,shoulder,luxury,42000
+New York,5,peak,budget,22500
+Singapore,10,shoulder,mid-range,20000
+Rome,10,off-peak,mid-range,16000
+Kyoto,8,off-peak,luxury,38400
+New York,7,shoulder,mid-range,35000
+Singapore,5,off-peak,luxury,24000
+Rome,3,off-peak,mid-range,4800
+Tokyo,2,shoulder,budget,4800
+Singapore,7,off-peak,budget,6720
+London,4,shoulder,luxury,60000
+Tokyo,4,peak,mid-range,24000
+Bali,10,shoulder,luxury,60000
+Paris,6,shoulder,budget,14400
+Singapore,9,shoulder,mid-range,18000
+Tokyo,4,peak,mid-range,24000
+Mumbai,7,peak,budget,12600
+Bali,7,off-peak,budget,6720
+Mumbai,3,off-peak,mid-range,4800
+Bali,9,off-peak,luxury,43200
+New York,7,peak,budget,31500
+Bali,1,shoulder,budget,1200
+Bali,3,off-peak,budget,2880
+Paris,4,shoulder,mid-range,16000
+Kyoto,3,peak,luxury,27000
+Singapore,8,peak,mid-range,24000
+Rome,3,peak,mid-range,9000
+Rome,4,shoulder,luxury,24000
+Singapore,5,off-peak,luxury,24000
+Tokyo,3,peak,luxury,54000
+Rome,1,off-peak,luxury,4800
+Singapore,7,peak,budget,12600
+Singapore,7,peak,budget,12600
+Tokyo,8,shoulder,mid-range,32000
+Tokyo,3,off-peak,budget,5760
+Bali,9,off-peak,luxury,43200
+New York,1,peak,budget,4500
+Tokyo,1,shoulder,mid-range,4000
+Rome,4,shoulder,luxury,24000
+London,3,shoulder,budget,9000
+Tokyo,1,peak,mid-range,6000
+Kyoto,5,peak,budget,9000
+Bali,9,shoulder,budget,10800
+Tokyo,4,peak,mid-range,24000
+Dubai,7,peak,mid-range,21000
+Mumbai,8,peak,luxury,72000
+Dubai,9,off-peak,mid-range,14400
+Paris,10,off-peak,mid-range,32000
+Kyoto,3,off-peak,luxury,14400
+Rome,8,peak,mid-range,24000
+Bali,4,shoulder,budget,4800
+Paris,10,off-peak,mid-range,32000
+Tokyo,9,shoulder,luxury,108000
+Singapore,3,off-peak,budget,2880
+Tokyo,6,off-peak,luxury,57600
+Kyoto,9,shoulder,mid-range,18000
+Rome,1,peak,mid-range,3000
+Dubai,4,off-peak,mid-range,6400
+London,9,off-peak,mid-range,36000
+Singapore,5,peak,luxury,45000
+Bali,7,shoulder,mid-range,14000
+Dubai,4,peak,budget,7200
+Singapore,8,peak,luxury,72000
+Tokyo,5,peak,budget,18000
+Mumbai,8,peak,luxury,72000
+London,9,shoulder,budget,27000
+Singapore,1,off-peak,mid-range,1600
+Paris,5,shoulder,mid-range,20000
+Mumbai,10,peak,mid-range,30000
+Mumbai,2,peak,luxury,18000
+Paris,2,shoulder,budget,4800
+Mumbai,6,off-peak,budget,5760
+Rome,1,off-peak,budget,960
+Tokyo,9,shoulder,mid-range,36000
+Singapore,10,off-peak,luxury,48000
+Mumbai,3,off-peak,budget,2880
+Singapore,2,shoulder,budget,2400
+Bali,1,shoulder,mid-range,2000
+Dubai,6,off-peak,luxury,28800
+Mumbai,8,off-peak,luxury,38400
+Dubai,5,off-peak,budget,4800
+Dubai,2,peak,luxury,18000
+Bali,5,shoulder,budget,6000
+Rome,4,off-peak,budget,3840
+Bali,6,off-peak,budget,5760
+Dubai,1,shoulder,mid-range,2000
+London,5,peak,luxury,112500
+Paris,10,peak,luxury,180000
+Paris,2,shoulder,luxury,24000
+Tokyo,1,shoulder,mid-range,4000
+Kyoto,9,off-peak,luxury,43200
+Paris,6,off-peak,luxury,57600
+Kyoto,1,shoulder,luxury,6000
+Mumbai,3,shoulder,budget,3600
+Kyoto,5,shoulder,luxury,30000
+Kyoto,6,off-peak,mid-range,9600
+Kyoto,5,peak,luxury,45000
+Dubai,2,off-peak,luxury,9600
+Bali,3,peak,budget,5400
+Mumbai,5,peak,luxury,45000
+Singapore,3,peak,mid-range,9000
+Rome,2,shoulder,budget,2400
+Singapore,6,shoulder,budget,7200
+Rome,8,off-peak,luxury,38400
+Bali,10,off-peak,luxury,48000
+Paris,8,shoulder,mid-range,32000
+Bali,2,peak,mid-range,6000
+New York,10,peak,luxury,225000
+Kyoto,7,off-peak,budget,6720
+Kyoto,3,peak,budget,5400
+Bali,10,shoulder,budget,12000
+Dubai,1,peak,mid-range,3000
+Tokyo,6,peak,luxury,108000
+Mumbai,1,shoulder,luxury,6000
+Mumbai,10,peak,mid-range,30000
+New York,2,shoulder,luxury,30000
+London,2,off-peak,budget,4800
+Bali,10,off-peak,mid-range,16000
+London,1,off-peak,budget,2400
+Paris,5,peak,budget,18000
+Bali,10,off-peak,budget,9600
+Kyoto,7,peak,budget,12600
+Mumbai,9,off-peak,luxury,43200
+London,5,peak,luxury,112500
+Rome,7,off-peak,budget,6720
+Paris,7,peak,mid-range,42000
+Singapore,7,off-peak,luxury,33600
+London,10,shoulder,mid-range,50000
+Mumbai,3,shoulder,budget,3600
+Rome,7,off-peak,mid-range,11200
+Singapore,7,shoulder,budget,8400
+Tokyo,9,shoulder,luxury,108000
+Kyoto,6,peak,luxury,54000
+London,6,off-peak,budget,14400
+Bali,4,shoulder,luxury,24000
+Dubai,8,shoulder,budget,9600
+Bali,4,off-peak,luxury,19200
+Kyoto,7,shoulder,luxury,42000
+Mumbai,2,off-peak,luxury,9600
+Kyoto,7,off-peak,mid-range,11200
+Mumbai,7,peak,mid-range,21000
+Kyoto,8,peak,mid-range,24000
+Dubai,3,shoulder,luxury,18000
+Kyoto,10,off-peak,mid-range,16000
+New York,4,peak,mid-range,30000
+Dubai,7,peak,mid-range,21000
+Dubai,4,peak,mid-range,12000
+London,2,peak,luxury,45000
+Tokyo,9,peak,budget,32400
+Singapore,9,peak,mid-range,27000
+Kyoto,7,shoulder,mid-range,14000
+Paris,8,peak,mid-range,48000
+Tokyo,1,shoulder,mid-range,4000
+Kyoto,3,peak,mid-range,9000
+Mumbai,2,off-peak,budget,1920
+Paris,4,peak,budget,14400
+Dubai,1,peak,mid-range,3000
+Paris,6,peak,budget,21600
+Paris,8,peak,luxury,144000
+Dubai,3,peak,mid-range,9000
+Dubai,4,off-peak,luxury,19200
+Tokyo,3,shoulder,mid-range,12000
+Paris,7,peak,mid-range,42000
+New York,4,off-peak,mid-range,16000
+Tokyo,2,peak,mid-range,12000
+Bali,7,peak,budget,12600
+Rome,7,peak,budget,12600
+Rome,9,off-peak,luxury,43200
+Kyoto,8,shoulder,luxury,48000
+London,10,shoulder,budget,30000
+Dubai,1,peak,luxury,9000
+Kyoto,6,off-peak,budget,5760
+Tokyo,9,shoulder,budget,21600
+Kyoto,1,shoulder,mid-range,2000
+Singapore,6,peak,budget,10800
+Tokyo,9,peak,budget,32400
+Rome,1,peak,mid-range,3000
+Rome,4,shoulder,luxury,24000
+Kyoto,1,off-peak,budget,960
+Kyoto,5,shoulder,luxury,30000
+Mumbai,5,off-peak,mid-range,8000
+Paris,9,off-peak,mid-range,28800
+Mumbai,7,peak,budget,12600
+London,9,shoulder,budget,27000
+Dubai,1,off-peak,mid-range,1600
+Bali,1,off-peak,luxury,4800
+Singapore,10,shoulder,budget,12000
+Dubai,5,shoulder,luxury,30000
+London,8,peak,luxury,180000
+Dubai,9,shoulder,luxury,54000
+Dubai,4,shoulder,budget,4800
+Dubai,10,peak,mid-range,30000
+Paris,8,off-peak,mid-range,25600
+Tokyo,3,off-peak,mid-range,9600
+Kyoto,2,off-peak,mid-range,3200
+Kyoto,10,off-peak,luxury,48000
+Kyoto,9,peak,luxury,81000
+Singapore,6,peak,luxury,54000
+Tokyo,4,peak,luxury,72000
+Mumbai,4,peak,luxury,36000
+Kyoto,7,peak,budget,12600
+Rome,10,shoulder,budget,12000
+Mumbai,8,shoulder,mid-range,16000
+New York,3,shoulder,luxury,45000
+London,7,peak,mid-range,52500
+London,2,off-peak,luxury,24000
+New York,5,off-peak,luxury,60000
+New York,9,peak,luxury,202500
+New York,10,shoulder,budget,30000
+Bali,1,peak,mid-range,3000
+Rome,5,peak,luxury,45000
+Mumbai,7,shoulder,budget,8400
+Rome,6,off-peak,luxury,28800
+Mumbai,3,off-peak,luxury,14400
+London,5,peak,luxury,112500
+Kyoto,5,off-peak,luxury,24000
+Paris,3,peak,luxury,54000
+Dubai,8,shoulder,luxury,48000
+Kyoto,6,off-peak,mid-range,9600
+Tokyo,8,off-peak,luxury,76800
+Tokyo,7,peak,luxury,126000
+New York,5,peak,budget,22500
+Paris,9,off-peak,budget,17280
+Rome,5,shoulder,mid-range,10000
+Kyoto,2,off-peak,luxury,9600
+London,1,shoulder,budget,3000
+Bali,5,shoulder,mid-range,10000
+Tokyo,10,off-peak,budget,19200
+Rome,3,shoulder,luxury,18000
+London,5,shoulder,luxury,75000
+Kyoto,9,shoulder,budget,10800
+Tokyo,8,shoulder,luxury,96000
+Tokyo,4,peak,luxury,72000
+Rome,3,shoulder,budget,3600
+Tokyo,8,shoulder,mid-range,32000
+Kyoto,1,shoulder,budget,1200
+Bali,1,off-peak,mid-range,1600
+Mumbai,2,peak,luxury,18000
+Bali,6,peak,luxury,54000
+Kyoto,9,shoulder,budget,10800
+Dubai,7,off-peak,budget,6720
+Paris,8,off-peak,luxury,76800
+Rome,9,off-peak,mid-range,14400
+New York,2,shoulder,budget,6000
+Bali,1,peak,luxury,9000
+Bali,2,off-peak,budget,1920
+Mumbai,6,peak,luxury,54000
+London,7,shoulder,budget,21000
+Singapore,7,off-peak,mid-range,11200
+Tokyo,2,peak,mid-range,12000
+New York,9,peak,luxury,202500
+Bali,10,shoulder,budget,12000
+Singapore,1,shoulder,mid-range,2000
+Bali,10,shoulder,luxury,60000
+Dubai,7,shoulder,mid-range,14000
+Tokyo,2,shoulder,budget,4800
+Paris,2,off-peak,mid-range,6400
+London,5,off-peak,mid-range,20000

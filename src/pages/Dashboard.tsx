@@ -1,159 +1,224 @@
-import { useEffect, useState } from "react";
-import { motion } from "framer-motion";
-import { Link } from "react-router-dom";
-import { Compass, LogOut, Plus, MapPin, Sparkles, CalendarRange, Wallet, Plane } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { useAuth } from "@/components/AuthProvider";
-import { useTheme } from "@/components/ThemeProvider";
-import { Moon, Sun } from "lucide-react";
-import { supabase } from "@/integrations/supabase/client";
+import { useState, useEffect } from "react";
+import { motion, AnimatePresence } from "framer-motion";
+import { Plus, Search, Calendar, MapPin, Share2, Eye, Edit3, Trash2, X, Check, Sparkles, TrendingUp } from "lucide-react";
+import { useNavigate } from "react-router-dom";
+import { api } from "@/lib/api";
 import { toast } from "sonner";
+import { Button } from "@/components/ui/button";
+import { useUser } from "@clerk/clerk-react";
 
-type Profile = { display_name: string | null; avatar_url: string | null; home_city: string | null };
-
-export default function Dashboard() {
-  const { user, signOut } = useAuth();
-  const { theme, toggle } = useTheme();
-  const [profile, setProfile] = useState<Profile | null>(null);
+export default function DashboardPage() {
+  const [trips, setTrips] = useState<any[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [activeTab, setActiveTab] = useState("All");
+  const [editingId, setEditingId] = useState<string | null>(null);
+  const [editTitle, setEditTitle] = useState("");
+  
+  const { user } = useUser();
+  const navigate = useNavigate();
 
   useEffect(() => {
-    document.title = "Dashboard · Traveloop";
+    fetchTrips();
   }, []);
 
-  useEffect(() => {
-    if (!user) return;
-    supabase
-      .from("profiles")
-      .select("display_name, avatar_url, home_city")
-      .eq("id", user.id)
-      .maybeSingle()
-      .then(({ data, error }) => {
-        if (error) toast.error(error.message);
-        else setProfile(data);
-      });
-  }, [user]);
+  const fetchTrips = async () => {
+    try {
+      const data = await api.get("/trips");
+      setTrips(data);
+    } catch (err) {
+      toast.error("Failed to load trips");
+    } finally {
+      setLoading(false);
+    }
+  };
 
-  const name = profile?.display_name || user?.email?.split("@")[0] || "Explorer";
+  const handleDeleteTrip = async (id: string, e: React.MouseEvent) => {
+    e.stopPropagation();
+    if (!confirm("Are you sure you want to delete this journey?")) return;
+    try {
+      await api.delete(`/trips/${id}`);
+      setTrips(trips.filter(t => t.id !== id));
+      toast.success("Trip deleted");
+    } catch (err) {
+      toast.error("Delete failed");
+    }
+  };
+
+  const handleUpdateTrip = async (id: string) => {
+    try {
+      await api.patch(`/trips/${id}`, { title: editTitle });
+      setTrips(trips.map(t => t.id === id ? { ...t, title: editTitle } : t));
+      setEditingId(null);
+      toast.success("Trip updated");
+    } catch (err) {
+      toast.error("Update failed");
+    }
+  };
+
+  const handleCreateTrip = async () => {
+    try {
+      const newTrip = await api.post("/trips", {
+        title: "My New Adventure",
+        description: "Exploring the world...",
+        userId: user?.id
+      });
+      navigate(`/builder?id=${newTrip.id}`);
+    } catch (err) {
+      toast.error("Failed to create trip");
+    }
+  };
+
+  const filteredTrips = trips.filter(trip => {
+    if (activeTab === "All") return true;
+    const isUpcoming = new Date(trip.createdAt) > new Date(Date.now() - 1000 * 60 * 60 * 24 * 7); // Placeholder for "New"
+    if (activeTab === "Upcoming") return isUpcoming;
+    if (activeTab === "Planning") return (trip.stops?.length || 0) < 3;
+    if (activeTab === "Past") return false;
+    return true;
+  });
 
   return (
-    <main className="relative min-h-screen">
-      <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
-        <div className="absolute -top-40 -left-32 h-[30rem] w-[30rem] rounded-full bg-violet/15 blur-3xl animate-drift" />
-        <div className="absolute top-1/3 -right-32 h-[28rem] w-[28rem] rounded-full bg-cyan/15 blur-3xl animate-drift [animation-delay:-6s]" />
+    <div className="p-10 text-white min-h-screen bg-[#030408]">
+      {/* Header */}
+      <div className="flex items-center justify-between mb-12">
+        <div>
+          <h1 className="text-4xl font-bold tracking-tight mb-2">Welcome back, {user?.firstName || "Aashuti"}</h1>
+          <p className="text-muted-foreground flex items-center gap-2">
+            <Sparkles className="h-4 w-4 text-cyan" /> You have {trips.length} active global explorations.
+          </p>
+        </div>
+        <div className="flex gap-4">
+          <div className="relative group">
+            <Search className="absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground group-focus-within:text-cyan transition-colors" />
+            <input 
+              placeholder="Search trips..." 
+              className="bg-white/5 border border-white/10 rounded-2xl pl-12 pr-6 py-3 text-sm w-64 focus:outline-none focus:ring-1 focus:ring-cyan/50 transition-all"
+            />
+          </div>
+          <Button onClick={handleCreateTrip} className="rounded-2xl h-12 px-8 bg-cyan hover:bg-cyan/80 text-white font-bold gap-2 shadow-glow">
+            <Plus className="h-5 w-5" /> New Trip
+          </Button>
+        </div>
       </div>
 
-      {/* Top bar */}
-      <header className="sticky top-0 z-40 border-b border-border/60 bg-background/70 backdrop-blur-xl">
-        <div className="container-tight flex h-16 items-center justify-between">
-          <Link to="/" className="flex items-center gap-2">
-            <span className="grid h-8 w-8 place-items-center rounded-full bg-aurora shadow-glow">
-              <Compass className="h-4 w-4 text-white" />
-            </span>
-            <span className="font-display text-lg font-semibold">Traveloop</span>
-          </Link>
-          <div className="flex items-center gap-2">
-            <Button variant="ghost" size="icon" className="rounded-full" onClick={toggle} aria-label="Toggle theme">
-              {theme === "dark" ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
-            </Button>
-            <Button variant="ghost" size="sm" onClick={signOut}>
-              <LogOut className="h-4 w-4" /> Sign out
-            </Button>
-          </div>
+      {/* Filter Tabs */}
+      <div className="flex gap-4 mb-8">
+        {["All", "Upcoming", "Planning", "Past"].map((tab) => (
+          <button 
+            key={tab} 
+            onClick={() => setActiveTab(tab)}
+            className={`px-6 py-2 rounded-xl text-sm font-bold transition-all ${activeTab === tab ? "bg-cyan text-white shadow-glow" : "bg-white/5 text-muted-foreground hover:bg-white/10"}`}
+          >
+            {tab}
+          </button>
+        ))}
+      </div>
+
+      {/* Elite Trip Grid */}
+      {loading ? (
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {[1, 2, 3].map(i => <div key={i} className="h-[400px] rounded-[2.5rem] bg-white/5 animate-pulse" />)}
         </div>
-      </header>
+      ) : (
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <AnimatePresence>
+            {filteredTrips.map((trip, i) => {
+              const stopCount = trip.stops?.length || 0;
+              const progress = Math.min(100, (stopCount / 5) * 100);
+              const dateStr = new Date(trip.createdAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+              
+              return (
+                <motion.div 
+                  key={trip.id}
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, scale: 0.95 }}
+                  className="group relative h-[460px] rounded-[2.5rem] bg-gradient-to-b from-white/[0.05] to-transparent border border-white/5 hover:border-cyan/30 transition-all overflow-hidden flex flex-col"
+                >
+                  {/* Image/Map Area */}
+                  <div className="h-44 bg-white/[0.02] flex items-center justify-center relative overflow-hidden">
+                    <div className="h-32 w-32 rounded-full bg-cyan/5 blur-3xl absolute animate-pulse" />
+                    <MapPin className="h-12 w-12 text-cyan/20" />
+                    <div className="absolute top-6 right-6 flex gap-2">
+                      <button 
+                        onClick={(e) => handleDeleteTrip(trip.id, e)}
+                        className="p-2.5 rounded-xl bg-red-500/10 border border-red-500/20 text-red-500 opacity-0 group-hover:opacity-100 transition-all hover:bg-red-500 hover:text-white"
+                        title="Delete Journey"
+                      >
+                        <Trash2 className="h-4 w-4" />
+                      </button>
+                    </div>
+                    {stopCount > 0 && (
+                      <div className="absolute bottom-4 left-6 px-3 py-1 rounded-lg bg-white/5 border border-white/10 text-[10px] font-bold text-cyan flex items-center gap-2">
+                        <TrendingUp className="h-3 w-3" /> AI Optimized
+                      </div>
+                    )}
+                  </div>
 
-      <section className="container-tight py-10">
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-          className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between"
-        >
-          <div>
-            <span className="text-xs uppercase tracking-[0.2em] text-cyan">Your dashboard</span>
-            <h1 className="mt-2 font-display text-4xl font-semibold tracking-tight md:text-5xl">
-              Hello, <span className="text-gradient">{name}</span>
-            </h1>
-            <p className="mt-2 text-muted-foreground">Where are we going next?</p>
-          </div>
-          <Button variant="hero" size="lg" disabled>
-            <Plus className="h-4 w-4" /> New trip
-          </Button>
-        </motion.div>
+                  <div className="p-8 flex-1 flex flex-col">
+                    {editingId === trip.id ? (
+                      <div className="flex gap-2 mb-4">
+                        <input 
+                          autoFocus
+                          aria-label="Trip title"
+                          value={editTitle}
+                          onChange={(e) => setEditTitle(e.target.value)}
+                          className="bg-white/10 border border-cyan/30 rounded-xl px-4 py-2 text-xl font-bold w-full focus:outline-none"
+                        />
+                        <button onClick={() => handleUpdateTrip(trip.id)} className="p-3 rounded-xl bg-cyan text-white" title="Save"><Check className="h-4 w-4"/></button>
+                        <button onClick={() => setEditingId(null)} className="p-3 rounded-xl bg-white/10" title="Cancel"><X className="h-4 w-4"/></button>
+                      </div>
+                    ) : (
+                      <div className="flex justify-between items-start mb-2">
+                        <h3 className="text-2xl font-bold group-hover:text-cyan transition-colors truncate">{trip.title}</h3>
+                        <button 
+                          onClick={() => { setEditingId(trip.id); setEditTitle(trip.title); }}
+                          className="p-2 text-muted-foreground hover:text-cyan transition-colors"
+                          title="Edit Title"
+                        >
+                          <Edit3 className="h-4 w-4" />
+                        </button>
+                      </div>
+                    )}
+                    
+                    <div className="flex items-center gap-2 text-muted-foreground text-sm mb-6">
+                      <Calendar className="h-4 w-4" />
+                      <span>{dateStr}</span>
+                      <span className="mx-2 opacity-30">•</span>
+                      <span className="text-cyan font-semibold">{stopCount} {stopCount === 1 ? 'Stop' : 'Stops'}</span>
+                    </div>
 
-        {/* Stats */}
-        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {[
-            { icon: Plane, label: "Trips planned", value: "0" },
-            { icon: MapPin, label: "Cities saved", value: "0" },
-            { icon: CalendarRange, label: "Days planned", value: "0" },
-            { icon: Wallet, label: "Total budget", value: "$0" },
-          ].map((s, i) => (
-            <motion.div
-              key={s.label}
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.4, delay: 0.05 * i }}
-              className="rounded-3xl bg-card-grad border border-border/60 p-5 shadow-soft"
-            >
-              <div className="flex items-center gap-3">
-                <span className="grid h-10 w-10 place-items-center rounded-2xl bg-aurora bg-[length:200%_200%] animate-gradient-pan shadow-glow">
-                  <s.icon className="h-4 w-4 text-white" />
-                </span>
-                <div>
-                  <p className="text-xs text-muted-foreground">{s.label}</p>
-                  <p className="font-display text-2xl font-semibold">{s.value}</p>
-                </div>
-              </div>
-            </motion.div>
-          ))}
+                    <div className="mt-auto space-y-6">
+                      <div className="space-y-2">
+                        <div className="flex justify-between text-[10px] font-bold uppercase tracking-widest">
+                          <span className="text-muted-foreground">Planning Accuracy</span>
+                          <span className="text-cyan">{Math.round(progress)}%</span>
+                        </div>
+                        <div className="h-1 w-full bg-white/5 rounded-full overflow-hidden">
+                          {/* eslint-disable-next-line react/forbid-dom-props */}
+                          <div className="h-full bg-gradient-to-r from-cyan to-violet transition-all duration-1000 rounded-full" style={{ width: `${progress}%` }} />
+                        </div>
+                      </div>
+
+                      <div className="flex gap-3">
+                        <Button 
+                          onClick={() => navigate(`/builder?id=${trip.id}`)}
+                          className="flex-1 rounded-2xl h-12 bg-white/5 border border-white/10 text-sm font-bold hover:bg-white/10 hover:border-cyan/50 transition-all gap-2"
+                        >
+                          <Eye className="h-4 w-4" /> Open Builder
+                        </Button>
+                        <button className="h-12 w-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center hover:bg-white/10 transition-all" title="Share">
+                          <Share2 className="h-4 w-4 text-muted-foreground" />
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </motion.div>
+              );
+            })}
+          </AnimatePresence>
         </div>
-
-        {/* Empty state */}
-        <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.2 }}
-          className="mt-10 relative overflow-hidden rounded-[2rem] border border-border/60 bg-card-grad p-10 text-center shadow-soft"
-        >
-          <div className="absolute inset-0 -z-0 opacity-40">
-            <div className="absolute -top-24 left-1/4 h-[20rem] w-[20rem] rounded-full bg-violet/30 blur-3xl animate-drift" />
-            <div className="absolute -bottom-24 right-1/4 h-[20rem] w-[20rem] rounded-full bg-cyan/30 blur-3xl animate-drift [animation-delay:-7s]" />
-          </div>
-          <div className="relative z-10 mx-auto max-w-2xl">
-            <motion.div
-              initial={{ scale: 0.9, opacity: 0 }}
-              animate={{ scale: 1, opacity: 1 }}
-              transition={{ duration: 0.5, delay: 0.3 }}
-              className="mb-8 inline-flex items-center gap-2 rounded-full glass px-4 py-1.5 text-xs font-medium text-violet shadow-glow"
-            >
-              <Sparkles className="h-3.5 w-3.5" /> Phase 2: AI Orchestrator
-            </motion.div>
-            
-            <h2 className="font-display text-4xl font-semibold tracking-tight md:text-5xl">
-              Your first trip canvas is <span className="text-gradient">preparing for takeoff</span>
-            </h2>
-            
-            <p className="mx-auto mt-6 text-lg text-muted-foreground/90">
-              We're currently building the multi-city itinerary engine, real-time budget forecasting, 
-              and AI-driven packing suggestions.
-            </p>
-            
-            <div className="mt-12 grid gap-6 sm:grid-cols-2">
-              {[
-                { title: "Itinerary Engine", desc: "Drag & drop multi-city planning with smart routing.", icon: Compass },
-                { title: "Smart Packing", desc: "Context-aware gear lists based on weather & terrain.", icon: Sparkles },
-              ].map((feature, idx) => (
-                <div key={idx} className="glass-strong rounded-3xl p-6 text-left shadow-float">
-                  <feature.icon className="h-6 w-6 text-cyan mb-3" />
-                  <h3 className="font-display text-lg font-medium">{feature.title}</h3>
-                  <p className="mt-2 text-sm text-muted-foreground">{feature.desc}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </motion.div>
-      </section>
-    </main>
+      )}
+    </div>
   );
 }

@@ -1,0 +1,166 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../prisma-client"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(uuid())
+  name      String?
+  email     String   @unique
+  password  String
+  photo     String?
+  trips     Trip[]
+  createdAt DateTime @default(now())
+}
+
+model Trip {
+  id           String        @id @default(uuid())
+  title        String
+  description  String?
+  startDate    DateTime?
+  endDate      DateTime?
+  visibility   String        @default("private")
+  coverImage   String?
+  userId       String
+  user         User          @relation(fields: [userId], references: [id])
+  stops        Stop[]        @relation("TripStops")
+  budgets      Budget[]      @relation("TripBudgets")
+  notes        Note[]        @relation("TripNotes")
+  packingItems PackingItem[] @relation("TripPacking")
+  journal      String?
+  createdAt    DateTime      @default(now())
+}
+
+model Stop {
+  id            String     @id @default(uuid())
+  cityName      String
+  country       String?
+  arrivalDate   DateTime?
+  departureDate DateTime?
+  position      Int
+  tripId        String
+  trip          Trip       @relation("TripStops", fields: [tripId], references: [id], onDelete: Cascade)
+  activities    Activity[]
+}
+
+model Activity {
+  id       String  @id @default(uuid())
+  name     String
+  category String?
+  cost     Float   @default(0)
+  duration String?
+  notes    String?
+  stopId   String
+  stop     Stop    @relation(fields: [stopId], references: [id])
+}
+
+model Budget {
+  id            String @id @default(uuid())
+  transportCost Float  @default(0)
+  hotelCost     Float  @default(0)
+  foodCost      Float  @default(0)
+  activityCost  Float  @default(0)
+  miscCost      Float  @default(0)
+  totalCost     Float  @default(0)
+  tripId        String
+  trip          Trip   @relation("TripBudgets", fields: [tripId], references: [id], onDelete: Cascade)
+}
+
+model Note {
+  id        String   @id @default(uuid())
+  content   String
+  tripId    String
+  trip      Trip     @relation("TripNotes", fields: [tripId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+}
+
+model PackingItem {
+  id         String  @id @default(uuid())
+  itemName   String
+  isPacked   Boolean @default(false)
+  category   String?
+  tripId     String
+  trip       Trip    @relation("TripPacking", fields: [tripId], references: [id], onDelete: Cascade)
+}
+
+// ──────────────────────────────────────────────────────────────
+// Provider Marketplace — Two-sided flight/hotel listing system
+// ──────────────────────────────────────────────────────────────
+
+model FlightListing {
+  id           String   @id @default(uuid())
+  airline      String
+  flightNo     String
+  fromCity     String
+  toCity       String
+  departDate   String   // ISO date string e.g. "2025-06-15"
+  departTime   String   // e.g. "06:30"
+  arrivalTime  String   // e.g. "10:45"
+  duration     String   // e.g. "4h 15m"
+  price        Float
+  currency     String   @default("INR")
+  class        String   @default("economy")  // economy | business | first
+  seatsLeft    Int      @default(50)
+  providerId   String   // Clerk user ID of the admin/provider
+  providerName String
+  isActive     Boolean  @default(true)
+  createdAt    DateTime @default(now())
+}
+
+model HotelListing {
+  id           String   @id @default(uuid())
+  hotelName    String
+  city         String
+  address      String?
+  stars        Int      @default(3)
+  pricePerNight Float
+  currency     String   @default("INR")
+  amenities    String?  // comma-separated
+  imageUrl     String?
+  availFrom    String   // ISO date
+  availTo      String
+  roomsLeft    Int      @default(20)
+  providerId   String
+  providerName String
+  isActive     Boolean  @default(true)
+  createdAt    DateTime @default(now())
+}
+
+model RestaurantListing {
+  id           String   @id @default(uuid())
+  name         String
+  city         String
+  cuisine      String?
+  priceLevel   Int      @default(2) // 1-4 scale ($ to $$$$)
+  rating       Float    @default(4.0)
+  address      String?
+  imageUrl     String?
+  providerId   String
+  providerName String
+  isActive     Boolean  @default(true)
+  createdAt    DateTime @default(now())
+}
+
+model AttractionListing {
+  id           String   @id @default(uuid())
+  name         String
+  city         String
+  category     String?  // e.g., Monument, Museum, Nature
+  ticketPrice  Float    @default(0)
+  currency     String   @default("INR")
+  rating       Float    @default(4.5)
+  duration     String?  // e.g., "2-3 hours"
+  imageUrl     String?
+  providerId   String
+  providerName String
+  isActive     Boolean  @default(true)
+  createdAt    DateTime @default(now())
+}

@@ -1,0 +1,16 @@
+{
+  "folders": [
+    {
+      "name": "Traveloop Frontend",
+      "path": "."
+    },
+    {
+      "name": "Traveloop Server",
+      "path": "server"
+    }
+  ],
+  "settings": {
+    "typescript.tsdk": "node_modules/typescript/lib",
+    "typescript.enablePromptUseWorkspaceTsdk": true
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "CommonJS",
+    "lib": ["ESNext"],
+    "types": ["node"],
+    "typeRoots": ["./node_modules/@types", "./node_modules"],
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "noImplicitAny": false,
+    "skipLibCheck": true,
+    "outDir": "./dist",
+    "baseUrl": ".",
+    "ignoreDeprecations": "6.0",
+    "paths": {
+      "@prisma/client": ["./node_modules/@prisma/client"],
+      "@prisma/client/*": ["./node_modules/@prisma/client/*"],
+      "*": ["./node_modules/*"]
+    },
+    "resolveJsonModule": true
+  },
+  "include": [
+    "index.ts",
+    "prediction_engine.ts",
+    "check-db.ts",
+    "**/*.ts"
+  ],
+  "exclude": ["node_modules", "dist", "scripts", "prisma-client"]
+}
