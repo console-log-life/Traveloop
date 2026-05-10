@@ -1,4 +1,4 @@
-import { LayoutDashboard, Sparkles, Wallet, Briefcase, BookOpen, Share2, User, Settings, LogOut, ChevronRight, PlusCircle, Zap } from "lucide-react";
+import { LayoutDashboard, Sparkles, Wallet, Briefcase, BookOpen, Share2, User, LogOut, ChevronRight, PlusCircle, Zap, Building2 } from "lucide-react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { useUser, SignOutButton } from "@clerk/clerk-react";

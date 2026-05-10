@@ -57,7 +57,6 @@ app.post("/api/predict/budget", (req, res) => {
 // TRIP ROUTES
 // ─────────────────────────────────────────────
 
-// GET all trips
 app.get("/api/trips", async (req, res) => {
   try {
     const trips = await prisma.trip.findMany({
@@ -70,17 +69,16 @@ app.get("/api/trips", async (req, res) => {
   }
 });
 
-// GET single trip
 app.get("/api/trips/:id", async (req, res) => {
   const { id } = req.params;
   try {
     const trip = await prisma.trip.findUnique({
       where: { id },
       include: {
-        stops: { orderBy: { position: "asc" } },
+        stops: { orderBy: { position: "asc" }, include: { activities: true } },
         budgets: true,
         packingItems: true,
-        notes: true,
+        notes: { orderBy: { createdAt: "desc" } },
       },
     });
     if (!trip) return res.status(404).json({ message: "Trip not found" });
@@ -90,16 +88,16 @@ app.get("/api/trips/:id", async (req, res) => {
   }
 });
 
-// PATCH trip (title, description, journal, startDate, endDate)
 app.patch("/api/trips/:id", async (req, res) => {
   const { id } = req.params;
-  const { title, description, startDate, endDate } = req.body;
+  const { title, description, startDate, endDate, journal } = req.body;
   try {
     const data: Record<string, unknown> = {};
     if (title !== undefined) data.title = title;
     if (description !== undefined) data.description = description;
     if (startDate !== undefined) data.startDate = new Date(startDate as string);
     if (endDate !== undefined) data.endDate = new Date(endDate as string);
+    if (journal !== undefined) data.journal = journal;
     const trip = await prisma.trip.update({ where: { id }, data });
     res.json(trip);
   } catch (error) {
@@ -107,7 +105,6 @@ app.patch("/api/trips/:id", async (req, res) => {
   }
 });
 
-// POST create trip
 app.post("/api/trips", async (req, res) => {
   const { title, description, userId } = req.body;
   const safeUserId = userId || "guest_user_123";
@@ -134,11 +131,9 @@ app.post("/api/trips", async (req, res) => {
   }
 });
 
-// DELETE trip (cascade deletes all stops, packing items, etc.)
 app.delete("/api/trips/:id", async (req, res) => {
   const { id } = req.params;
   try {
-    // Manually delete children first since SQLite doesn't enforce FK cascade on delete
     await prisma.activity.deleteMany({ where: { stop: { tripId: id } } });
     await prisma.stop.deleteMany({ where: { tripId: id } });
     await prisma.budget.deleteMany({ where: { tripId: id } });
@@ -156,7 +151,6 @@ app.delete("/api/trips/:id", async (req, res) => {
 // STOP ROUTES
 // ─────────────────────────────────────────────
 
-// GET stops for a trip
 app.get("/api/trips/:tripId/stops", async (req, res) => {
   const { tripId } = req.params;
   const stops = await prisma.stop.findMany({
@@ -167,7 +161,6 @@ app.get("/api/trips/:tripId/stops", async (req, res) => {
   res.json(stops);
 });
 
-// POST create stop
 app.post("/api/trips/:tripId/stops", async (req, res) => {
   const { tripId } = req.params;
   const { city, arrivalDate, departureDate } = req.body;
@@ -188,10 +181,9 @@ app.post("/api/trips/:tripId/stops", async (req, res) => {
   }
 });
 
-// PATCH update stop (city, position, arrivalDate, departureDate)
 app.patch("/api/trips/:tripId/stops/:stopId", async (req, res) => {
   const { stopId } = req.params;
-  const { city, position, arrivalDate, departureDate, cost } = req.body;
+  const { city, position, arrivalDate, departureDate } = req.body;
   try {
     const data: any = {};
     if (city !== undefined) data.cityName = city;
@@ -205,7 +197,6 @@ app.patch("/api/trips/:tripId/stops/:stopId", async (req, res) => {
   }
 });
 
-// DELETE stop
 app.delete("/api/trips/:tripId/stops/:stopId", async (req, res) => {
   const { stopId } = req.params;
   try {
@@ -218,10 +209,9 @@ app.delete("/api/trips/:tripId/stops/:stopId", async (req, res) => {
 });
 
 // ─────────────────────────────────────────────
-// ACTIVITY ROUTES (per stop: flights, hotels, restaurants)
+// ACTIVITY ROUTES
 // ─────────────────────────────────────────────
 
-// GET activities for a stop
 app.get("/api/stops/:stopId/activities", async (req, res) => {
   const { stopId } = req.params;
   try {
@@ -232,7 +222,6 @@ app.get("/api/stops/:stopId/activities", async (req, res) => {
   }
 });
 
-// POST add activity to a stop
 app.post("/api/stops/:stopId/activities", async (req, res) => {
   const { stopId } = req.params;
   const { name, category, cost, duration, notes } = req.body;
@@ -253,7 +242,6 @@ app.post("/api/stops/:stopId/activities", async (req, res) => {
   }
 });
 
-// PATCH update activity
 app.patch("/api/stops/:stopId/activities/:activityId", async (req, res) => {
   const { activityId } = req.params;
   const { name, category, cost, duration, notes } = req.body;
@@ -271,7 +259,6 @@ app.patch("/api/stops/:stopId/activities/:activityId", async (req, res) => {
   }
 });
 
-// DELETE activity
 app.delete("/api/stops/:stopId/activities/:activityId", async (req, res) => {
   const { activityId } = req.params;
   try {
@@ -283,28 +270,146 @@ app.delete("/api/stops/:stopId/activities/:activityId", async (req, res) => {
 });
 
 // ─────────────────────────────────────────────
-// MARKETPLACE — FLIGHT LISTINGS (Provider/Admin)
+// PACKING ITEMS ROUTES
 // ─────────────────────────────────────────────
 
-// GET flights by route (used by traveler when selecting a flight)
+app.get("/api/trips/:tripId/packing", async (req, res) => {
+  const { tripId } = req.params;
+  try {
+    const items = await prisma.packingItem.findMany({ where: { tripId } });
+    res.json(items);
+  } catch (error) {
+    res.status(500).json({ error: "Failed to fetch packing items" });
+  }
+});
+
+app.post("/api/trips/:tripId/packing", async (req, res) => {
+  const { tripId } = req.params;
+  const { itemName, category } = req.body;
+  try {
+    const item = await prisma.packingItem.create({
+      data: {
+        itemName: itemName || "New Item",
+        category: category || "General",
+        isPacked: false,
+        tripId,
+      },
+    });
+    res.status(201).json(item);
+  } catch (error: any) {
+    res.status(500).json({ error: "Failed to add packing item" });
+  }
+});
+
+app.patch("/api/trips/:tripId/packing/:itemId", async (req, res) => {
+  const { itemId } = req.params;
+  const { isPacked, itemName, category } = req.body;
+  try {
+    const data: any = {};
+    if (isPacked !== undefined) data.isPacked = isPacked;
+    if (itemName !== undefined) data.itemName = itemName;
+    if (category !== undefined) data.category = category;
+    const item = await prisma.packingItem.update({ where: { id: itemId }, data });
+    res.json(item);
+  } catch (error) {
+    res.status(500).json({ error: "Failed to update packing item" });
+  }
+});
+
+app.delete("/api/trips/:tripId/packing/:itemId", async (req, res) => {
+  const { itemId } = req.params;
+  try {
+    await prisma.packingItem.delete({ where: { id: itemId } });
+    res.status(204).send();
+  } catch (error) {
+    res.status(500).json({ error: "Failed to delete packing item" });
+  }
+});
+
+// ─────────────────────────────────────────────
+// NOTES / JOURNAL ROUTES
+// ─────────────────────────────────────────────
+
+app.get("/api/trips/:tripId/notes", async (req, res) => {
+  const { tripId } = req.params;
+  try {
+    const notes = await prisma.note.findMany({
+      where: { tripId },
+      orderBy: { createdAt: "desc" },
+    });
+    res.json(notes);
+  } catch (error) {
+    res.status(500).json({ error: "Failed to fetch notes" });
+  }
+});
+
+app.post("/api/trips/:tripId/notes", async (req, res) => {
+  const { tripId } = req.params;
+  const { content } = req.body;
+  try {
+    const note = await prisma.note.create({
+      data: { content: content || "", tripId },
+    });
+    res.status(201).json(note);
+  } catch (error) {
+    res.status(500).json({ error: "Failed to create note" });
+  }
+});
+
+app.delete("/api/trips/:tripId/notes/:noteId", async (req, res) => {
+  const { noteId } = req.params;
+  try {
+    await prisma.note.delete({ where: { id: noteId } });
+    res.status(204).send();
+  } catch (error) {
+    res.status(500).json({ error: "Failed to delete note" });
+  }
+});
+
+// ─────────────────────────────────────────────
+// BUDGET ROUTES
+// ─────────────────────────────────────────────
+
+app.post("/api/trips/:tripId/budget", async (req, res) => {
+  const { tripId } = req.params;
+  const { transportCost, hotelCost, foodCost, activityCost, miscCost } = req.body;
+  try {
+    const totalCost = (transportCost || 0) + (hotelCost || 0) + (foodCost || 0) + (activityCost || 0) + (miscCost || 0);
+    const budget = await prisma.budget.create({
+      data: {
+        transportCost: transportCost || 0,
+        hotelCost: hotelCost || 0,
+        foodCost: foodCost || 0,
+        activityCost: activityCost || 0,
+        miscCost: miscCost || 0,
+        totalCost,
+        tripId,
+      },
+    });
+    res.status(201).json(budget);
+  } catch (error) {
+    res.status(500).json({ error: "Failed to save budget" });
+  }
+});
+
+// ─────────────────────────────────────────────
+// MARKETPLACE — FLIGHT LISTINGS
+// ─────────────────────────────────────────────
+
 app.get("/api/flights", async (req, res) => {
   const { from, to, date } = req.query as Record<string, string>;
   try {
     const where: any = { isActive: true };
     if (from) where.fromCity = { contains: from, mode: "insensitive" };
-    if (to)   where.toCity   = { contains: to,   mode: "insensitive" };
+    if (to) where.toCity = { contains: to, mode: "insensitive" };
     if (date) where.departDate = date;
-    const flights = await prisma.flightListing.findMany({
-      where,
-      orderBy: { price: "asc" },
-    });
+    const flights = await prisma.flightListing.findMany({ where, orderBy: { price: "asc" } });
     res.json(flights);
   } catch (error) {
     res.status(500).json({ error: "Failed to fetch flights" });
   }
 });
 
-// GET all flights (admin view)
 app.get("/api/admin/flights", async (req, res) => {
   try {
     const flights = await prisma.flightListing.findMany({ orderBy: { createdAt: "desc" } });
@@ -314,7 +419,6 @@ app.get("/api/admin/flights", async (req, res) => {
   }
 });
 
-// POST create flight listing (admin/provider)
 app.post("/api/admin/flights", async (req, res) => {
   const { airline, flightNo, fromCity, toCity, departDate, departTime, arrivalTime, duration, price, travelClass, seatsLeft, providerId, providerName } = req.body;
   try {
@@ -335,7 +439,6 @@ app.post("/api/admin/flights", async (req, res) => {
   }
 });
 
-// PATCH toggle active/inactive
 app.patch("/api/admin/flights/:id", async (req, res) => {
   const { id } = req.params;
   const { isActive, seatsLeft, price } = req.body;
@@ -351,7 +454,6 @@ app.patch("/api/admin/flights/:id", async (req, res) => {
   }
 });
 
-// DELETE flight listing
 app.delete("/api/admin/flights/:id", async (req, res) => {
   const { id } = req.params;
   try {
@@ -363,10 +465,9 @@ app.delete("/api/admin/flights/:id", async (req, res) => {
 });
 
 // ─────────────────────────────────────────────
-// MARKETPLACE — HOTEL LISTINGS (Provider/Admin)
+// MARKETPLACE — HOTEL LISTINGS
 // ─────────────────────────────────────────────
 
-// GET hotels by city
 app.get("/api/hotels", async (req, res) => {
   const { city } = req.query as Record<string, string>;
   try {
@@ -379,7 +480,6 @@ app.get("/api/hotels", async (req, res) => {
   }
 });
 
-// GET all hotels (admin)
 app.get("/api/admin/hotels", async (req, res) => {
   try {
     const hotels = await prisma.hotelListing.findMany({ orderBy: { createdAt: "desc" } });
@@ -389,7 +489,6 @@ app.get("/api/admin/hotels", async (req, res) => {
   }
 });
 
-// POST create hotel listing
 app.post("/api/admin/hotels", async (req, res) => {
   const { hotelName, city, address, stars, pricePerNight, amenities, availFrom, availTo, roomsLeft, providerId, providerName } = req.body;
   try {
@@ -410,7 +509,21 @@ app.post("/api/admin/hotels", async (req, res) => {
   }
 });
 
-// DELETE hotel listing
+app.patch("/api/admin/hotels/:id", async (req, res) => {
+  const { id } = req.params;
+  const { isActive, roomsLeft, pricePerNight } = req.body;
+  try {
+    const data: any = {};
+    if (isActive !== undefined) data.isActive = isActive;
+    if (roomsLeft !== undefined) data.roomsLeft = parseInt(roomsLeft);
+    if (pricePerNight !== undefined) data.pricePerNight = parseFloat(pricePerNight);
+    const hotel = await prisma.hotelListing.update({ where: { id }, data });
+    res.json(hotel);
+  } catch (error) {
+    res.status(500).json({ error: "Failed to update hotel listing" });
+  }
+});
+
 app.delete("/api/admin/hotels/:id", async (req, res) => {
   const { id } = req.params;
   try {
@@ -429,7 +542,7 @@ app.get("/api/restaurants", async (req, res) => {
   const { city } = req.query;
   try {
     const restaurants = await prisma.restaurantListing.findMany({
-      where: city ? { city: { equals: city as string } } : undefined,
+      where: city ? { city: { contains: city as string, mode: "insensitive" }, isActive: true } : { isActive: true },
       orderBy: { rating: 'desc' }
     });
     res.json(restaurants);
@@ -442,7 +555,7 @@ app.get("/api/attractions", async (req, res) => {
   const { city } = req.query;
   try {
     const attractions = await prisma.attractionListing.findMany({
-      where: city ? { city: { equals: city as string } } : undefined,
+      where: city ? { city: { contains: city as string, mode: "insensitive" }, isActive: true } : { isActive: true },
       orderBy: { rating: 'desc' }
     });
     res.json(attractions);
@@ -451,13 +564,91 @@ app.get("/api/attractions", async (req, res) => {
   }
 });
 
+// Admin restaurants & attractions
+app.get("/api/admin/restaurants", async (req, res) => {
+  try {
+    const restaurants = await prisma.restaurantListing.findMany({ orderBy: { createdAt: "desc" } });
+    res.json(restaurants);
+  } catch (error) {
+    res.status(500).json({ error: "Failed to fetch restaurants" });
+  }
+});
+
+app.post("/api/admin/restaurants", async (req, res) => {
+  const { name, city, cuisine, priceLevel, rating, address, providerId, providerName } = req.body;
+  try {
+    const restaurant = await prisma.restaurantListing.create({
+      data: {
+        name, city,
+        cuisine: cuisine || "",
+        priceLevel: parseInt(priceLevel) || 2,
+        rating: parseFloat(rating) || 4.0,
+        address,
+        providerId: providerId || "admin",
+        providerName: providerName || "Traveloop Admin",
+      },
+    });
+    res.status(201).json(restaurant);
+  } catch (error: any) {
+    res.status(500).json({ error: "Failed to create restaurant" });
+  }
+});
+
+app.delete("/api/admin/restaurants/:id", async (req, res) => {
+  const { id } = req.params;
+  try {
+    await prisma.restaurantListing.delete({ where: { id } });
+    res.status(204).send();
+  } catch (error) {
+    res.status(500).json({ error: "Failed to delete restaurant" });
+  }
+});
+
+app.get("/api/admin/attractions", async (req, res) => {
+  try {
+    const attractions = await prisma.attractionListing.findMany({ orderBy: { createdAt: "desc" } });
+    res.json(attractions);
+  } catch (error) {
+    res.status(500).json({ error: "Failed to fetch attractions" });
+  }
+});
+
+app.post("/api/admin/attractions", async (req, res) => {
+  const { name, city, category, ticketPrice, rating, duration, providerId, providerName } = req.body;
+  try {
+    const attraction = await prisma.attractionListing.create({
+      data: {
+        name, city,
+        category: category || "General",
+        ticketPrice: parseFloat(ticketPrice) || 0,
+        rating: parseFloat(rating) || 4.5,
+        duration,
+        providerId: providerId || "admin",
+        providerName: providerName || "Traveloop Admin",
+      },
+    });
+    res.status(201).json(attraction);
+  } catch (error: any) {
+    res.status(500).json({ error: "Failed to create attraction" });
+  }
+});
+
+app.delete("/api/admin/attractions/:id", async (req, res) => {
+  const { id } = req.params;
+  try {
+    await prisma.attractionListing.delete({ where: { id } });
+    res.status(204).send();
+  } catch (error) {
+    res.status(500).json({ error: "Failed to delete attraction" });
+  }
+});
+
 // ─────────────────────────────────────────────
-// SEED DEMO DATA (run once)
+// SEED DEMO DATA
 // ─────────────────────────────────────────────
 
 app.post("/api/admin/seed", async (req, res) => {
   try {
-    // Clear existing data
     await prisma.flightListing.deleteMany();
     await prisma.hotelListing.deleteMany();
     await prisma.restaurantListing.deleteMany();
@@ -466,24 +657,32 @@ app.post("/api/admin/seed", async (req, res) => {
     const DEMO_FLIGHTS = [
       { airline: "Air India", flightNo: "AI-805", fromCity: "Delhi", toCity: "Mumbai", departDate: "2025-06-15", departTime: "08:00", arrivalTime: "10:15", duration: "2h 15m", price: 4500, class: "economy", seatsLeft: 42, providerId: "admin", providerName: "Air India Official" },
       { airline: "Vistara", flightNo: "UK-995", fromCity: "Delhi", toCity: "Mumbai", departDate: "2025-06-15", departTime: "10:30", arrivalTime: "12:40", duration: "2h 10m", price: 6800, class: "business", seatsLeft: 12, providerId: "admin", providerName: "Vistara Premium" },
+      { airline: "IndiGo", flightNo: "6E-202", fromCity: "Mumbai", toCity: "Bangalore", departDate: "2025-06-20", departTime: "07:00", arrivalTime: "08:30", duration: "1h 30m", price: 3200, class: "economy", seatsLeft: 68, providerId: "admin", providerName: "IndiGo Airlines" },
+      { airline: "SpiceJet", flightNo: "SG-117", fromCity: "Bangalore", toCity: "Hyderabad", departDate: "2025-06-22", departTime: "13:00", arrivalTime: "14:10", duration: "1h 10m", price: 2100, class: "economy", seatsLeft: 30, providerId: "admin", providerName: "SpiceJet" },
     ];
 
     const DEMO_HOTELS = [
       { hotelName: "The Taj Mahal Palace", city: "Mumbai", address: "Apollo Bunder, Colaba", stars: 5, pricePerNight: 25000, amenities: "Sea View,Spa,Pool,Fine Dining", availFrom: "2025-06-01", availTo: "2025-12-31", roomsLeft: 8, providerId: "admin", providerName: "Taj Hotels" },
       { hotelName: "Trident Nariman Point", city: "Mumbai", address: "Nariman Point", stars: 5, pricePerNight: 18000, amenities: "Ocean View,Gym,Restaurant", availFrom: "2025-06-01", availTo: "2025-12-31", roomsLeft: 15, providerId: "admin", providerName: "Oberoi Group" },
       { hotelName: "Residency Hotel Fort", city: "Mumbai", address: "Fort", stars: 3, pricePerNight: 4500, amenities: "WiFi,Breakfast,AC", availFrom: "2025-06-01", availTo: "2025-12-31", roomsLeft: 22, providerId: "admin", providerName: "Residency Group" },
+      { hotelName: "ITC Gardenia", city: "Bangalore", address: "Residency Road", stars: 5, pricePerNight: 15000, amenities: "Pool,Spa,Fine Dining,WiFi", availFrom: "2025-06-01", availTo: "2025-12-31", roomsLeft: 10, providerId: "admin", providerName: "ITC Hotels" },
+      { hotelName: "Lemon Tree Premier", city: "Hyderabad", address: "Begumpet", stars: 4, pricePerNight: 6500, amenities: "Pool,Restaurant,Bar,WiFi", availFrom: "2025-06-01", availTo: "2025-12-31", roomsLeft: 25, providerId: "admin", providerName: "Lemon Tree Hotels" },
     ];
 
     const DEMO_RESTAURANTS = [
       { name: "Leopold Cafe", city: "Mumbai", cuisine: "Continental, Indian", priceLevel: 2, rating: 4.2, address: "Colaba Causeway", providerId: "admin", providerName: "Leopold Management" },
       { name: "Bademiya", city: "Mumbai", cuisine: "Mughlai, Street Food", priceLevel: 1, rating: 4.5, address: "Tulloch Road, Apollo Bunder", providerId: "admin", providerName: "Bademiya" },
       { name: "The Bombay Canteen", city: "Mumbai", cuisine: "Modern Indian", priceLevel: 3, rating: 4.8, address: "Kamala Mills, Lower Parel", providerId: "admin", providerName: "Hunger Inc" },
+      { name: "Toit Brewpub", city: "Bangalore", cuisine: "Continental, Craft Beer", priceLevel: 3, rating: 4.6, address: "Indiranagar", providerId: "admin", providerName: "Toit" },
+      { name: "Chicha's", city: "Hyderabad", cuisine: "Peruvian, Mediterranean", priceLevel: 3, rating: 4.4, address: "Banjara Hills", providerId: "admin", providerName: "Chicha's" },
     ];
 
     const DEMO_ATTRACTIONS = [
       { name: "Gateway of India", city: "Mumbai", category: "Monument", ticketPrice: 0, rating: 4.7, duration: "1-2 hours", providerId: "admin", providerName: "Tourism Board" },
       { name: "Elephanta Caves", city: "Mumbai", category: "Heritage", ticketPrice: 250, rating: 4.6, duration: "4-5 hours", providerId: "admin", providerName: "Tourism Board" },
       { name: "Marine Drive", city: "Mumbai", category: "Nature, Landmark", ticketPrice: 0, rating: 4.9, duration: "2 hours", providerId: "admin", providerName: "Tourism Board" },
+      { name: "Lalbagh Botanical Garden", city: "Bangalore", category: "Nature", ticketPrice: 20, rating: 4.5, duration: "2-3 hours", providerId: "admin", providerName: "BBMP" },
+      { name: "Charminar", city: "Hyderabad", category: "Monument", ticketPrice: 25, rating: 4.6, duration: "1-2 hours", providerId: "admin", providerName: "ASI" },
     ];
 
     await prisma.flightListing.createMany({ data: DEMO_FLIGHTS });
@@ -491,7 +690,7 @@ app.post("/api/admin/seed", async (req, res) => {
     await prisma.restaurantListing.createMany({ data: DEMO_RESTAURANTS });
     await prisma.attractionListing.createMany({ data: DEMO_ATTRACTIONS });
 
-    res.json({ message: "Mumbai dataset seeded successfully", flights: DEMO_FLIGHTS.length, hotels: DEMO_HOTELS.length, restaurants: DEMO_RESTAURANTS.length, attractions: DEMO_ATTRACTIONS.length });
+    res.json({ message: "Demo data seeded successfully", flights: DEMO_FLIGHTS.length, hotels: DEMO_HOTELS.length, restaurants: DEMO_RESTAURANTS.length, attractions: DEMO_ATTRACTIONS.length });
   } catch (error: any) {
     res.status(500).json({ error: "Seed failed", detail: error.message });
   }
