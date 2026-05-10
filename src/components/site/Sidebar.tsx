@@ -1,5 +1,5 @@
 import { LayoutDashboard, Sparkles, Wallet, Briefcase, BookOpen, Share2, User, LogOut, ChevronRight, PlusCircle, Zap, Building2 } from "lucide-react";
-import { Link, useLocation, useNavigate } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { useUser, SignOutButton } from "@clerk/clerk-react";
 import { api } from "@/lib/api";
@@ -20,22 +20,21 @@ const NAV_SECTIONS = [
     items: [
       { icon: Wallet, label: "Budget", path: "/budget", color: "text-emerald" },
       { icon: Briefcase, label: "Packing", path: "/packing", color: "text-amber" },
-      { icon: BookOpen, label: "Journal", path: "/journal", color: "text-rose" },
-      { icon: Share2, label: "Shared Trips", path: "/shared", color: "text-indigo" },
+      { icon: BookOpen, label: "Journal", path: "/journal", color: "text-rose-400" },
+      { icon: Share2, label: "Shared Trips", path: "/shared-trips", color: "text-indigo-400" },
     ]
   },
   {
     label: "Account",
     items: [
-      { icon: User, label: "Profile", path: "/profile", color: "text-sky" },
-      { icon: Settings, label: "Admin", path: "/admin", color: "text-slate-400" },
+      { icon: User, label: "Profile", path: "/profile", color: "text-sky-400" },
+      { icon: Building2, label: "Provider Portal", path: "/provider", color: "text-violet" },
     ]
   }
 ];
 
 export function Sidebar() {
   const location = useLocation();
-  const navigate = useNavigate();
   const { user } = useUser();
   const [trips, setTrips] = useState<any[]>([]);
   const [tripsExpanded, setTripsExpanded] = useState(true);
@@ -146,11 +145,11 @@ export function Sidebar() {
             <div className="h-8 w-8 rounded-full bg-gradient-to-tr from-cyan/30 to-violet/30 border border-white/20 overflow-hidden flex items-center justify-center shrink-0">
               {user?.imageUrl
                 ? <img src={user.imageUrl} alt={user.firstName || "Avatar"} className="h-full w-full object-cover" />
-                : <span className="font-bold text-cyan text-xs">{user?.firstName?.[0] ?? "A"}</span>
+                : <span className="font-bold text-cyan text-xs">{user?.firstName?.[0] ?? "T"}</span>
               }
             </div>
             <div className="min-w-0 flex-1">
-              <p className="text-[13px] font-bold text-white truncate">{user?.fullName ?? "Aashuti Gambhir"}</p>
+              <p className="text-[13px] font-bold text-white truncate">{user?.fullName ?? "Traveler"}</p>
               <p className="text-[9px] font-bold text-cyan uppercase tracking-widest">Active Voyager</p>
             </div>
           </div>
@@ -168,7 +167,6 @@ export function Sidebar() {
       {showNewTripModal && (
         <NewTripModal onClose={() => {
           setShowNewTripModal(false);
-          // Refresh recent trips after creating
           api.get("/trips").then(setTrips).catch(() => {});
         }} />
       )}
