@@ -1,105 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
+/* Traveloop — luxury travel design system. All colors HSL. */
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    /* Surfaces */
+    --background: 30 30% 98%;
+    --foreground: 222 47% 11%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 222 47% 11%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: 222 47% 11%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    /* Brand */
+    --primary: 222 47% 11%;            /* deep night #0F172A */
+    --primary-foreground: 30 30% 98%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --cyan: 189 94% 43%;               /* #06B6D4 */
+    --cyan-foreground: 222 47% 11%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --violet: 258 90% 66%;             /* #8B5CF6 */
+    --violet-foreground: 0 0% 100%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --sunset: 24 95% 64%;              /* #FB923C */
+    --sunset-foreground: 222 47% 11%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --secondary: 220 20% 95%;
+    --secondary-foreground: 222 47% 11%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --muted: 220 20% 95%;
+    --muted-foreground: 222 14% 42%;
 
-    --radius: 0.5rem;
+    --accent: 189 94% 43%;
+    --accent-foreground: 222 47% 11%;
 
-    --sidebar-background: 0 0% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
 
-    --sidebar-foreground: 240 5.3% 26.1%;
+    --border: 220 16% 90%;
+    --input: 220 16% 90%;
+    --ring: 189 94% 43%;
 
-    --sidebar-primary: 240 5.9% 10%;
+    --radius: 1rem;
 
-    --sidebar-primary-foreground: 0 0% 98%;
+    /* Glass */
+    --glass-bg: 0 0% 100%;
+    --glass-border: 220 30% 90%;
 
-    --sidebar-accent: 240 4.8% 95.9%;
+    /* Gradients */
+    --gradient-aurora: linear-gradient(135deg, hsl(258 90% 66% / 0.9), hsl(189 94% 43% / 0.85) 50%, hsl(24 95% 64% / 0.9));
+    --gradient-night: linear-gradient(160deg, hsl(222 47% 11%) 0%, hsl(230 50% 18%) 60%, hsl(258 60% 28%) 100%);
+    --gradient-sky: linear-gradient(180deg, hsl(189 94% 43% / 0.18), transparent);
+    --gradient-text: linear-gradient(120deg, hsl(189 94% 43%), hsl(258 90% 66%) 60%, hsl(24 95% 64%));
+    --gradient-card: linear-gradient(140deg, hsl(0 0% 100% / 0.85), hsl(220 30% 96% / 0.6));
 
-    --sidebar-accent-foreground: 240 5.9% 10%;
+    /* Shadows */
+    --shadow-glow: 0 30px 80px -30px hsl(258 90% 66% / 0.45);
+    --shadow-float: 0 20px 50px -20px hsl(222 47% 11% / 0.25);
+    --shadow-soft: 0 8px 30px -10px hsl(222 47% 11% / 0.12);
 
-    --sidebar-border: 220 13% 91%;
+    /* Motion */
+    --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
 
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-background: 0 0% 99%;
+    --sidebar-foreground: 222 47% 11%;
+    --sidebar-primary: 222 47% 11%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 20% 95%;
+    --sidebar-accent-foreground: 222 47% 11%;
+    --sidebar-border: 220 16% 90%;
+    --sidebar-ring: 189 94% 43%;
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
+    --background: 222 47% 6%;
     --foreground: 210 40% 98%;
 
-    --card: 222.2 84% 4.9%;
+    --card: 222 47% 9%;
     --card-foreground: 210 40% 98%;
 
-    --popover: 222.2 84% 4.9%;
+    --popover: 222 47% 9%;
     --popover-foreground: 210 40% 98%;
 
-    --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
+    --primary: 189 94% 50%;
+    --primary-foreground: 222 47% 6%;
 
-    --secondary: 217.2 32.6% 17.5%;
+    --cyan: 189 94% 50%;
+    --cyan-foreground: 222 47% 6%;
+
+    --violet: 258 90% 70%;
+    --violet-foreground: 0 0% 100%;
+
+    --sunset: 24 95% 64%;
+    --sunset-foreground: 222 47% 6%;
+
+    --secondary: 222 30% 14%;
     --secondary-foreground: 210 40% 98%;
 
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
+    --muted: 222 30% 14%;
+    --muted-foreground: 215 20% 70%;
 
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
+    --accent: 189 94% 50%;
+    --accent-foreground: 222 47% 6%;
 
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
-    --sidebar-background: 240 5.9% 10%;
-    --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 224.3 76.3% 48%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 3.7% 15.9%;
-    --sidebar-accent-foreground: 240 4.8% 95.9%;
-    --sidebar-border: 240 3.7% 15.9%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --border: 222 30% 18%;
+    --input: 222 30% 18%;
+    --ring: 189 94% 50%;
+
+    --glass-bg: 222 47% 10%;
+    --glass-border: 222 30% 22%;
+
+    --gradient-aurora: linear-gradient(135deg, hsl(258 90% 66% / 0.95), hsl(189 94% 50% / 0.85) 50%, hsl(24 95% 64% / 0.95));
+    --gradient-night: linear-gradient(160deg, hsl(222 47% 4%) 0%, hsl(230 50% 12%) 60%, hsl(258 60% 18%) 100%);
+    --gradient-sky: linear-gradient(180deg, hsl(189 94% 50% / 0.2), transparent);
+    --gradient-text: linear-gradient(120deg, hsl(189 94% 50%), hsl(258 90% 70%) 60%, hsl(24 95% 64%));
+    --gradient-card: linear-gradient(140deg, hsl(222 47% 12% / 0.85), hsl(222 30% 16% / 0.6));
+
+    --shadow-glow: 0 30px 80px -30px hsl(258 90% 66% / 0.55);
+    --shadow-float: 0 20px 50px -20px hsl(0 0% 0% / 0.55);
+    --shadow-soft: 0 8px 30px -10px hsl(0 0% 0% / 0.4);
+
+    --sidebar-background: 222 47% 7%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 189 94% 50%;
+    --sidebar-primary-foreground: 222 47% 6%;
+    --sidebar-accent: 222 30% 12%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 222 30% 18%;
+    --sidebar-ring: 189 94% 50%;
   }
 }
 
 @layer base {
-  * {
-    @apply border-border;
-  }
-
+  * { @apply border-border; }
+  html { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "ss01", "cv11";
   }
+  h1, h2, h3, .font-display { font-family: 'Fraunces', Georgia, serif; letter-spacing: -0.02em; }
+}
+
+@layer components {
+  .glass {
+    background: hsl(var(--glass-bg) / 0.6);
+    backdrop-filter: blur(20px) saturate(160%);
+    -webkit-backdrop-filter: blur(20px) saturate(160%);
+    border: 1px solid hsl(var(--glass-border) / 0.6);
+  }
+  .glass-strong {
+    background: hsl(var(--glass-bg) / 0.85);
+    backdrop-filter: blur(28px) saturate(180%);
+    -webkit-backdrop-filter: blur(28px) saturate(180%);
+    border: 1px solid hsl(var(--glass-border) / 0.7);
+  }
+  .text-gradient {
+    background: var(--gradient-text);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .bg-aurora { background: var(--gradient-aurora); }
+  .bg-night { background: var(--gradient-night); }
+  .bg-card-grad { background: var(--gradient-card); }
+  .shadow-glow { box-shadow: var(--shadow-glow); }
+  .shadow-float { box-shadow: var(--shadow-float); }
+  .shadow-soft { box-shadow: var(--shadow-soft); }
+}
+
+@layer utilities {
+  .container-tight { @apply mx-auto max-w-6xl px-6; }
+  .ease-luxury { transition-timing-function: var(--ease-luxury); }
+}
+
+/* Animated aurora blob */
+@keyframes drift {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(4%, -3%, 0) scale(1.08); }
+}
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+@keyframes float-y {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+.animate-drift { animation: drift 18s ease-in-out infinite; }
+.animate-float-y { animation: float-y 6s ease-in-out infinite; }
+.animate-shimmer {
+  background: linear-gradient(110deg, transparent 35%, hsl(var(--cyan) / 0.5) 50%, transparent 65%);
+  background-size: 200% 100%;
+  animation: shimmer 2.4s linear infinite;
 }
