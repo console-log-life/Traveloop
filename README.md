@@ -12,7 +12,7 @@
 | | |
 | :--- | :--- |
 | **Live Demo** | [your-deployed-url-here](#) |
-| **Repository** | [github.com/your-username/traveloop](#) |
+| **Repository** | [github.com/console-log-life/Traveloop](https://github.com/console-log-life/Traveloop) |
 
 ---
 
@@ -44,8 +44,8 @@
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/traveloop.git
-cd traveloop
+git clone https://github.com/console-log-life/Traveloop.git
+cd Traveloop
 ```
 
 ### 2. Install dependencies
